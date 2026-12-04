@@ -2,9 +2,205 @@
   "date": "2026-12-04",
   "since": "monthly",
   "language": "Rust",
-  "fetchedAt": "2026-12-04T00:16:20.392Z",
-  "enrichedAt": "2026-12-04T00:17:49.465Z",
+  "fetchedAt": "2026-12-04T17:46:32.739Z",
+  "enrichedAt": "2026-12-04T17:47:46.680Z",
   "repos": [
+    {
+      "name": "agent-browser",
+      "fullName": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 55488,
+      "forks": 3869,
+      "starsToday": 10103,
+      "topics": [],
+      "author": {
+        "name": "vercel-labs",
+        "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4",
+        "url": "https://github.com/vercel-labs"
+      },
+      "summary": "基于 Rust 的浏览器自动化 CLI，为 AI Agent 提供网页操控能力，让模型可靠地浏览和操作页面。",
+      "tags": [
+        "browser",
+        "automation",
+        "cli",
+        "ai-agents",
+        "rust"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T00:17:45.610Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ladybird",
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 70405,
+      "forks": 3390,
+      "starsToday": 3784,
+      "topics": [],
+      "author": {
+        "name": "LadybirdBrowser",
+        "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4",
+        "url": "https://github.com/LadybirdBrowser"
+      },
+      "summary": "独立开发的全新开源网页浏览器，自研引擎，不依赖现有浏览器内核，从零构建渲染与JS引擎。",
+      "tags": [
+        "browser",
+        "rust",
+        "web-engine",
+        "open-source",
+        "rendering"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:45.278Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "hex",
+      "fullName": "anomalyco/hex",
+      "url": "https://github.com/anomalyco/hex",
+      "description": "Local voice dictation for mac, windows and linux",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9621,
+      "forks": 682,
+      "starsToday": 4777,
+      "topics": [],
+      "author": {
+        "name": "anomalyco",
+        "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4",
+        "url": "https://github.com/anomalyco"
+      },
+      "summary": "跨平台本地语音听写工具，基于 Rust 实现，支持 Mac、Windows 和 Linux，可离线将语音实时转为文字。",
+      "tags": [
+        "rust",
+        "speech-to-text",
+        "dictation",
+        "cross-platform",
+        "offline"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:45.703Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-desktop",
+      "fullName": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "Computer use CLI for AI agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 28074,
+      "forks": 2090,
+      "starsToday": 16052,
+      "topics": [],
+      "author": {
+        "name": "vercel-labs",
+        "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&amp;v=4",
+        "url": "https://github.com/vercel-labs"
+      },
+      "summary": "用 Rust 编写的计算机操作 CLI，让 AI 智能体直接控制桌面完成点击、输入等任务，为智能体提供开箱即用的桌面交互能力。",
+      "tags": [
+        "rust",
+        "cli",
+        "ai-agents",
+        "computer-use",
+        "automation"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-04T00:17:46.451Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "zed",
+      "fullName": "zed-industries/zed",
+      "url": "https://github.com/zed-industries/zed",
+      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 96384,
+      "forks": 11997,
+      "starsToday": 4247,
+      "topics": [],
+      "author": {
+        "name": "zed-industries",
+        "avatar": "https://avatars.githubusercontent.com/u/482957?s=40&amp;v=4",
+        "url": "https://github.com/zed-industries"
+      },
+      "summary": "基于Rust和GPU渲染的高性能多人协作代码编辑器，由Atom与Tree-sitter作者打造，主打极速响应与实时协同编辑。",
+      "tags": [
+        "editor",
+        "rust",
+        "collaboration",
+        "gpu",
+        "ide"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T00:17:45.684Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rustdesk",
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 133207,
+      "forks": 21704,
+      "starsToday": 5320,
+      "topics": [],
+      "author": {
+        "name": "rustdesk",
+        "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&amp;v=4",
+        "url": "https://github.com/rustdesk"
+      },
+      "summary": "开源远程桌面应用，支持自建服务器，可作为 TeamViewer 的替代方案，用 Rust 编写。",
+      "tags": [
+        "remote-desktop",
+        "rust",
+        "self-hosted",
+        "teamviewer-alternative",
+        "p2p"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:45.244Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ruff",
+      "fullName": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 51793,
+      "forks": 2851,
+      "starsToday": 2446,
+      "topics": [],
+      "author": {
+        "name": "astral-sh",
+        "avatar": "https://avatars.githubusercontent.com/u/1309177?s=40&amp;v=4",
+        "url": "https://github.com/astral-sh"
+      },
+      "summary": "用 Rust 编写的极速 Python linter 与代码格式化工具，可替代 Flake8、Black 等，速度极快且配置统一。",
+      "tags": [
+        "python",
+        "linter",
+        "formatter",
+        "rust",
+        "devtool"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T00:17:46.471Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "impeccable",
       "fullName": "pbakaus/impeccable",
@@ -12,8 +208,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 121556,
-      "forks": 7333,
+      "stars": 121958,
+      "forks": 7381,
       "starsToday": 20719,
       "topics": [],
       "author": {
@@ -34,31 +230,228 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "agent-browser",
-      "fullName": "vercel-labs/agent-browser",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
+      "name": "Serein",
+      "fullName": "ViceVerse-cz/Serein",
+      "url": "https://github.com/ViceVerse-cz/Serein",
+      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 55337,
-      "forks": 3861,
-      "starsToday": 10103,
+      "stars": 2070,
+      "forks": 241,
+      "starsToday": 1144,
       "topics": [],
       "author": {
-        "name": "vercel-labs",
-        "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4",
-        "url": "https://github.com/vercel-labs"
+        "name": "ViceVerse-cz",
+        "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&amp;v=4",
+        "url": "https://github.com/ViceVerse-cz"
       },
-      "summary": "基于 Rust 的浏览器自动化 CLI，为 AI Agent 提供网页操控能力，让模型可靠地浏览和操作页面。",
+      "summary": "用 Rust 编写的轻量高性能原生 Discord 客户端，体积小、资源占用低，替代官方 Electron 客户端。",
       "tags": [
-        "browser",
-        "automation",
-        "cli",
-        "ai-agents",
-        "rust"
+        "rust",
+        "discord",
+        "client",
+        "desktop",
+        "performance"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:45.647Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cargo",
+      "fullName": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "description": "The Rust package manager",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15862,
+      "forks": 3301,
+      "starsToday": 234,
+      "topics": [],
+      "author": {
+        "name": "rust-lang",
+        "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4",
+        "url": "https://github.com/rust-lang"
+      },
+      "summary": "Rust 官方包管理器与构建工具，负责依赖解析、编译构建、发布与工作区管理，是 Rust 生态的核心基础设施。",
+      "tags": [
+        "rust",
+        "package-manager",
+        "build-tool",
+        "dependencies",
+        "cli"
       ],
       "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:17:45.610Z",
+      "enrichedAt": "2026-12-04T00:17:49.465Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "tauri",
+      "fullName": "tauri-apps/tauri",
+      "url": "https://github.com/tauri-apps/tauri",
+      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 113531,
+      "forks": 4269,
+      "starsToday": 1890,
+      "topics": [],
+      "author": {
+        "name": "tauri-apps",
+        "avatar": "https://avatars.githubusercontent.com/u/20051258?s=40&amp;v=4",
+        "url": "https://github.com/tauri-apps"
+      },
+      "summary": "用 Rust 构建体积更小、更快、更安全的桌面与移动应用，前端可用任意 Web 技术栈，是 Electron 的轻量替代方案。",
+      "tags": [
+        "rust",
+        "desktop",
+        "mobile",
+        "webview",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T00:17:48.094Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sniffnet",
+      "fullName": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 43513,
+      "forks": 2034,
+      "starsToday": 1752,
+      "topics": [],
+      "author": {
+        "name": "GyulyVGC",
+        "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&amp;v=4",
+        "url": "https://github.com/GyulyVGC"
+      },
+      "summary": "基于Rust的跨平台网络流量监控工具，图形界面直观查看实时连接、流量统计与应用层协议，无需命令行即可掌握网络状况。",
+      "tags": [
+        "network",
+        "monitoring",
+        "rust",
+        "gui",
+        "privacy"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:46.020Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Antigravity",
+      "fullName": "confeden/Antigravity",
+      "url": "https://github.com/confeden/Antigravity",
+      "description": "Antigravity в России без VPN и смены региона аккаунта Google",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 2054,
+      "forks": 111,
+      "starsToday": 889,
+      "topics": [],
+      "author": {
+        "name": "confeden",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/confeden"
+      },
+      "summary": "Rust 编写的工具，让俄罗斯用户无需 VPN 或切换 Google 账号地区即可使用 Antigravity，解决区域限制访问问题。",
+      "tags": [
+        "rust",
+        "proxy",
+        "region-unlock",
+        "google",
+        "networking"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T17:47:46.536Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "omnigraph",
+      "fullName": "ModernRelay/omnigraph",
+      "url": "https://github.com/ModernRelay/omnigraph",
+      "description": "Object-storage native graph database with branching and typed ontology",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3417,
+      "forks": 353,
+      "starsToday": 1540,
+      "topics": [],
+      "author": {
+        "name": "ModernRelay",
+        "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&amp;v=4",
+        "url": "https://github.com/ModernRelay"
+      },
+      "summary": "基于对象存储的原生图数据库，支持数据分支与类型化本体建模，用Rust实现，适合在S3等存储上做版本化图数据管理。",
+      "tags": [
+        "graph-database",
+        "rust",
+        "object-storage",
+        "ontology",
+        "versioning"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-04T00:17:47.293Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gpui-kit",
+      "fullName": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 21958,
+      "forks": 1380,
+      "starsToday": 3037,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "基于GPUI的Rust跨平台桌面GUI组件库，提供丰富可复用组件，助你快速构建高性能桌面应用界面。",
+      "tags": [
+        "rust",
+        "gui",
+        "gpui",
+        "desktop",
+        "ui-components"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-04T17:47:46.680Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "universal-android-debloater-next-generation",
+      "fullName": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+      "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+      "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 10508,
+      "forks": 474,
+      "starsToday": 814,
+      "topics": [],
+      "author": {
+        "name": "Universal-Debloater-Alliance",
+        "avatar": "https://avatars.githubusercontent.com/u/50231698?s=40&amp;v=4",
+        "url": "https://github.com/Universal-Debloater-Alliance"
+      },
+      "summary": "基于Rust与ADB的跨平台图形工具，无需root即可卸载安卓预装应用，提升隐私、安全与续航。",
+      "tags": [
+        "android",
+        "adb",
+        "rust",
+        "gui",
+        "privacy",
+        "debloat"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-04T17:47:46.549Z",
       "deepwikiAvailable": false
     },
     {
@@ -87,34 +480,6 @@
       ],
       "category": "CLI",
       "enrichedAt": "2026-12-04T00:17:45.618Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "zed",
-      "fullName": "zed-industries/zed",
-      "url": "https://github.com/zed-industries/zed",
-      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 96316,
-      "forks": 11984,
-      "starsToday": 4247,
-      "topics": [],
-      "author": {
-        "name": "zed-industries",
-        "avatar": "https://avatars.githubusercontent.com/u/482957?s=40&amp;v=4",
-        "url": "https://github.com/zed-industries"
-      },
-      "summary": "基于Rust和GPU渲染的高性能多人协作代码编辑器，由Atom与Tree-sitter作者打造，主打极速响应与实时协同编辑。",
-      "tags": [
-        "editor",
-        "rust",
-        "collaboration",
-        "gpu",
-        "ide"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:17:45.684Z",
       "deepwikiAvailable": false
     },
     {
@@ -171,62 +536,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-04T00:17:46.312Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "agent-desktop",
-      "fullName": "vercel-labs/agent-desktop",
-      "url": "https://github.com/vercel-labs/agent-desktop",
-      "description": "Computer use CLI for AI agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 27957,
-      "forks": 2084,
-      "starsToday": 16052,
-      "topics": [],
-      "author": {
-        "name": "vercel-labs",
-        "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&amp;v=4",
-        "url": "https://github.com/vercel-labs"
-      },
-      "summary": "用 Rust 编写的计算机操作 CLI，让 AI 智能体直接控制桌面完成点击、输入等任务，为智能体提供开箱即用的桌面交互能力。",
-      "tags": [
-        "rust",
-        "cli",
-        "ai-agents",
-        "computer-use",
-        "automation"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2026-12-04T00:17:46.451Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ruff",
-      "fullName": "astral-sh/ruff",
-      "url": "https://github.com/astral-sh/ruff",
-      "description": "An extremely fast Python linter and code formatter, written in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 51770,
-      "forks": 2846,
-      "starsToday": 2446,
-      "topics": [],
-      "author": {
-        "name": "astral-sh",
-        "avatar": "https://avatars.githubusercontent.com/u/1309177?s=40&amp;v=4",
-        "url": "https://github.com/astral-sh"
-      },
-      "summary": "用 Rust 编写的极速 Python linter 与代码格式化工具，可替代 Flake8、Black 等，速度极快且配置统一。",
-      "tags": [
-        "python",
-        "linter",
-        "formatter",
-        "rust",
-        "devtool"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:17:46.471Z",
       "deepwikiAvailable": false
     },
     {
@@ -315,34 +624,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "omnigraph",
-      "fullName": "ModernRelay/omnigraph",
-      "url": "https://github.com/ModernRelay/omnigraph",
-      "description": "Object-storage native graph database with branching and typed ontology",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3413,
-      "forks": 353,
-      "starsToday": 1540,
-      "topics": [],
-      "author": {
-        "name": "ModernRelay",
-        "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&amp;v=4",
-        "url": "https://github.com/ModernRelay"
-      },
-      "summary": "基于对象存储的原生图数据库，支持数据分支与类型化本体建模，用Rust实现，适合在S3等存储上做版本化图数据管理。",
-      "tags": [
-        "graph-database",
-        "rust",
-        "object-storage",
-        "ontology",
-        "versioning"
-      ],
-      "category": "Data",
-      "enrichedAt": "2026-12-04T00:17:47.293Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "Concat",
       "fullName": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
@@ -424,34 +705,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-04T00:17:48.036Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "tauri",
-      "fullName": "tauri-apps/tauri",
-      "url": "https://github.com/tauri-apps/tauri",
-      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 113498,
-      "forks": 4264,
-      "starsToday": 1890,
-      "topics": [],
-      "author": {
-        "name": "tauri-apps",
-        "avatar": "https://avatars.githubusercontent.com/u/20051258?s=40&amp;v=4",
-        "url": "https://github.com/tauri-apps"
-      },
-      "summary": "用 Rust 构建体积更小、更快、更安全的桌面与移动应用，前端可用任意 Web 技术栈，是 Electron 的轻量替代方案。",
-      "tags": [
-        "rust",
-        "desktop",
-        "mobile",
-        "webview",
-        "cross-platform"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:17:48.094Z",
       "deepwikiAvailable": false
     },
     {
@@ -564,34 +817,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-04T00:17:48.909Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "cargo",
-      "fullName": "rust-lang/cargo",
-      "url": "https://github.com/rust-lang/cargo",
-      "description": "The Rust package manager",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15859,
-      "forks": 3299,
-      "starsToday": 234,
-      "topics": [],
-      "author": {
-        "name": "rust-lang",
-        "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4",
-        "url": "https://github.com/rust-lang"
-      },
-      "summary": "Rust 官方包管理器与构建工具，负责依赖解析、编译构建、发布与工作区管理，是 Rust 生态的核心基础设施。",
-      "tags": [
-        "rust",
-        "package-manager",
-        "build-tool",
-        "dependencies",
-        "cli"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:17:49.465Z",
       "deepwikiAvailable": false
     }
   ]

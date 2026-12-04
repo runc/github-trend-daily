@@ -2,9 +2,429 @@
   "date": "2026-12-04",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-04T00:16:20.392Z",
-  "enrichedAt": "2026-12-04T00:16:59.336Z",
+  "fetchedAt": "2026-12-04T17:46:32.739Z",
+  "enrichedAt": "2026-12-04T17:47:07.635Z",
   "repos": [
+    {
+      "name": "artex-global",
+      "fullName": "jiwoochris/artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5941,
+      "forks": 4363,
+      "starsToday": 203,
+      "topics": [],
+      "author": {
+        "name": "jiwoochris",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/jiwoochris"
+      },
+      "summary": "基于LLM多智能体的自主渗透测试框架国际版，默认英文并支持韩中西班牙日语切换，仅限授权防御与检测用途。",
+      "tags": [
+        "security",
+        "pentest",
+        "llm",
+        "multi-agent",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T00:16:58.551Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "router",
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5698,
+      "forks": 197,
+      "starsToday": 15,
+      "topics": [],
+      "author": {
+        "name": "weave-os",
+        "avatar": "https://avatars.githubusercontent.com/u/56594084?s=40&amp;v=4",
+        "url": "https://github.com/weave-os"
+      },
+      "summary": "面向智能体系统的模型路由器，50毫秒内将每个提示词分发到最合适的模型，仅需更换接口地址即可降低40-70%成本。",
+      "tags": [
+        "llm",
+        "router",
+        "go",
+        "agents",
+        "cost-optimization"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-04T17:47:05.438Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sub2api",
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47015,
+      "forks": 10245,
+      "starsToday": 43,
+      "topics": [],
+      "author": {
+        "name": "Wei-Shaw",
+        "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&amp;v=4",
+        "url": "https://github.com/Wei-Shaw"
+      },
+      "summary": "Go 编写的开源 API 中转服务，将 Claude、OpenAI、Gemini、Grok 等订阅统一接入，支持拼车共享分摊成本，原生工具可直接使用。",
+      "tags": [
+        "api-gateway",
+        "proxy",
+        "llm",
+        "go",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-04T17:47:05.341Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-beacon",
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3966,
+      "forks": 349,
+      "starsToday": 107,
+      "topics": [],
+      "author": {
+        "name": "Asymptote-Labs",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/Asymptote-Labs"
+      },
+      "summary": "面向AI Agent的跨框架自进化记忆层，让不同Agent工具共享并持续优化长期记忆。",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "go",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T17:47:05.425Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "zot",
+      "fullName": "project-zot/zot",
+      "url": "https://github.com/project-zot/zot",
+      "description": "zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3126,
+      "forks": 321,
+      "starsToday": 6,
+      "topics": [],
+      "author": {
+        "name": "project-zot",
+        "avatar": "https://avatars.githubusercontent.com/u/45800463?s=40&amp;v=4",
+        "url": "https://github.com/project-zot"
+      },
+      "summary": "基于 OCI 分发规范的厂商中立容器镜像与制品仓库，可横向扩展、面向生产环境，用 Go 编写。",
+      "tags": [
+        "oci",
+        "registry",
+        "containers",
+        "go",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-04T17:47:05.238Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "helm",
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30581,
+      "forks": 7951,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "helm",
+        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
+        "url": "https://github.com/helm"
+      },
+      "summary": "Helm 是 Kubernetes 官方包管理器，用 Chart 模板化定义、安装和升级应用，简化 K8s 部署与版本管理。",
+      "tags": [
+        "kubernetes",
+        "package-manager",
+        "go",
+        "devops",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T17:47:06.619Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59172,
+      "forks": 7794,
+      "starsToday": 202,
+      "topics": [],
+      "author": {
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
+      },
+      "summary": "开源可自托管的共享任务看板，让人类与AI编码代理作为队友协同处理任务，统一管理分工与进度。",
+      "tags": [
+        "task-board",
+        "ai-agents",
+        "self-hosted",
+        "collaboration",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T00:16:57.811Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WeKnora",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38858,
+      "forks": 5503,
+      "starsToday": 99,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "腾讯开源的大模型知识平台，将原始文档转化为可查询的RAG、自主推理智能体和自维护Wiki，用Go构建。",
+      "tags": [
+        "rag",
+        "llm",
+        "knowledge-base",
+        "agent",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T17:47:06.618Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "age",
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 24713,
+      "forks": 705,
+      "starsToday": 50,
+      "topics": [],
+      "author": {
+        "name": "FiloSottile",
+        "avatar": "https://avatars.githubusercontent.com/u/1225294?s=40&amp;v=4",
+        "url": "https://github.com/FiloSottile"
+      },
+      "summary": "现代简洁的加密工具及 Go 库，密钥小巧明确、无需配置，支持 UNIX 风格管道组合。",
+      "tags": [
+        "encryption",
+        "go",
+        "cli",
+        "crypto",
+        "security"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-04T17:47:06.213Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kyverno",
+      "fullName": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "description": "Unified Policy as Code",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8413,
+      "forks": 1788,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "kyverno",
+        "avatar": "https://avatars.githubusercontent.com/u/25727662?s=40&amp;v=4",
+        "url": "https://github.com/kyverno"
+      },
+      "summary": "Kyverno 是 Kubernetes 原生策略引擎，用 YAML 声明式编写校验、变更与生成策略，无需学习新语言即可实现策略即代码。",
+      "tags": [
+        "kubernetes",
+        "policy",
+        "go",
+        "security",
+        "yaml"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-04T17:47:06.323Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cc-skills-golang",
+      "fullName": "samber/cc-skills-golang",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "description": "🧑‍🎨 A collection of Golang agentic skills that works",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4069,
+      "forks": 276,
+      "starsToday": 18,
+      "topics": [],
+      "author": {
+        "name": "samber",
+        "avatar": "https://avatars.githubusercontent.com/u/2951285?s=40&amp;v=4",
+        "url": "https://github.com/samber"
+      },
+      "summary": "面向 AI 编程代理的 Golang 技能集合，提供可复用的 Go 开发技能，让代理更可靠地写 Go 代码。",
+      "tags": [
+        "golang",
+        "ai-agent",
+        "skills",
+        "llm",
+        "developer-tools"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T17:47:07.213Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-ai-agents",
+      "fullName": "slavakurilyak/awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "description": "Awesome list of 300+ agentic AI resources",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3056,
+      "forks": 799,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "slavakurilyak",
+        "avatar": "https://avatars.githubusercontent.com/u/6625584?s=40&amp;v=4",
+        "url": "https://github.com/slavakurilyak"
+      },
+      "summary": "收录300多个AI智能体资源的精选清单，涵盖框架、工具与学习资料，是了解agentic AI生态的入口。",
+      "tags": [
+        "awesome-list",
+        "ai-agents",
+        "llm",
+        "resources",
+        "agentic-ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T17:47:07.194Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "lazygit",
+      "fullName": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 84309,
+      "forks": 3251,
+      "starsToday": 32,
+      "topics": [],
+      "author": {
+        "name": "jesseduffield",
+        "avatar": "https://avatars.githubusercontent.com/u/1225667?s=40&amp;v=4",
+        "url": "https://github.com/jesseduffield"
+      },
+      "summary": "基于 Go 的终端 Git 图形界面，用键盘快捷操作完成提交、分支、暂存与冲突解决等常用 Git 流程，免记命令。",
+      "tags": [
+        "git",
+        "tui",
+        "cli",
+        "go",
+        "terminal"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-04T17:47:07.635Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pentagi",
+      "fullName": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 35690,
+      "forks": 5819,
+      "starsToday": 83,
+      "topics": [],
+      "author": {
+        "name": "vxcontrol",
+        "avatar": "https://avatars.githubusercontent.com/u/7765123?s=40&amp;v=4",
+        "url": "https://github.com/vxcontrol"
+      },
+      "summary": "基于Go构建的全自主AI智能体系统，可自动执行复杂渗透测试任务，实现从侦察到漏洞利用的自动化攻击流程。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "automation"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-04T00:16:56.992Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "goreleaser",
+      "fullName": "goreleaser/goreleaser",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description": "Release engineering, simplified",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16183,
+      "forks": 1221,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "goreleaser",
+        "avatar": "https://avatars.githubusercontent.com/u/245435?s=40&amp;v=4",
+        "url": "https://github.com/goreleaser"
+      },
+      "summary": "Go 编写的发布自动化工具，一条命令完成多平台编译、打包、生成校验和与发布，简化 Go 项目发布流程。",
+      "tags": [
+        "go",
+        "release",
+        "ci",
+        "build",
+        "packaging"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-04T17:47:07.508Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "olake-go",
       "fullName": "datazip-inc/olake-go",
@@ -32,34 +452,6 @@
       ],
       "category": "Data",
       "enrichedAt": "2026-12-04T00:16:57.076Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "pentagi",
-      "fullName": "vxcontrol/pentagi",
-      "url": "https://github.com/vxcontrol/pentagi",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 35641,
-      "forks": 5811,
-      "starsToday": 88,
-      "topics": [],
-      "author": {
-        "name": "vxcontrol",
-        "avatar": "https://avatars.githubusercontent.com/u/7765123?s=40&amp;v=4",
-        "url": "https://github.com/vxcontrol"
-      },
-      "summary": "基于Go构建的全自主AI智能体系统，可自动执行复杂渗透测试任务，实现从侦察到漏洞利用的自动化攻击流程。",
-      "tags": [
-        "security",
-        "pentest",
-        "ai-agents",
-        "golang",
-        "automation"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-04T00:16:56.992Z",
       "deepwikiAvailable": false
     },
     {
@@ -147,34 +539,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "multica",
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 59020,
-      "forks": 7775,
-      "starsToday": 164,
-      "topics": [],
-      "author": {
-        "name": "multica-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
-        "url": "https://github.com/multica-ai"
-      },
-      "summary": "开源可自托管的共享任务看板，让人类与AI编码代理作为队友协同处理任务，统一管理分工与进度。",
-      "tags": [
-        "task-board",
-        "ai-agents",
-        "self-hosted",
-        "collaboration",
-        "go"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-04T00:16:57.811Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "OpenSandbox",
       "fullName": "opensandbox-group/OpenSandbox",
       "url": "https://github.com/opensandbox-group/OpenSandbox",
@@ -256,34 +620,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-04T00:16:58.505Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "artex-global",
-      "fullName": "jiwoochris/artex-global",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5805,
-      "forks": 4319,
-      "starsToday": 135,
-      "topics": [],
-      "author": {
-        "name": "jiwoochris",
-        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-        "url": "https://github.com/jiwoochris"
-      },
-      "summary": "基于LLM多智能体的自主渗透测试框架国际版，默认英文并支持韩中西班牙日语切换，仅限授权防御与检测用途。",
-      "tags": [
-        "security",
-        "pentest",
-        "llm",
-        "multi-agent",
-        "go"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-04T00:16:58.551Z",
       "deepwikiAvailable": false
     },
     {
