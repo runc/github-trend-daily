@@ -2,9 +2,486 @@
   "date": "2026-12-05",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-05T06:40:10.834Z",
-  "enrichedAt": "2026-12-05T06:40:48.118Z",
+  "fetchedAt": "2026-12-05T17:49:08.974Z",
+  "enrichedAt": "2026-12-05T17:49:39.497Z",
   "repos": [
+    {
+      "name": "open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 58350,
+      "forks": 4641,
+      "starsToday": 159,
+      "topics": [],
+      "author": {
+        "name": "alibaba",
+        "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4",
+        "url": "https://github.com/alibaba"
+      },
+      "summary": "阿里开源的大规模代码审查工具，确定性流水线结合LLM Agent，支持行级精准评论与多语言安全规则集，兼容OpenAI与Anthropic接口。",
+      "tags": [
+        "code-review",
+        "llm",
+        "go",
+        "static-analysis",
+        "agent"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T17:49:36.813Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "goreleaser",
+      "fullName": "goreleaser/goreleaser",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description": "Release engineering, simplified",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16189,
+      "forks": 1223,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "goreleaser",
+        "avatar": "https://avatars.githubusercontent.com/u/245435?s=40&amp;v=4",
+        "url": "https://github.com/goreleaser"
+      },
+      "summary": "Go 编写的自动化发布工具，一条命令完成多平台交叉编译、打包、生成校验和与变更日志并发布到 GitHub 等平台，简化发布工程。",
+      "tags": [
+        "go",
+        "release",
+        "ci",
+        "build",
+        "devops"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T06:40:48.118Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40415,
+      "forks": 2279,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "Go 语言编写的高性能 Web 框架，借鉴 Express 的简洁 API，低内存占用、路由与中间件生态完善，适合快速构建 API 与微服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "express",
+        "backend"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-05T17:49:36.861Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "wails",
+      "fullName": "wailsapp/wails",
+      "url": "https://github.com/wailsapp/wails",
+      "description": "Create beautiful applications using Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 37275,
+      "forks": 1959,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "wailsapp",
+        "avatar": "https://avatars.githubusercontent.com/u/1943904?s=40&amp;v=4",
+        "url": "https://github.com/wailsapp"
+      },
+      "summary": "用 Go 构建桌面应用的框架，将 Go 后端与前端 Web 技术结合，打包为轻量原生应用，替代 Electron。",
+      "tags": [
+        "go",
+        "desktop",
+        "gui",
+        "webview",
+        "electron-alternative"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T17:49:36.777Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agento11y",
+      "fullName": "grafana/agento11y",
+      "url": "https://github.com/grafana/agento11y",
+      "description": "Actually Useful Agent Observability",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 251,
+      "forks": 43,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/1875873?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "Grafana 出品的 AI Agent 可观测性工具，用 Go 编写，采集追踪与指标以调试和监控智能体运行。",
+      "tags": [
+        "observability",
+        "ai-agents",
+        "go",
+        "tracing",
+        "monitoring"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T17:49:36.995Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "age",
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 24747,
+      "forks": 707,
+      "starsToday": 49,
+      "topics": [],
+      "author": {
+        "name": "FiloSottile",
+        "avatar": "https://avatars.githubusercontent.com/u/1225294?s=40&amp;v=4",
+        "url": "https://github.com/FiloSottile"
+      },
+      "summary": "现代简洁的加密工具及 Go 库，密钥短小明确、无需配置，支持 UNIX 风格管道组合，适合文件与数据加密。",
+      "tags": [
+        "encryption",
+        "go",
+        "cli",
+        "crypto",
+        "security"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-05T06:40:46.908Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 189235,
+      "forks": 19413,
+      "starsToday": 162,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen、Gemma 等大模型的开源工具，提供简单命令行与 API，快速部署推理。",
+      "tags": [
+        "llm",
+        "local-inference",
+        "go",
+        "cli",
+        "api"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-05T17:49:37.711Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "helm",
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30595,
+      "forks": 7952,
+      "starsToday": 17,
+      "topics": [],
+      "author": {
+        "name": "helm",
+        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
+        "url": "https://github.com/helm"
+      },
+      "summary": "Helm 是 Kubernetes 官方包管理器，用 Chart 模板化定义、安装和升级集群应用，简化 K8s 部署与版本管理。",
+      "tags": [
+        "kubernetes",
+        "package-manager",
+        "golang",
+        "devops",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T06:40:45.824Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "istio",
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38563,
+      "forks": 8469,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "istio",
+        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
+        "url": "https://github.com/istio"
+      },
+      "summary": "Istio 是开源服务网格平台，为微服务提供流量管理、安全认证、策略控制与可观测性，无需改动业务代码。",
+      "tags": [
+        "service-mesh",
+        "kubernetes",
+        "microservices",
+        "go",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-05T17:49:37.665Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "traefik",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 65980,
+      "forks": 6345,
+      "starsToday": 38,
+      "topics": [],
+      "author": {
+        "name": "traefik",
+        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
+        "url": "https://github.com/traefik"
+      },
+      "summary": "云原生反向代理与负载均衡器，自动发现容器与Kubernetes服务并动态配置路由，内置HTTPS与中间件。",
+      "tags": [
+        "proxy",
+        "kubernetes",
+        "golang",
+        "load-balancer",
+        "cloud-native"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-05T17:49:37.746Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "velociraptor",
+      "fullName": "Velocidex/velociraptor",
+      "url": "https://github.com/Velocidex/velociraptor",
+      "description": "Digging Deeper....",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4560,
+      "forks": 768,
+      "starsToday": 11,
+      "topics": [],
+      "author": {
+        "name": "Velocidex",
+        "avatar": "https://avatars.githubusercontent.com/u/3856546?s=40&amp;v=4",
+        "url": "https://github.com/Velocidex"
+      },
+      "summary": "Velociraptor 是用 Go 编写的端点可见性与数字取证平台，通过 VQL 查询语言在大规模终端上采集和分析系统状态，用于应急响应与威胁狩猎。",
+      "tags": [
+        "dfir",
+        "endpoint",
+        "security",
+        "vql",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T17:49:38.066Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1726,
+      "forks": 430,
+      "starsToday": 26,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板实现账号池可视化与配置热更新。",
+      "tags": [
+        "gateway",
+        "openai-api",
+        "go",
+        "proxy",
+        "dashboard"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-05T17:49:38.560Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "headscale",
+      "fullName": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46479,
+      "forks": 2707,
+      "starsToday": 59,
+      "topics": [],
+      "author": {
+        "name": "juanfont",
+        "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&amp;v=4",
+        "url": "https://github.com/juanfont"
+      },
+      "summary": "开源自托管的 Tailscale 控制服务器实现，让用户无需依赖官方服务即可搭建私有 WireGuard 网状网络。",
+      "tags": [
+        "tailscale",
+        "vpn",
+        "wireguard",
+        "self-hosted",
+        "networking",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-05T17:49:38.671Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "k3s",
+      "fullName": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34660,
+      "forks": 2803,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "k3s-io",
+        "avatar": "https://avatars.githubusercontent.com/u/370103?s=40&amp;v=4",
+        "url": "https://github.com/k3s-io"
+      },
+      "summary": "轻量级Kubernetes发行版，单二进制打包，适合边缘、IoT与资源受限环境快速部署生产级集群。",
+      "tags": [
+        "kubernetes",
+        "k3s",
+        "go",
+        "edge",
+        "container"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-05T17:49:38.696Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "argo-cd",
+      "fullName": "argoproj/argo-cd",
+      "url": "https://github.com/argoproj/argo-cd",
+      "description": "Declarative Continuous Deployment for Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 24759,
+      "forks": 8168,
+      "starsToday": 16,
+      "topics": [],
+      "author": {
+        "name": "argoproj",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/argoproj"
+      },
+      "summary": "基于 GitOps 的 Kubernetes 声明式持续部署工具，以 Git 仓库为唯一事实来源自动同步集群状态，支持多集群管理与可视化回滚。",
+      "tags": [
+        "kubernetes",
+        "gitops",
+        "cd",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-05T17:49:39.026Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59232,
+      "forks": 7799,
+      "starsToday": 65,
+      "topics": [],
+      "author": {
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
+      },
+      "summary": "开源可自托管的共享任务看板，让人与AI编码代理作为队友在同一看板协作分配任务。Go编写。",
+      "tags": [
+        "task-board",
+        "ai-agents",
+        "collaboration",
+        "self-hosted",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T06:40:45.903Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "linguo2625469/workbuddy2api-panel",
+      "url": "https://github.com/linguo2625469/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5076,
+      "forks": 1816,
+      "starsToday": 15,
+      "topics": [],
+      "author": {
+        "name": "linguo2625469",
+        "avatar": "https://avatars.githubusercontent.com/u/49717738?s=40&amp;v=4",
+        "url": "https://github.com/linguo2625469"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板可管理账号池与热更新配置。",
+      "tags": [
+        "gateway",
+        "openai-api",
+        "go",
+        "multi-account",
+        "admin-panel"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-05T17:49:39.497Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "artex-global",
       "fullName": "jiwoochris/artex-global",
@@ -146,62 +623,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "helm",
-      "fullName": "helm/helm",
-      "url": "https://github.com/helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30587,
-      "forks": 7952,
-      "starsToday": 13,
-      "topics": [],
-      "author": {
-        "name": "helm",
-        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
-        "url": "https://github.com/helm"
-      },
-      "summary": "Helm 是 Kubernetes 官方包管理器，用 Chart 模板化定义、安装和升级集群应用，简化 K8s 部署与版本管理。",
-      "tags": [
-        "kubernetes",
-        "package-manager",
-        "golang",
-        "devops",
-        "cli"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-05T06:40:45.824Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "multica",
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 59205,
-      "forks": 7793,
-      "starsToday": 197,
-      "topics": [],
-      "author": {
-        "name": "multica-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
-        "url": "https://github.com/multica-ai"
-      },
-      "summary": "开源可自托管的共享任务看板，让人与AI编码代理作为队友在同一看板协作分配任务。Go编写。",
-      "tags": [
-        "task-board",
-        "ai-agents",
-        "collaboration",
-        "self-hosted",
-        "go"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-05T06:40:45.903Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "WeKnora",
       "fullName": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
@@ -227,34 +648,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-05T06:40:46.115Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "age",
-      "fullName": "FiloSottile/age",
-      "url": "https://github.com/FiloSottile/age",
-      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 24731,
-      "forks": 706,
-      "starsToday": 51,
-      "topics": [],
-      "author": {
-        "name": "FiloSottile",
-        "avatar": "https://avatars.githubusercontent.com/u/1225294?s=40&amp;v=4",
-        "url": "https://github.com/FiloSottile"
-      },
-      "summary": "现代简洁的加密工具及 Go 库，密钥短小明确、无需配置，支持 UNIX 风格管道组合，适合文件与数据加密。",
-      "tags": [
-        "encryption",
-        "go",
-        "cli",
-        "crypto",
-        "security"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2026-12-05T06:40:46.908Z",
       "deepwikiAvailable": false
     },
     {
@@ -395,34 +788,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-05T06:40:47.914Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "goreleaser",
-      "fullName": "goreleaser/goreleaser",
-      "url": "https://github.com/goreleaser/goreleaser",
-      "description": "Release engineering, simplified",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 16187,
-      "forks": 1221,
-      "starsToday": 8,
-      "topics": [],
-      "author": {
-        "name": "goreleaser",
-        "avatar": "https://avatars.githubusercontent.com/u/245435?s=40&amp;v=4",
-        "url": "https://github.com/goreleaser"
-      },
-      "summary": "Go 编写的自动化发布工具，一条命令完成多平台交叉编译、打包、生成校验和与变更日志并发布到 GitHub 等平台，简化发布工程。",
-      "tags": [
-        "go",
-        "release",
-        "ci",
-        "build",
-        "devops"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-05T06:40:48.118Z",
       "deepwikiAvailable": false
     }
   ]
