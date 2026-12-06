@@ -2,8 +2,8 @@
   "date": "2026-12-06",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-06T06:26:37.986Z",
-  "enrichedAt": "2026-12-06T06:27:32.597Z",
+  "fetchedAt": "2026-12-06T17:42:41.117Z",
+  "enrichedAt": "2026-12-06T17:43:20.006Z",
   "repos": [
     {
       "name": "gortex",
@@ -12,8 +12,8 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2836,
-      "forks": 292,
+      "stars": 2844,
+      "forks": 294,
       "starsToday": 724,
       "topics": [],
       "author": {
@@ -41,8 +41,8 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12157,
-      "forks": 578,
+      "stars": 12180,
+      "forks": 581,
       "starsToday": 1880,
       "topics": [],
       "author": {
@@ -69,7 +69,7 @@
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 24765,
+      "stars": 24784,
       "forks": 707,
       "starsToday": 239,
       "topics": [],
@@ -91,14 +91,296 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "tinygo",
+      "fullName": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18193,
+      "forks": 1144,
+      "starsToday": 244,
+      "topics": [],
+      "author": {
+        "name": "tinygo-org",
+        "avatar": "https://avatars.githubusercontent.com/u/729697?s=40&amp;v=4",
+        "url": "https://github.com/tinygo-org"
+      },
+      "summary": "基于 LLVM 的 Go 编译器，面向微控制器、WebAssembly 和命令行工具等资源受限场景，生成极小体积二进制。",
+      "tags": [
+        "go",
+        "compiler",
+        "llvm",
+        "wasm",
+        "embedded",
+        "microcontroller"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-06T06:27:30.827Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "mcp-toolbox",
+      "fullName": "googleapis/mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 17106,
+      "forks": 1837,
+      "starsToday": 104,
+      "topics": [],
+      "author": {
+        "name": "googleapis",
+        "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&amp;v=4",
+        "url": "https://github.com/googleapis"
+      },
+      "summary": "面向数据库的开源MCP服务器，让AI代理安全连接并查询多种数据库，简化工具集成。",
+      "tags": [
+        "mcp",
+        "database",
+        "go",
+        "ai",
+        "server"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-06T06:27:31.692Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netdata",
+      "fullName": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 81800,
+      "forks": 6756,
+      "starsToday": 137,
+      "topics": [],
+      "author": {
+        "name": "netdata",
+        "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&amp;v=4",
+        "url": "https://github.com/netdata"
+      },
+      "summary": "开源全栈可观测性平台，秒级采集指标、日志、链路与流量，内置2000+集成，支持OpenTelemetry与AI SRE，单机即可部署。",
+      "tags": [
+        "observability",
+        "monitoring",
+        "metrics",
+        "opentelemetry",
+        "infrastructure"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-06T06:27:29.902Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-go",
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 197864,
+      "forks": 13826,
+      "starsToday": 1329,
+      "topics": [],
+      "author": {
+        "name": "avelino",
+        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
+        "url": "https://github.com/avelino"
+      },
+      "summary": "精选 Go 语言框架、库与软件资源大全，是查找 Go 生态工具的首选索引清单。",
+      "tags": [
+        "go",
+        "awesome-list",
+        "resources",
+        "libraries",
+        "curated"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-06T06:27:29.908Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12432,
+      "forks": 4401,
+      "starsToday": 85,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "Meshery 是云原生管理平台，统一管理 Kubernetes 与多种服务网格的部署、配置和性能测试。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "dashboard"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-06T06:27:31.350Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "httpsms",
+      "fullName": "NdoleStudio/httpsms",
+      "url": "https://github.com/NdoleStudio/httpsms",
+      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7187,
+      "forks": 1258,
+      "starsToday": 733,
+      "topics": [],
+      "author": {
+        "name": "NdoleStudio",
+        "avatar": "https://avatars.githubusercontent.com/u/4196457?s=40&amp;v=4",
+        "url": "https://github.com/NdoleStudio"
+      },
+      "summary": "通过简单 HTTP API 用安卓手机程序化收发短信，支持端到端加密，可自建短信网关。",
+      "tags": [
+        "sms",
+        "android",
+        "http-api",
+        "gateway",
+        "encryption"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-06T06:27:31.600Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "radar",
+      "fullName": "skyhook-io/radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4361,
+      "forks": 288,
+      "starsToday": 113,
+      "topics": [],
+      "author": {
+        "name": "skyhook-io",
+        "avatar": "https://avatars.githubusercontent.com/u/81293832?s=40&amp;v=4",
+        "url": "https://github.com/skyhook-io"
+      },
+      "summary": "开源Kubernetes可视化UI，单一Go二进制内置MCP服务器供AI代理调用，集成问题诊断、拓扑、事件时间线、Helm、GitOps与集群审计，快速定位故障与变更。",
+      "tags": [
+        "kubernetes",
+        "mcp",
+        "observability",
+        "go",
+        "devops",
+        "dashboard"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-06T17:43:19.049Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gopeed",
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29011,
+      "forks": 1902,
+      "starsToday": 768,
+      "topics": [],
+      "author": {
+        "name": "GopeedLab",
+        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
+        "url": "https://github.com/GopeedLab"
+      },
+      "summary": "基于 Go 与 Flutter 的跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力、HLS、FTP 和 ed2k 多协议下载。",
+      "tags": [
+        "download-manager",
+        "golang",
+        "flutter",
+        "bittorrent",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-06T06:27:30.054Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 125218,
+      "forks": 7348,
+      "starsToday": 1694,
+      "topics": [],
+      "author": {
+        "name": "JuliusBrussee",
+        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
+        "url": "https://github.com/JuliusBrussee"
+      },
+      "summary": "面向编码智能体的技能与本地代理，压缩回答和工具输出以节省token，原始内容可完整还原。",
+      "tags": [
+        "llm",
+        "proxy",
+        "tokens",
+        "coding-agent",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-06T17:43:19.004Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59300,
+      "forks": 7806,
+      "starsToday": 1016,
+      "topics": [],
+      "author": {
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
+      },
+      "summary": "开源可自托管的共享任务看板，让人与AI编码代理作为队友协同处理任务，统一调度与进度跟踪。",
+      "tags": [
+        "task-board",
+        "ai-agents",
+        "self-hosted",
+        "collaboration",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-06T17:43:19.039Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "grafana",
       "fullName": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78470,
-      "forks": 15084,
+      "stars": 78477,
+      "forks": 15086,
       "starsToday": 315,
       "topics": [],
       "author": {
@@ -117,6 +399,91 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-06T06:27:28.988Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-ai-agents",
+      "fullName": "slavakurilyak/awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "description": "Awesome list of 300+ agentic AI resources",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3080,
+      "forks": 808,
+      "starsToday": 106,
+      "topics": [],
+      "author": {
+        "name": "slavakurilyak",
+        "avatar": "https://avatars.githubusercontent.com/u/6625584?s=40&amp;v=4",
+        "url": "https://github.com/slavakurilyak"
+      },
+      "summary": "收录300多个AI智能体（Agent）相关资源的精选清单，涵盖框架、工具与学习资料，便于快速检索与选型。",
+      "tags": [
+        "awesome-list",
+        "ai-agents",
+        "llm",
+        "resources",
+        "agents"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-06T17:43:18.973Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40435,
+      "forks": 2276,
+      "starsToday": 89,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "受 Express 启发的 Go 高性能 Web 框架，API 简洁、基于 fasthttp，适合快速构建高并发 HTTP 服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "fasthttp",
+        "backend"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-06T17:43:19.883Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "trainer",
+      "fullName": "kubeflow/trainer",
+      "url": "https://github.com/kubeflow/trainer",
+      "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2299,
+      "forks": 1148,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "kubeflow",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/kubeflow"
+      },
+      "summary": "Kubeflow Trainer 是 Kubernetes 上的分布式 AI 模型训练与 LLM 微调框架，用 Go 编写，提供声明式训练任务编排与多框架支持。",
+      "tags": [
+        "kubernetes",
+        "kubeflow",
+        "distributed-training",
+        "llm",
+        "go",
+        "mlops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-06T17:43:20.006Z",
       "deepwikiAvailable": false
     },
     {
@@ -145,147 +512,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-06T06:27:29.929Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gopeed",
-      "fullName": "GopeedLab/gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 28937,
-      "forks": 1897,
-      "starsToday": 768,
-      "topics": [],
-      "author": {
-        "name": "GopeedLab",
-        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
-        "url": "https://github.com/GopeedLab"
-      },
-      "summary": "基于 Go 与 Flutter 的跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力、HLS、FTP 和 ed2k 多协议下载。",
-      "tags": [
-        "download-manager",
-        "golang",
-        "flutter",
-        "bittorrent",
-        "cross-platform"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-06T06:27:30.054Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "netdata",
-      "fullName": "netdata/netdata",
-      "url": "https://github.com/netdata/netdata",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 81795,
-      "forks": 6756,
-      "starsToday": 137,
-      "topics": [],
-      "author": {
-        "name": "netdata",
-        "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&amp;v=4",
-        "url": "https://github.com/netdata"
-      },
-      "summary": "开源全栈可观测性平台，秒级采集指标、日志、链路与流量，内置2000+集成，支持OpenTelemetry与AI SRE，单机即可部署。",
-      "tags": [
-        "observability",
-        "monitoring",
-        "metrics",
-        "opentelemetry",
-        "infrastructure"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-06T06:27:29.902Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "awesome-go",
-      "fullName": "avelino/awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 197768,
-      "forks": 13821,
-      "starsToday": 1329,
-      "topics": [],
-      "author": {
-        "name": "avelino",
-        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
-        "url": "https://github.com/avelino"
-      },
-      "summary": "精选 Go 语言框架、库与软件资源大全，是查找 Go 生态工具的首选索引清单。",
-      "tags": [
-        "go",
-        "awesome-list",
-        "resources",
-        "libraries",
-        "curated"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-06T06:27:29.908Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "meshery",
-      "fullName": "meshery/meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12426,
-      "forks": 4393,
-      "starsToday": 85,
-      "topics": [],
-      "author": {
-        "name": "meshery",
-        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
-        "url": "https://github.com/meshery"
-      },
-      "summary": "Meshery 是云原生管理平台，统一管理 Kubernetes 与多种服务网格的部署、配置和性能测试。",
-      "tags": [
-        "kubernetes",
-        "service-mesh",
-        "cloud-native",
-        "go",
-        "dashboard"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-06T06:27:31.350Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "tinygo",
-      "fullName": "tinygo-org/tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 18190,
-      "forks": 1143,
-      "starsToday": 244,
-      "topics": [],
-      "author": {
-        "name": "tinygo-org",
-        "avatar": "https://avatars.githubusercontent.com/u/729697?s=40&amp;v=4",
-        "url": "https://github.com/tinygo-org"
-      },
-      "summary": "基于 LLVM 的 Go 编译器，面向微控制器、WebAssembly 和命令行工具等资源受限场景，生成极小体积二进制。",
-      "tags": [
-        "go",
-        "compiler",
-        "llvm",
-        "wasm",
-        "embedded",
-        "microcontroller"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-06T06:27:30.827Z",
       "deepwikiAvailable": false
     },
     {
@@ -346,34 +572,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "httpsms",
-      "fullName": "NdoleStudio/httpsms",
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7163,
-      "forks": 1254,
-      "starsToday": 733,
-      "topics": [],
-      "author": {
-        "name": "NdoleStudio",
-        "avatar": "https://avatars.githubusercontent.com/u/4196457?s=40&amp;v=4",
-        "url": "https://github.com/NdoleStudio"
-      },
-      "summary": "通过简单 HTTP API 用安卓手机程序化收发短信，支持端到端加密，可自建短信网关。",
-      "tags": [
-        "sms",
-        "android",
-        "http-api",
-        "gateway",
-        "encryption"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-06T06:27:31.600Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "traefik",
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
@@ -399,34 +597,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-06T06:27:31.800Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "mcp-toolbox",
-      "fullName": "googleapis/mcp-toolbox",
-      "url": "https://github.com/googleapis/mcp-toolbox",
-      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 17081,
-      "forks": 1831,
-      "starsToday": 104,
-      "topics": [],
-      "author": {
-        "name": "googleapis",
-        "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&amp;v=4",
-        "url": "https://github.com/googleapis"
-      },
-      "summary": "面向数据库的开源MCP服务器，让AI代理安全连接并查询多种数据库，简化工具集成。",
-      "tags": [
-        "mcp",
-        "database",
-        "go",
-        "ai",
-        "server"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-06T06:27:31.692Z",
       "deepwikiAvailable": false
     },
     {
