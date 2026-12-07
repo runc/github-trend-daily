@@ -2,9 +2,233 @@
   "date": "2026-12-07",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-07T06:55:42.963Z",
-  "enrichedAt": "2026-12-07T06:56:30.347Z",
+  "fetchedAt": "2026-12-07T22:35:54.409Z",
+  "enrichedAt": "2026-12-07T22:36:29.782Z",
   "repos": [
+    {
+      "name": "awesome-go",
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 198167,
+      "forks": 13874,
+      "starsToday": 210,
+      "topics": [],
+      "author": {
+        "name": "avelino",
+        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
+        "url": "https://github.com/avelino"
+      },
+      "summary": "精选 Go 语言框架、库与软件的资源清单，是查找 Go 生态优质项目的权威索引。",
+      "tags": [
+        "go",
+        "awesome-list",
+        "resources",
+        "libraries",
+        "frameworks"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-07T22:36:26.334Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "k3s",
+      "fullName": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34712,
+      "forks": 2809,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "k3s-io",
+        "avatar": "https://avatars.githubusercontent.com/u/370103?s=40&amp;v=4",
+        "url": "https://github.com/k3s-io"
+      },
+      "summary": "轻量级Kubernetes发行版，单二进制打包，适合边缘、IoT和资源受限环境快速部署生产级集群。",
+      "tags": [
+        "kubernetes",
+        "golang",
+        "edge",
+        "container",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:26.580Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-beacon",
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4180,
+      "forks": 377,
+      "starsToday": 78,
+      "topics": [],
+      "author": {
+        "name": "Asymptote-Labs",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/Asymptote-Labs"
+      },
+      "summary": "跨框架的AI Agent自进化记忆层，让不同Agent共享并持续优化长期记忆。",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "go",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-07T06:56:30.347Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "simplebank",
+      "fullName": "techschool/simplebank",
+      "url": "https://github.com/techschool/simplebank",
+      "description": "Backend master class: build a simple bank service in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6859,
+      "forks": 1143,
+      "starsToday": 44,
+      "topics": [],
+      "author": {
+        "name": "techschool",
+        "avatar": "https://avatars.githubusercontent.com/u/58562849?s=40&amp;v=4",
+        "url": "https://github.com/techschool"
+      },
+      "summary": "Go 后端实战教程项目，用 Go 从零构建一个简易银行服务，涵盖数据库、API、测试、Docker 与 CI，适合系统学习后端开发。",
+      "tags": [
+        "go",
+        "backend",
+        "tutorial",
+        "postgresql",
+        "api"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T22:36:26.475Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "helm",
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30633,
+      "forks": 7962,
+      "starsToday": 16,
+      "topics": [],
+      "author": {
+        "name": "helm",
+        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
+        "url": "https://github.com/helm"
+      },
+      "summary": "Helm 是 Kubernetes 的包管理器，用 Chart 模板化定义、安装和升级应用，简化 K8s 部署与版本管理。",
+      "tags": [
+        "kubernetes",
+        "package-manager",
+        "go",
+        "devops",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T22:36:26.579Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "easy-stock",
+      "fullName": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "description": "A股 AI 投研",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2194,
+      "forks": 251,
+      "starsToday": 37,
+      "topics": [],
+      "author": {
+        "name": "jundizhou",
+        "avatar": "https://avatars.githubusercontent.com/u/92794317?s=40&amp;v=4",
+        "url": "https://github.com/jundizhou"
+      },
+      "summary": "基于Go的A股AI投研工具，整合行情数据与大模型分析，辅助选股与投资决策。",
+      "tags": [
+        "stock",
+        "ai",
+        "go",
+        "finance",
+        "trading"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-07T22:36:27.329Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sing-box",
+      "fullName": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40679,
+      "forks": 5068,
+      "starsToday": 54,
+      "topics": [],
+      "author": {
+        "name": "SagerNet",
+        "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&amp;v=4",
+        "url": "https://github.com/SagerNet"
+      },
+      "summary": "Go 编写的通用代理平台，整合多种协议与传输方式，可灵活搭建代理服务与客户端。",
+      "tags": [
+        "proxy",
+        "go",
+        "networking",
+        "vpn",
+        "shadowsocks"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:27.434Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bettercap",
+      "fullName": "bettercap/bettercap",
+      "url": "https://github.com/bettercap/bettercap",
+      "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 20426,
+      "forks": 1763,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "bettercap",
+        "avatar": "https://avatars.githubusercontent.com/u/86922?s=40&amp;v=4",
+        "url": "https://github.com/bettercap"
+      },
+      "summary": "基于Go的模块化网络侦察与中间人攻击框架，支持WiFi、BLE、HID、CAN总线和IPv4/IPv6，集探测、嗅探与攻击于一体。",
+      "tags": [
+        "security",
+        "mitm",
+        "network",
+        "wifi",
+        "golang"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T22:36:27.530Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "gopeed",
       "fullName": "GopeedLab/gopeed",
@@ -12,9 +236,9 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29090,
-      "forks": 1912,
-      "starsToday": 128,
+      "stars": 29166,
+      "forks": 1918,
+      "starsToday": 153,
       "topics": [],
       "author": {
         "name": "GopeedLab",
@@ -31,6 +255,286 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-07T06:56:24.263Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 189507,
+      "forks": 19462,
+      "starsToday": 149,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地运行大语言模型的工具，一条命令即可下载并启动 Qwen、Gemma、DeepSeek 等开源模型，提供简洁 API 与 OpenAI 兼容接口。",
+      "tags": [
+        "llm",
+        "go",
+        "local-inference",
+        "self-hosted",
+        "api"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-07T06:56:24.218Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "anubis",
+      "fullName": "TecharoHQ/anubis",
+      "url": "https://github.com/TecharoHQ/anubis",
+      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 24677,
+      "forks": 856,
+      "starsToday": 34,
+      "topics": [],
+      "author": {
+        "name": "TecharoHQ",
+        "avatar": "https://avatars.githubusercontent.com/u/529003?s=40&amp;v=4",
+        "url": "https://github.com/TecharoHQ"
+      },
+      "summary": "用Go编写的HTTP中间件，通过工作量证明挑战甄别并拦截AI爬虫，保护网站内容不被抓取。",
+      "tags": [
+        "go",
+        "anti-bot",
+        "crawler",
+        "proof-of-work",
+        "middleware"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:27.607Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3446,
+      "forks": 658,
+      "starsToday": 16,
+      "topics": [],
+      "author": {
+        "name": "Armur-Ai",
+        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
+        "url": "https://github.com/Armur-Ai"
+      },
+      "summary": "开源自主AI渗透测试工具，由侦察、利用、报告多智能体协同测试Web与API，并用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI及本地Ollama模型。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-07T06:56:25.442Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Xray-core",
+      "fullName": "XTLS/Xray-core",
+      "url": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 43375,
+      "forks": 6241,
+      "starsToday": 24,
+      "topics": [],
+      "author": {
+        "name": "XTLS",
+        "avatar": "https://avatars.githubusercontent.com/u/63339210?s=40&amp;v=4",
+        "url": "https://github.com/XTLS"
+      },
+      "summary": "Go 编写的网络代理平台，兼容 v2ray-core 并支持 XTLS 等协议，用于构建灵活的网络传输与代理方案。",
+      "tags": [
+        "proxy",
+        "golang",
+        "networking",
+        "v2ray",
+        "xtls"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:28.337Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "AIStudio2API",
+      "fullName": "Mag1cFall/AIStudio2API",
+      "url": "https://github.com/Mag1cFall/AIStudio2API",
+      "description": "将AI Studio Playground和Build反代成API | AI Studio to OpenAI, Anthropic & Gemini Compatible API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1369,
+      "forks": 272,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "Mag1cFall",
+        "avatar": "https://avatars.githubusercontent.com/u/107487022?s=40&amp;v=4",
+        "url": "https://github.com/Mag1cFall"
+      },
+      "summary": "用Go将Google AI Studio Playground与Build反代为API，兼容OpenAI、Anthropic和Gemini接口格式，便于本地调用。",
+      "tags": [
+        "go",
+        "api",
+        "proxy",
+        "openai",
+        "gemini"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T22:36:28.484Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "flux2",
+      "fullName": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8588,
+      "forks": 840,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "fluxcd",
+        "avatar": "https://avatars.githubusercontent.com/u/3797675?s=40&amp;v=4",
+        "url": "https://github.com/fluxcd"
+      },
+      "summary": "基于 GitOps Toolkit 的 Kubernetes 持续交付工具，通过声明式配置与 Git 仓库同步实现自动化部署与状态收敛。",
+      "tags": [
+        "kubernetes",
+        "gitops",
+        "continuous-delivery",
+        "go",
+        "cli"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:28.941Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "osv.dev",
+      "fullName": "google/osv.dev",
+      "url": "https://github.com/google/osv.dev",
+      "description": "Open source vulnerability DB and triage service.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3122,
+      "forks": 404,
+      "starsToday": 9,
+      "topics": [],
+      "author": {
+        "name": "google",
+        "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4",
+        "url": "https://github.com/google"
+      },
+      "summary": "开源漏洞数据库与分诊服务，聚合多源漏洞信息并提供 API 与扫描工具，帮助开发者发现依赖中的已知安全问题。",
+      "tags": [
+        "security",
+        "vulnerability",
+        "database",
+        "go",
+        "osv"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T06:56:29.002Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "trufflehog",
+      "fullName": "trufflesecurity/trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29919,
+      "forks": 2849,
+      "starsToday": 25,
+      "topics": [],
+      "author": {
+        "name": "trufflesecurity",
+        "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&amp;v=4",
+        "url": "https://github.com/trufflesecurity"
+      },
+      "summary": "Go 编写的密钥泄露扫描工具，可在代码库、文件系统和 CI 中查找并验证泄露的凭据，支持 800+ 检测器与实时校验。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "golang",
+        "credentials"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T22:36:28.744Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rancher",
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26120,
+      "forks": 3249,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "rancher",
+        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
+        "url": "https://github.com/rancher"
+      },
+      "summary": "Rancher 是开源容器管理平台，统一部署运维多集群 Kubernetes，提供集群管理、权限控制与应用编排能力。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "devops",
+        "orchestration",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:29.362Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "llama-swap",
+      "fullName": "mostlygeek/llama-swap",
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6421,
+      "forks": 574,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "mostlygeek",
+        "avatar": "https://avatars.githubusercontent.com/u/83972?s=40&amp;v=4",
+        "url": "https://github.com/mostlygeek"
+      },
+      "summary": "Go 编写的本地 AI 模型代理，按需自动切换加载不同模型，兼容多种推理服务器，开箱即用。",
+      "tags": [
+        "llm",
+        "proxy",
+        "go",
+        "local-ai",
+        "model-switching"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:29.782Z",
       "deepwikiAvailable": false
     },
     {
@@ -62,34 +566,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 189415,
-      "forks": 19444,
-      "starsToday": 146,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地运行大语言模型的工具，一条命令即可下载并启动 Qwen、Gemma、DeepSeek 等开源模型，提供简洁 API 与 OpenAI 兼容接口。",
-      "tags": [
-        "llm",
-        "go",
-        "local-inference",
-        "self-hosted",
-        "api"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-07T06:56:24.218Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "beszel",
       "fullName": "henrygd/beszel",
       "url": "https://github.com/henrygd/beszel",
@@ -115,34 +591,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-07T06:56:24.425Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Pentest-Swarm-AI",
-      "fullName": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3441,
-      "forks": 657,
-      "starsToday": 35,
-      "topics": [],
-      "author": {
-        "name": "Armur-Ai",
-        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
-        "url": "https://github.com/Armur-Ai"
-      },
-      "summary": "开源自主AI渗透测试工具，由侦察、利用、报告多智能体协同测试Web与API，并用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI及本地Ollama模型。",
-      "tags": [
-        "security",
-        "pentest",
-        "ai-agents",
-        "golang",
-        "llm"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-07T06:56:25.442Z",
       "deepwikiAvailable": false
     },
     {
@@ -398,34 +846,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "osv.dev",
-      "fullName": "google/osv.dev",
-      "url": "https://github.com/google/osv.dev",
-      "description": "Open source vulnerability DB and triage service.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3119,
-      "forks": 405,
-      "starsToday": 4,
-      "topics": [],
-      "author": {
-        "name": "google",
-        "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4",
-        "url": "https://github.com/google"
-      },
-      "summary": "开源漏洞数据库与分诊服务，聚合多源漏洞信息并提供 API 与扫描工具，帮助开发者发现依赖中的已知安全问题。",
-      "tags": [
-        "security",
-        "vulnerability",
-        "database",
-        "go",
-        "osv"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-07T06:56:29.002Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "server",
       "fullName": "gotify/server",
       "url": "https://github.com/gotify/server",
@@ -480,34 +900,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-07T06:56:30.267Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "agent-beacon",
-      "fullName": "Asymptote-Labs/agent-beacon",
-      "url": "https://github.com/Asymptote-Labs/agent-beacon",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4123,
-      "forks": 367,
-      "starsToday": 65,
-      "topics": [],
-      "author": {
-        "name": "Asymptote-Labs",
-        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-        "url": "https://github.com/Asymptote-Labs"
-      },
-      "summary": "跨框架的AI Agent自进化记忆层，让不同Agent共享并持续优化长期记忆。",
-      "tags": [
-        "ai",
-        "agents",
-        "memory",
-        "go",
-        "llm"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-07T06:56:30.347Z",
       "deepwikiAvailable": false
     }
   ]

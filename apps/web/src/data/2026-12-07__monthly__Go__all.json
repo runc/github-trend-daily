@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "since": "monthly",
   "language": "Go",
-  "fetchedAt": "2026-12-07T06:55:42.963Z",
-  "enrichedAt": "2026-12-07T06:57:44.333Z",
+  "fetchedAt": "2026-12-07T22:35:54.409Z",
+  "enrichedAt": "2026-12-07T22:36:53.277Z",
   "repos": [
     {
       "name": "artex-global",
@@ -12,8 +12,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6055,
-      "forks": 4429,
+      "stars": 6093,
+      "forks": 4440,
       "starsToday": 3277,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47560,
-      "forks": 9524,
+      "stars": 47590,
+      "forks": 9500,
       "starsToday": 813,
       "topics": [],
       "author": {
@@ -68,8 +68,8 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18209,
-      "forks": 1786,
+      "stars": 18224,
+      "forks": 1789,
       "starsToday": 1760,
       "topics": [],
       "author": {
@@ -90,14 +90,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 125434,
+      "forks": 7361,
+      "starsToday": 7837,
+      "topics": [],
+      "author": {
+        "name": "JuliusBrussee",
+        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
+        "url": "https://github.com/JuliusBrussee"
+      },
+      "summary": "面向编码智能体的技能与本地代理，压缩回答和工具输出以节省token，且原文可完整还原。",
+      "tags": [
+        "llm",
+        "proxy",
+        "token-saving",
+        "coding-agent",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T06:57:39.043Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "grafana",
       "fullName": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78508,
-      "forks": 15086,
+      "stars": 78523,
+      "forks": 15096,
       "starsToday": 1033,
       "topics": [],
       "author": {
@@ -119,42 +147,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "caveman",
-      "fullName": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 125297,
-      "forks": 7356,
-      "starsToday": 7837,
-      "topics": [],
-      "author": {
-        "name": "JuliusBrussee",
-        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
-        "url": "https://github.com/JuliusBrussee"
-      },
-      "summary": "面向编码智能体的技能与本地代理，压缩回答和工具输出以节省token，且原文可完整还原。",
-      "tags": [
-        "llm",
-        "proxy",
-        "token-saving",
-        "coding-agent",
-        "go"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-07T06:57:39.043Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "tailscale",
       "fullName": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40446,
-      "forks": 3656,
+      "stars": 40485,
+      "forks": 3665,
       "starsToday": 1799,
       "topics": [],
       "author": {
@@ -175,14 +175,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "traefik",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66040,
+      "forks": 6348,
+      "starsToday": 656,
+      "topics": [],
+      "author": {
+        "name": "traefik",
+        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
+        "url": "https://github.com/traefik"
+      },
+      "summary": "云原生反向代理与负载均衡器，自动发现容器与K8s服务并动态配置路由，内置HTTPS与中间件。",
+      "tags": [
+        "proxy",
+        "kubernetes",
+        "golang",
+        "reverse-proxy",
+        "load-balancer"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T06:57:40.755Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "magpie",
       "fullName": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 46381,
-      "forks": 4298,
+      "stars": 46574,
+      "forks": 4322,
       "starsToday": 15528,
       "topics": [],
       "author": {
@@ -209,8 +237,8 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8837,
-      "forks": 993,
+      "stars": 8853,
+      "forks": 997,
       "starsToday": 2724,
       "topics": [],
       "author": {
@@ -231,70 +259,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "multica",
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 59357,
-      "forks": 7817,
-      "starsToday": 4383,
-      "topics": [],
-      "author": {
-        "name": "multica-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
-        "url": "https://github.com/multica-ai"
-      },
-      "summary": "开源可自托管的共享任务看板，让人类与AI编码代理作为队友协同处理任务。Go编写，支持多代理协作调度。",
-      "tags": [
-        "task-board",
-        "ai-agents",
-        "self-hosted",
-        "go",
-        "collaboration"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-07T06:57:40.735Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "traefik",
-      "fullName": "traefik/traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 66021,
-      "forks": 6348,
-      "starsToday": 656,
-      "topics": [],
-      "author": {
-        "name": "traefik",
-        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
-        "url": "https://github.com/traefik"
-      },
-      "summary": "云原生反向代理与负载均衡器，自动发现容器与K8s服务并动态配置路由，内置HTTPS与中间件。",
-      "tags": [
-        "proxy",
-        "kubernetes",
-        "golang",
-        "reverse-proxy",
-        "load-balancer"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-07T06:57:40.755Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "gemini-api-cli",
       "fullName": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4957,
-      "forks": 348,
+      "stars": 4974,
+      "forks": 349,
       "starsToday": 4519,
       "topics": [],
       "author": {
@@ -321,8 +293,8 @@
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 39331,
-      "forks": 6076,
+      "stars": 39314,
+      "forks": 6043,
       "starsToday": 1802,
       "topics": [],
       "author": {
@@ -349,8 +321,8 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 10898,
-      "forks": 566,
+      "stars": 10909,
+      "forks": 547,
       "starsToday": 2729,
       "topics": [],
       "author": {
@@ -377,8 +349,8 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12210,
-      "forks": 583,
+      "stars": 12268,
+      "forks": 588,
       "starsToday": 3466,
       "topics": [],
       "author": {
@@ -399,14 +371,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "gitleaks",
+      "fullName": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 31635,
+      "forks": 2464,
+      "starsToday": 922,
+      "topics": [],
+      "author": {
+        "name": "gitleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/gitleaks"
+      },
+      "summary": "Gitleaks 是用 Go 编写的密钥扫描工具，可在代码仓库、文件和提交历史中检测硬编码的密码、API Key 等敏感信息，支持 CI 集成与自定义规则。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "go",
+        "ci"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T06:57:42.776Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "ollama",
       "fullName": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 189415,
-      "forks": 19444,
+      "stars": 189507,
+      "forks": 19461,
       "starsToday": 4216,
       "topics": [],
       "author": {
@@ -427,31 +427,145 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "gitleaks",
-      "fullName": "gitleaks/gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 31609,
-      "forks": 2458,
-      "starsToday": 922,
+      "stars": 59444,
+      "forks": 7830,
+      "starsToday": 4383,
       "topics": [],
       "author": {
-        "name": "gitleaks",
-        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
-        "url": "https://github.com/gitleaks"
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
       },
-      "summary": "Gitleaks 是用 Go 编写的密钥扫描工具，可在代码仓库、文件和提交历史中检测硬编码的密码、API Key 等敏感信息，支持 CI 集成与自定义规则。",
+      "summary": "开源可自托管的共享任务看板，让人类与AI编码代理作为队友协同处理任务。Go编写，支持多代理协作调度。",
       "tags": [
-        "security",
-        "secrets",
-        "scanner",
+        "task-board",
+        "ai-agents",
+        "self-hosted",
         "go",
-        "ci"
+        "collaboration"
       ],
       "category": "DevTool",
-      "enrichedAt": "2026-12-07T06:57:42.776Z",
+      "enrichedAt": "2026-12-07T06:57:40.735Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agentmesh",
+      "fullName": "google/agentmesh",
+      "url": "https://github.com/google/agentmesh",
+      "description": "Agent Mesh",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1901,
+      "forks": 261,
+      "starsToday": 722,
+      "topics": [],
+      "author": {
+        "name": "google",
+        "avatar": "https://avatars.githubusercontent.com/u/6450081?s=40&amp;v=4",
+        "url": "https://github.com/google"
+      },
+      "summary": "Google开源的Go语言Agent Mesh框架，为多AI智能体提供互联互通与协作的通信基础设施。",
+      "tags": [
+        "agents",
+        "go",
+        "multi-agent",
+        "framework",
+        "google"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-07T22:36:53.151Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netdata",
+      "fullName": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 81814,
+      "forks": 6760,
+      "starsToday": 613,
+      "topics": [],
+      "author": {
+        "name": "netdata",
+        "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&amp;v=4",
+        "url": "https://github.com/netdata"
+      },
+      "summary": "开源全栈可观测性平台，实时采集指标、日志、链路与网络流量，内置2000+集成与AI运维告警，秒级定位基础设施与APM问题。",
+      "tags": [
+        "observability",
+        "monitoring",
+        "metrics",
+        "opentelemetry",
+        "infrastructure",
+        "apm"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T06:57:43.887Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40080,
+      "forks": 1010,
+      "starsToday": 1049,
+      "topics": [],
+      "author": {
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
+      },
+      "summary": "Trivy 是 Go 编写的全能安全扫描器，可检测容器、Kubernetes、代码仓库与云环境中的漏洞、配置错误、密钥并生成 SBOM。",
+      "tags": [
+        "security",
+        "scanner",
+        "vulnerability",
+        "sbom",
+        "kubernetes",
+        "golang"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-07T06:57:44.333Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "moby",
+      "fullName": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 72374,
+      "forks": 19349,
+      "starsToday": 216,
+      "topics": [],
+      "author": {
+        "name": "moby",
+        "avatar": "https://avatars.githubusercontent.com/u/1804568?s=40&amp;v=4",
+        "url": "https://github.com/moby"
+      },
+      "summary": "Moby 是容器生态的协作开源项目，提供构建自定义容器系统所需的组件与框架，是 Docker 引擎的上游基础。",
+      "tags": [
+        "docker",
+        "containers",
+        "go",
+        "infrastructure",
+        "orchestration"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-07T22:36:53.277Z",
       "deepwikiAvailable": false
     },
     {
@@ -484,35 +598,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "netdata",
-      "fullName": "netdata/netdata",
-      "url": "https://github.com/netdata/netdata",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 81808,
-      "forks": 6756,
-      "starsToday": 613,
-      "topics": [],
-      "author": {
-        "name": "netdata",
-        "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&amp;v=4",
-        "url": "https://github.com/netdata"
-      },
-      "summary": "开源全栈可观测性平台，实时采集指标、日志、链路与网络流量，内置2000+集成与AI运维告警，秒级定位基础设施与APM问题。",
-      "tags": [
-        "observability",
-        "monitoring",
-        "metrics",
-        "opentelemetry",
-        "infrastructure",
-        "apm"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-07T06:57:43.887Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "headscale",
       "fullName": "juanfont/headscale",
       "url": "https://github.com/juanfont/headscale",
@@ -538,35 +623,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-07T06:57:43.715Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "trivy",
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40068,
-      "forks": 1004,
-      "starsToday": 1049,
-      "topics": [],
-      "author": {
-        "name": "aquasecurity",
-        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
-        "url": "https://github.com/aquasecurity"
-      },
-      "summary": "Trivy 是 Go 编写的全能安全扫描器，可检测容器、Kubernetes、代码仓库与云环境中的漏洞、配置错误、密钥并生成 SBOM。",
-      "tags": [
-        "security",
-        "scanner",
-        "vulnerability",
-        "sbom",
-        "kubernetes",
-        "golang"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-07T06:57:44.333Z",
       "deepwikiAvailable": false
     }
   ]
