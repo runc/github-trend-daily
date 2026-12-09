@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-09",
+  "since": "daily",
+  "language": "Go",
+  "fetchedAt": "2026-12-09T10:16:57.225Z",
+  "enrichedAt": "2026-12-09T10:17:47.229Z",
+  "repos": [
+    {
+      "name": "helm",
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30815,
+      "forks": 7997,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "helm",
+        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
+        "url": "https://github.com/helm"
+      },
+      "summary": "Kubernetes 官方包管理器，用 Chart 模板化定义、打包与发布应用，实现集群部署的版本化与回滚。",
+      "tags": [
+        "kubernetes",
+        "package-manager",
+        "go",
+        "devops",
+        "deployment"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:40.655Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "flux2",
+      "fullName": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8782,
+      "forks": 868,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "fluxcd",
+        "avatar": "https://avatars.githubusercontent.com/u/3797675?s=40&amp;v=4",
+        "url": "https://github.com/fluxcd"
+      },
+      "summary": "基于 GitOps Toolkit 的 Kubernetes 持续交付工具，通过 Git 仓库声明式同步集群状态，实现自动化部署与漂移检测。",
+      "tags": [
+        "kubernetes",
+        "gitops",
+        "continuous-delivery",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:40.737Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rancher",
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26288,
+      "forks": 3279,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "rancher",
+        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
+        "url": "https://github.com/rancher"
+      },
+      "summary": "开源容器管理平台，统一部署运维Kubernetes集群与工作负载，支持多集群纳管与Rancher UI。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "devops",
+        "orchestration",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:40.412Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "harbor",
+      "fullName": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30141,
+      "forks": 5511,
+      "starsToday": 24,
+      "topics": [],
+      "author": {
+        "name": "goharbor",
+        "avatar": "https://avatars.githubusercontent.com/u/5835782?s=40&amp;v=4",
+        "url": "https://github.com/goharbor"
+      },
+      "summary": "Harbor 是 CNCF 毕业的开源容器镜像仓库，支持 OCI 制品管理，内置策略、RBAC、漏洞扫描与镜像签名，保障镜像安全。",
+      "tags": [
+        "registry",
+        "containers",
+        "kubernetes",
+        "security",
+        "oci",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:40.796Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prometheus",
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68489,
+      "forks": 11159,
+      "starsToday": 43,
+      "topics": [],
+      "author": {
+        "name": "prometheus",
+        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
+        "url": "https://github.com/prometheus"
+      },
+      "summary": "Prometheus 开源监控系统与时序数据库，通过指标采集、PromQL 查询和告警规则实现云原生可观测性，是 CNCF 毕业项目与行业事实标准。",
+      "tags": [
+        "monitoring",
+        "metrics",
+        "time-series",
+        "promql",
+        "observability",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:41.840Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "loki",
+      "fullName": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29612,
+      "forks": 4270,
+      "starsToday": 29,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "Loki 是 Grafana 出品的日志聚合系统，借鉴 Prometheus 的标签索引思路，低成本存储与查询海量日志。",
+      "tags": [
+        "logging",
+        "observability",
+        "prometheus",
+        "grafana",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:42.016Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "vault",
+      "fullName": "hashicorp/vault",
+      "url": "https://github.com/hashicorp/vault",
+      "description": "A tool for secrets management, encryption as a service, and privileged access management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36624,
+      "forks": 4848,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "hashicorp",
+        "avatar": "https://avatars.githubusercontent.com/u/28627?s=40&amp;v=4",
+        "url": "https://github.com/hashicorp"
+      },
+      "summary": "HashiCorp 开源密钥管理平台，提供机密信息存储、加密即服务与特权访问管理，支持动态凭证与多种认证后端。",
+      "tags": [
+        "secrets",
+        "security",
+        "encryption",
+        "go",
+        "access-management"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:42.657Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-go",
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 198572,
+      "forks": 13920,
+      "starsToday": 395,
+      "topics": [],
+      "author": {
+        "name": "avelino",
+        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
+        "url": "https://github.com/avelino"
+      },
+      "summary": "精选的 Go 语言框架、库与软件资源清单，是 Go 开发者查找工具与生态项目的权威索引。",
+      "tags": [
+        "go",
+        "awesome-list",
+        "resources",
+        "libraries",
+        "frameworks"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-09T10:17:42.298Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59027,
+      "forks": 4665,
+      "starsToday": 278,
+      "topics": [],
+      "author": {
+        "name": "alibaba",
+        "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4",
+        "url": "https://github.com/alibaba"
+      },
+      "summary": "阿里开源的大规模代码审查工具，确定性流水线加LLM Agent混合架构，支持行级精准评论与多语言安全规则集，兼容OpenAI与Anthropic。",
+      "tags": [
+        "code-review",
+        "llm",
+        "go",
+        "static-analysis",
+        "security"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-09T10:17:43.130Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gorm",
+      "fullName": "go-gorm/gorm",
+      "url": "https://github.com/go-gorm/gorm",
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40020,
+      "forks": 4260,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "go-gorm",
+        "avatar": "https://avatars.githubusercontent.com/u/6843?s=40&amp;v=4",
+        "url": "https://github.com/go-gorm"
+      },
+      "summary": "Go 语言主流 ORM 库，以开发者友好为设计目标，支持关联、钩子、事务与自动迁移，大幅简化数据库操作。",
+      "tags": [
+        "go",
+        "orm",
+        "database",
+        "sql",
+        "library"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-09T10:17:43.195Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "podman",
+      "fullName": "podman-container-tools/podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33487,
+      "forks": 3508,
+      "starsToday": 15,
+      "topics": [],
+      "author": {
+        "name": "podman-container-tools",
+        "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&amp;v=4",
+        "url": "https://github.com/podman-container-tools"
+      },
+      "summary": "Podman 是无需守护进程的 OCI 容器与 Pod 管理工具，兼容 Docker 命令行，支持 rootless 运行，用于构建、运行和管理容器。",
+      "tags": [
+        "containers",
+        "oci",
+        "go",
+        "docker-alternative",
+        "rootless",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-09T10:17:43.400Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "containerd",
+      "fullName": "containerd/containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21583,
+      "forks": 4265,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "containerd",
+        "avatar": "https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4",
+        "url": "https://github.com/containerd"
+      },
+      "summary": "开源可靠的容器运行时，为 Docker、Kubernetes 等提供镜像管理与容器生命周期管理，是云原生容器基础设施的核心组件。",
+      "tags": [
+        "containers",
+        "runtime",
+        "go",
+        "kubernetes",
+        "cloud-native"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:43.847Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "istio",
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38572,
+      "forks": 8480,
+      "starsToday": 6,
+      "topics": [],
+      "author": {
+        "name": "istio",
+        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
+        "url": "https://github.com/istio"
+      },
+      "summary": "Istio 是开源服务网格平台，提供服务间连接、安全认证、流量控制与可观测性，适用于 Kubernetes 微服务治理。",
+      "tags": [
+        "service-mesh",
+        "kubernetes",
+        "microservices",
+        "go",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:44.113Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kueue",
+      "fullName": "kubernetes-sigs/kueue",
+      "url": "https://github.com/kubernetes-sigs/kueue",
+      "description": "🚦 Kubernetes-native Job Queueing and Scheduling",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3241,
+      "forks": 971,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "kubernetes-sigs",
+        "avatar": "https://avatars.githubusercontent.com/u/13921122?s=40&amp;v=4",
+        "url": "https://github.com/kubernetes-sigs"
+      },
+      "summary": "Kubernetes 原生作业队列与调度系统，为批处理作业提供配额管理、排队与公平共享，提升集群资源利用率。",
+      "tags": [
+        "kubernetes",
+        "scheduling",
+        "job-queue",
+        "batch",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:44.180Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "k3s",
+      "fullName": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34732,
+      "forks": 2808,
+      "starsToday": 26,
+      "topics": [],
+      "author": {
+        "name": "k3s-io",
+        "avatar": "https://avatars.githubusercontent.com/u/370103?s=40&amp;v=4",
+        "url": "https://github.com/k3s-io"
+      },
+      "summary": "轻量级Kubernetes发行版，单二进制打包，适合边缘、IoT与资源受限环境快速部署。",
+      "tags": [
+        "kubernetes",
+        "golang",
+        "edge",
+        "container",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:44.543Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "yq",
+      "fullName": "mikefarah/yq",
+      "url": "https://github.com/mikefarah/yq",
+      "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16503,
+      "forks": 1775,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "mikefarah",
+        "avatar": "https://avatars.githubusercontent.com/u/1151925?s=40&amp;v=4",
+        "url": "https://github.com/mikefarah"
+      },
+      "summary": "轻量可移植的命令行处理器，用类似jq的语法读写转换YAML、JSON、XML、CSV、TOML等多种配置格式。",
+      "tags": [
+        "yaml",
+        "cli",
+        "json",
+        "go",
+        "config"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-09T10:17:44.920Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Cybersecurity-Projects",
+      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9960,
+      "forks": 1470,
+      "starsToday": 78,
+      "topics": [],
+      "author": {
+        "name": "CarterPerez-dev",
+        "avatar": "https://avatars.githubusercontent.com/u/188120068?s=40&amp;v=4",
+        "url": "https://github.com/CarterPerez-dev"
+      },
+      "summary": "涵盖70个从入门到进阶的网络安全实战项目合集，可学习、扩展或直接复用，适合安全学习者参考实践。",
+      "tags": [
+        "cybersecurity",
+        "security",
+        "learning",
+        "go",
+        "projects"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-09T10:17:45.140Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go",
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 139571,
+      "forks": 20113,
+      "starsToday": 37,
+      "topics": [],
+      "author": {
+        "name": "golang",
+        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4",
+        "url": "https://github.com/golang"
+      },
+      "summary": "Go 语言官方源码仓库，提供简洁高效、原生支持并发的编译型语言及标准库与工具链。",
+      "tags": [
+        "go",
+        "programming-language",
+        "compiler",
+        "concurrency",
+        "standard-library"
+      ],
+      "category": "Language",
+      "enrichedAt": "2026-12-09T10:17:45.581Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "moby",
+      "fullName": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 72391,
+      "forks": 19325,
+      "starsToday": 18,
+      "topics": [],
+      "author": {
+        "name": "moby",
+        "avatar": "https://avatars.githubusercontent.com/u/1804568?s=40&amp;v=4",
+        "url": "https://github.com/moby"
+      },
+      "summary": "Moby 是容器生态的开源协作项目，提供构建自定义容器系统的模块化框架，也是 Docker 引擎的上游基础。",
+      "tags": [
+        "containers",
+        "docker",
+        "go",
+        "devops",
+        "infrastructure"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:45.663Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gopeed",
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29447,
+      "forks": 1937,
+      "starsToday": 178,
+      "topics": [],
+      "author": {
+        "name": "GopeedLab",
+        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
+        "url": "https://github.com/GopeedLab"
+      },
+      "summary": "基于Go和Flutter开发的跨平台下载管理器，支持HTTP、BitTorrent、磁力、m3u8、FTP和ed2k，速度快、界面现代。",
+      "tags": [
+        "download-manager",
+        "golang",
+        "flutter",
+        "bittorrent",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-09T10:17:46.424Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cockroach",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32674,
+      "forks": 4188,
+      "starsToday": 10,
+      "topics": [],
+      "author": {
+        "name": "cockroachdb",
+        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
+        "url": "https://github.com/cockroachdb"
+      },
+      "summary": "CockroachDB 是云原生分布式 SQL 数据库，兼容 PostgreSQL 协议，具备高可用、弹性扩展与数据地理分布控制能力。",
+      "tags": [
+        "database",
+        "sql",
+        "distributed",
+        "golang",
+        "postgresql"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-09T10:17:46.224Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "grafana",
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78565,
+      "forks": 15113,
+      "starsToday": 25,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "开源可组合的可观测性平台，统一可视化 Prometheus、Loki、Elasticsearch 等多源指标、日志与链路数据。",
+      "tags": [
+        "observability",
+        "dashboard",
+        "visualization",
+        "metrics",
+        "monitoring"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-09T10:17:47.229Z",
+      "deepwikiAvailable": false
+    }
+  ]
+}
