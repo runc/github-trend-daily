@@ -1,0 +1,632 @@
+{
+  "date": "2026-12-16",
+  "since": "daily",
+  "language": "Go",
+  "fetchedAt": "2026-12-16T11:19:22.073Z",
+  "enrichedAt": "2026-12-16T11:20:04.186Z",
+  "repos": [
+    {
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40294,
+      "forks": 1049,
+      "starsToday": 48,
+      "topics": [],
+      "author": {
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
+      },
+      "summary": "开源安全扫描器，检测容器、K8s、代码库与云环境中的漏洞、配置错误和密钥，并生成SBOM。",
+      "tags": [
+        "security",
+        "scanner",
+        "sbom",
+        "kubernetes",
+        "vulnerability",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-16T11:19:57.906Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40453,
+      "forks": 2287,
+      "starsToday": 27,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "Go 语言编写的高性能 Web 框架，API 设计借鉴 Express，低内存占用、零分配路由，适合快速构建 HTTP 服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "express",
+        "performance"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-16T11:19:58.181Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "grafana",
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78567,
+      "forks": 15096,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "开源可组合的观测与数据可视化平台，统一展示 Prometheus、Loki、Elasticsearch 等多数据源的指标、日志与链路追踪。",
+      "tags": [
+        "observability",
+        "visualization",
+        "monitoring",
+        "dashboards",
+        "prometheus",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:19:58.382Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cockroach",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32675,
+      "forks": 4191,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "cockroachdb",
+        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
+        "url": "https://github.com/cockroachdb"
+      },
+      "summary": "云原生分布式SQL数据库，支持高可用、弹性扩展与数据放置控制，兼容PostgreSQL协议，适合强一致事务场景。",
+      "tags": [
+        "database",
+        "sql",
+        "distributed",
+        "go",
+        "postgresql",
+        "cloud-native"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-16T11:19:58.081Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "moby",
+      "fullName": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 72389,
+      "forks": 19285,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "moby",
+        "avatar": "https://avatars.githubusercontent.com/u/1804568?s=40&amp;v=4",
+        "url": "https://github.com/moby"
+      },
+      "summary": "Docker 引擎的开源上游项目，提供容器运行时、镜像与网络等组件，供用户组装容器化系统。",
+      "tags": [
+        "docker",
+        "containers",
+        "go",
+        "runtime",
+        "infrastructure"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:19:58.985Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 43440,
+      "forks": 15630,
+      "starsToday": 1303,
+      "topics": [],
+      "author": {
+        "name": "BaaRai",
+        "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4",
+        "url": "https://github.com/BaaRai"
+      },
+      "summary": "AI自主渗透测试系统，自托管、模型无关，输出带证据的漏洞发现，Go实现。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai",
+        "go",
+        "self-hosted",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-16T11:19:59.059Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "logrus",
+      "fullName": "sirupsen/logrus",
+      "url": "https://github.com/sirupsen/logrus",
+      "description": "Structured, pluggable logging for Go.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 25774,
+      "forks": 2389,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "sirupsen",
+        "avatar": "https://avatars.githubusercontent.com/u/97400?s=40&amp;v=4",
+        "url": "https://github.com/sirupsen"
+      },
+      "summary": "Go 语言结构化日志库，支持可插拔的格式化器与输出钩子，是 Go 生态中最常用的日志方案之一。",
+      "tags": [
+        "go",
+        "logging",
+        "structured-logging",
+        "library"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-16T11:19:59.110Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "compose",
+      "fullName": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 39270,
+      "forks": 6011,
+      "starsToday": 29,
+      "topics": [],
+      "author": {
+        "name": "docker",
+        "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&amp;v=4",
+        "url": "https://github.com/docker"
+      },
+      "summary": "用YAML定义并运行多容器Docker应用，一条命令编排启动、网络与依赖，是本地与CI容器编排的事实标准工具。",
+      "tags": [
+        "docker",
+        "containers",
+        "orchestration",
+        "go",
+        "devops",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-16T11:19:59.447Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "helix-foundry",
+      "fullName": "HelixDB/helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry",
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2689,
+      "forks": 363,
+      "starsToday": 80,
+      "topics": [],
+      "author": {
+        "name": "HelixDB",
+        "avatar": "https://avatars.githubusercontent.com/u/104228340?s=40&amp;v=4",
+        "url": "https://github.com/HelixDB"
+      },
+      "summary": "连接企业数据源，由智能体自动起草本体模型并载入HelixDB，形成可探索问答的统一图数据库。",
+      "tags": [
+        "graph-database",
+        "ontology",
+        "agent",
+        "go",
+        "knowledge-graph"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-16T11:19:59.831Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1965,
+      "forks": 482,
+      "starsToday": 40,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web面板管理账号池与热更新配置。",
+      "tags": [
+        "go",
+        "api-gateway",
+        "openai-compatible",
+        "multi-account",
+        "web-panel"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:00.115Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "phoneinfoga",
+      "fullName": "sundowndev/phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18932,
+      "forks": 6554,
+      "starsToday": 39,
+      "topics": [],
+      "author": {
+        "name": "sundowndev",
+        "avatar": "https://avatars.githubusercontent.com/u/16480203?s=40&amp;v=4",
+        "url": "https://github.com/sundowndev"
+      },
+      "summary": "Go编写的电话号码信息收集框架，可识别号码归属地、运营商并扫描公开OSINT数据源，用于渗透测试与调查取证。",
+      "tags": [
+        "osint",
+        "phone",
+        "recon",
+        "go",
+        "security"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-16T11:20:00.200Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "yreidev/workbuddy2api-panel",
+      "url": "https://github.com/yreidev/workbuddy2api-panel",
+      "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 318,
+      "forks": 73,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "yreidev",
+        "avatar": "https://avatars.githubusercontent.com/u/54203072?s=40&amp;v=4",
+        "url": "https://github.com/yreidev"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，支持主备入口与HTTPDNS切换、双域合池、自动签到，附React管理面板。",
+      "tags": [
+        "gateway",
+        "openai-api",
+        "go",
+        "docker",
+        "proxy"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:01.505Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kyverno",
+      "fullName": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "description": "Unified Policy as Code",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8450,
+      "forks": 1826,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "kyverno",
+        "avatar": "https://avatars.githubusercontent.com/u/25727662?s=40&amp;v=4",
+        "url": "https://github.com/kyverno"
+      },
+      "summary": "Kubernetes原生策略引擎，用声明式策略统一实现校验、变更、生成与镜像签名验证等集群治理能力。",
+      "tags": [
+        "kubernetes",
+        "policy",
+        "go",
+        "security",
+        "admission"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:02.114Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gorm",
+      "fullName": "go-gorm/gorm",
+      "url": "https://github.com/go-gorm/gorm",
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40029,
+      "forks": 4260,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "go-gorm",
+        "avatar": "https://avatars.githubusercontent.com/u/6843?s=40&amp;v=4",
+        "url": "https://github.com/go-gorm"
+      },
+      "summary": "Go语言主流ORM库，以开发者友好为设计目标，支持自动迁移、关联、钩子与多数据库驱动，简化数据持久层开发。",
+      "tags": [
+        "go",
+        "orm",
+        "database",
+        "sql",
+        "library"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-16T11:20:00.940Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "opentelemetry-collector-contrib",
+      "fullName": "open-telemetry/opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "description": "Contrib repository for the OpenTelemetry Collector",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5104,
+      "forks": 4233,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "open-telemetry",
+        "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&amp;v=4",
+        "url": "https://github.com/open-telemetry"
+      },
+      "summary": "OpenTelemetry Collector 官方贡献仓库，汇集大量接收器、处理器与导出器组件，用于统一采集、处理并转发遥测数据。",
+      "tags": [
+        "opentelemetry",
+        "observability",
+        "go",
+        "telemetry",
+        "collector"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:01.728Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gitleaks",
+      "fullName": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 31849,
+      "forks": 2481,
+      "starsToday": 31,
+      "topics": [],
+      "author": {
+        "name": "gitleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/gitleaks"
+      },
+      "summary": "Go 编写的密钥泄露扫描工具，可检测代码库与提交历史中的密码、API Key 等敏感信息，支持 CI 集成与自定义规则。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "go",
+        "ci"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-16T11:20:01.863Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "argo-rollouts",
+      "fullName": "argoproj/argo-rollouts",
+      "url": "https://github.com/argoproj/argo-rollouts",
+      "description": "Progressive Delivery for Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3653,
+      "forks": 1292,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "argoproj",
+        "avatar": "https://avatars.githubusercontent.com/u/201390?s=40&amp;v=4",
+        "url": "https://github.com/argoproj"
+      },
+      "summary": "Kubernetes渐进式交付控制器，支持金丝雀、蓝绿发布与自动回滚，通过CRD和可视化面板管理发布流程。",
+      "tags": [
+        "kubernetes",
+        "progressive-delivery",
+        "canary",
+        "deployment",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:02.455Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rclone",
+      "fullName": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 61726,
+      "forks": 5867,
+      "starsToday": 29,
+      "topics": [],
+      "author": {
+        "name": "rclone",
+        "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&amp;v=4",
+        "url": "https://github.com/rclone"
+      },
+      "summary": "Go 编写的云存储同步命令行工具，支持 Google Drive、S3、Dropbox 等数十种后端，实现跨云文件同步、加密与挂载。",
+      "tags": [
+        "rclone",
+        "cloud-storage",
+        "sync",
+        "go",
+        "cli",
+        "backup"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-16T11:20:03.093Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "magpie",
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 49382,
+      "forks": 4637,
+      "starsToday": 404,
+      "topics": [],
+      "author": {
+        "name": "yetone",
+        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
+        "url": "https://github.com/yetone"
+      },
+      "summary": "把已付费的 Claude、ChatGPT、Copilot 等订阅额度池化，供 Claude Code、Codex 等任意 agent 调用，额度耗尽自动切换下一个。",
+      "tags": [
+        "ai",
+        "proxy",
+        "llm",
+        "go",
+        "agent",
+        "cli"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-16T11:20:03.314Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "opentelemetry-collector",
+      "fullName": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "description": "OpenTelemetry Collector",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7879,
+      "forks": 2421,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "open-telemetry",
+        "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&amp;v=4",
+        "url": "https://github.com/open-telemetry"
+      },
+      "summary": "OpenTelemetry Collector：统一接收、处理并导出遥测数据的厂商中立代理，支持指标日志链路追踪。",
+      "tags": [
+        "opentelemetry",
+        "observability",
+        "telemetry",
+        "go",
+        "collector"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:03.374Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sub2api",
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47590,
+      "forks": 10367,
+      "starsToday": 79,
+      "topics": [],
+      "author": {
+        "name": "Wei-Shaw",
+        "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&amp;v=4",
+        "url": "https://github.com/Wei-Shaw"
+      },
+      "summary": "Go 编写的开源 API 中转服务，统一接入 Claude、OpenAI、Gemini、Grok 订阅，支持拼车共享分摊成本，原生工具无缝使用。",
+      "tags": [
+        "api-gateway",
+        "llm",
+        "proxy",
+        "go",
+        "openai",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-16T11:20:03.390Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gcx",
+      "fullName": "grafana/gcx",
+      "url": "https://github.com/grafana/gcx",
+      "description": "A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 869,
+      "forks": 82,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "管理 Grafana 与 Grafana Cloud 资源的命令行工具，针对 AI 智能体使用场景优化，便于自动化操作。",
+      "tags": [
+        "grafana",
+        "cli",
+        "observability",
+        "go",
+        "agent"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-16T11:20:04.186Z",
+      "deepwikiAvailable": false
+    }
+  ]
+}
