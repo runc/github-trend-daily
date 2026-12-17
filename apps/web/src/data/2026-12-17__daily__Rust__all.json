@@ -2,8 +2,8 @@
   "date": "2026-12-17",
   "since": "daily",
   "language": "Rust",
-  "fetchedAt": "2026-12-17T05:02:36.694Z",
-  "enrichedAt": "2026-12-17T05:03:16.357Z",
+  "fetchedAt": "2026-12-17T15:40:27.347Z",
+  "enrichedAt": "2026-12-17T15:41:03.196Z",
   "repos": [
     {
       "name": "rusty-teams",
@@ -12,9 +12,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 2702,
-      "forks": 292,
-      "starsToday": 825,
+      "stars": 2945,
+      "forks": 315,
+      "starsToday": 669,
       "topics": [],
       "author": {
         "name": "danieldaeschle",
@@ -34,31 +34,88 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "horizon",
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
+      "name": "degenview",
+      "fullName": "degenview/degenview",
+      "url": "https://github.com/degenview/degenview",
+      "description": "Open-source TradingView alternative with Pine script support",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 14925,
-      "forks": 2516,
-      "starsToday": 1040,
+      "stars": 458,
+      "forks": 125,
+      "starsToday": 26,
       "topics": [],
       "author": {
-        "name": "horizon-rust",
-        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4",
-        "url": "https://github.com/horizon-rust"
+        "name": "degenview",
+        "avatar": "https://avatars.githubusercontent.com/u/205852?s=40&amp;v=4",
+        "url": "https://github.com/degenview"
       },
-      "summary": "用 Rust 重写的 Minecraft 26.3 服务端/客户端实现，主打高性能与内存安全，适合研究游戏引擎与协议实现。",
+      "summary": "开源 TradingView 替代品，用 Rust 实现并支持 Pine 脚本，可自托管进行行情图表与技术指标分析。",
       "tags": [
+        "trading",
+        "charting",
         "rust",
-        "minecraft",
-        "game",
-        "rewrite",
-        "performance"
+        "pine-script",
+        "self-hosted"
       ],
       "category": "App",
-      "enrichedAt": "2026-12-17T05:03:14.043Z",
+      "enrichedAt": "2026-12-17T15:41:02.202Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dbx",
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 33762,
+      "forks": 3041,
+      "starsToday": 226,
+      "topics": [],
+      "author": {
+        "name": "t8y2",
+        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
+        "url": "https://github.com/t8y2"
+      },
+      "summary": "轻量级跨平台数据库客户端，支持MySQL、PostgreSQL、SQLite、Redis、MongoDB等100+数据库，内置AI助手、MCP服务、CLI与Docker部署。",
+      "tags": [
+        "database",
+        "rust",
+        "cli",
+        "mcp",
+        "ai",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-17T05:03:13.270Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pdfcraft",
+      "fullName": "storytold/pdfcraft",
+      "url": "https://github.com/storytold/pdfcraft",
+      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 23750,
+      "forks": 8112,
+      "starsToday": 199,
+      "topics": [],
+      "author": {
+        "name": "storytold",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/storytold"
+      },
+      "summary": "纯Rust从零实现的PDF阅读与编辑工具，无需外部依赖，性能与安全性俱佳，可自托管替代商业PDF软件。",
+      "tags": [
+        "rust",
+        "pdf",
+        "editor",
+        "reader",
+        "opensource"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T15:41:02.720Z",
       "deepwikiAvailable": false
     },
     {
@@ -68,9 +125,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 4493,
-      "forks": 590,
-      "starsToday": 166,
+      "stars": 4565,
+      "forks": 599,
+      "starsToday": 146,
       "topics": [],
       "author": {
         "name": "ardia-browser",
@@ -91,32 +148,145 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "dbx",
-      "fullName": "t8y2/dbx",
-      "url": "https://github.com/t8y2/dbx",
-      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "name": "harper",
+      "fullName": "Automattic/harper",
+      "url": "https://github.com/Automattic/harper",
+      "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 33632,
-      "forks": 3039,
-      "starsToday": 191,
+      "stars": 18456,
+      "forks": 934,
+      "starsToday": 36,
       "topics": [],
       "author": {
-        "name": "t8y2",
-        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
-        "url": "https://github.com/t8y2"
+        "name": "Automattic",
+        "avatar": "https://avatars.githubusercontent.com/u/17440968?s=40&amp;v=4",
+        "url": "https://github.com/Automattic"
       },
-      "summary": "轻量级跨平台数据库客户端，支持MySQL、PostgreSQL、SQLite、Redis、MongoDB等100+数据库，内置AI助手、MCP服务、CLI与Docker部署。",
+      "summary": "Rust 编写的离线语法检查器，本地运行保护隐私，速度快且开源，可嵌入各类编辑器与工具。",
       "tags": [
-        "database",
         "rust",
-        "cli",
-        "mcp",
-        "ai",
-        "cross-platform"
+        "grammar",
+        "linter",
+        "privacy",
+        "offline",
+        "open-source"
       ],
       "category": "DevTool",
-      "enrichedAt": "2026-12-17T05:03:13.270Z",
+      "enrichedAt": "2026-12-17T15:41:02.150Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15091,
+      "forks": 2525,
+      "starsToday": 644,
+      "topics": [],
+      "author": {
+        "name": "horizon-rust",
+        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4",
+        "url": "https://github.com/horizon-rust"
+      },
+      "summary": "用 Rust 重写的 Minecraft 26.3 服务端/客户端实现，主打高性能与内存安全，适合研究游戏引擎与协议实现。",
+      "tags": [
+        "rust",
+        "minecraft",
+        "game",
+        "rewrite",
+        "performance"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T05:03:14.043Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prism-download-manager",
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5303,
+      "forks": 301,
+      "starsToday": 319,
+      "topics": [],
+      "author": {
+        "name": "FortoGraphy",
+        "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&amp;v=4",
+        "url": "https://github.com/FortoGraphy"
+      },
+      "summary": "开源跨平台下载管理器，IDM 替代品，支持32线程加速、浏览器集成、视频与MP3下载、种子及断点续传。",
+      "tags": [
+        "rust",
+        "download-manager",
+        "cross-platform",
+        "torrent",
+        "open-source"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T15:41:02.588Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rolldown",
+      "fullName": "rolldown/rolldown",
+      "url": "https://github.com/rolldown/rolldown",
+      "description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 14181,
+      "forks": 1003,
+      "starsToday": 10,
+      "topics": [],
+      "author": {
+        "name": "rolldown",
+        "avatar": "https://avatars.githubusercontent.com/u/49502170?s=40&amp;v=4",
+        "url": "https://github.com/rolldown"
+      },
+      "summary": "用 Rust 编写的高速 JS/TS 打包器，兼容 Rollup API，可作为 Vite 等工具的新一代打包引擎，显著提升构建速度。",
+      "tags": [
+        "rust",
+        "bundler",
+        "javascript",
+        "typescript",
+        "rollup",
+        "build-tool"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-17T15:41:03.196Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-rust",
+      "fullName": "rust-unofficial/awesome-rust",
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "description": "A curated list of Rust code and resources.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 61561,
+      "forks": 3963,
+      "starsToday": 47,
+      "topics": [],
+      "author": {
+        "name": "rust-unofficial",
+        "avatar": "https://avatars.githubusercontent.com/u/38532?s=40&amp;v=4",
+        "url": "https://github.com/rust-unofficial"
+      },
+      "summary": "精选 Rust 代码与资源清单，汇集库、工具、学习资料，是 Rust 生态的权威导航入口。",
+      "tags": [
+        "rust",
+        "awesome-list",
+        "resources",
+        "curated",
+        "learning"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-17T15:41:03.167Z",
       "deepwikiAvailable": false
     },
     {

@@ -2,8 +2,8 @@
   "date": "2026-12-17",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-17T05:02:36.694Z",
-  "enrichedAt": "2026-12-17T05:03:43.643Z",
+  "fetchedAt": "2026-12-17T15:40:27.347Z",
+  "enrichedAt": "2026-12-17T15:41:15.558Z",
   "repos": [
     {
       "name": "magnitude",
@@ -12,8 +12,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 21324,
-      "forks": 1747,
+      "stars": 21578,
+      "forks": 1764,
       "starsToday": 6972,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 4979,
-      "forks": 316,
+      "stars": 5007,
+      "forks": 318,
       "starsToday": 1275,
       "topics": [],
       "author": {
@@ -68,8 +68,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 41372,
-      "forks": 2723,
+      "stars": 41445,
+      "forks": 2727,
       "starsToday": 1623,
       "topics": [],
       "author": {
@@ -90,14 +90,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "codex",
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 138917,
+      "forks": 21976,
+      "starsToday": 1215,
+      "topics": [],
+      "author": {
+        "name": "openai",
+        "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&amp;v=4",
+        "url": "https://github.com/openai"
+      },
+      "summary": "OpenAI 开源的终端内编码智能体，用 Rust 编写，可在命令行中直接读写代码、执行任务，把 AI 编程能力嵌入本地开发流程。",
+      "tags": [
+        "ai",
+        "coding-agent",
+        "cli",
+        "rust",
+        "openai",
+        "terminal"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-17T15:41:15.557Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "gpui-kit",
       "fullName": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23138,
-      "forks": 1448,
+      "stars": 23258,
+      "forks": 1457,
       "starsToday": 933,
       "topics": [],
       "author": {
@@ -116,6 +145,175 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-17T05:03:41.306Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 24013,
+      "forks": 812,
+      "starsToday": 12194,
+      "topics": [],
+      "author": {
+        "name": "Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
+        "url": "https://github.com/Ray-lea"
+      },
+      "summary": "用 Rust 和 GPUI Kit 打造的现代 Windows 任务管理器，界面简洁、性能轻量，可替代系统自带任务管理器。",
+      "tags": [
+        "rust",
+        "windows",
+        "gpui",
+        "task-manager",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T05:03:42.917Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gpui",
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7471,
+      "forks": 326,
+      "starsToday": 4181,
+      "topics": [],
+      "author": {
+        "name": "zed-industries",
+        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
+        "url": "https://github.com/zed-industries"
+      },
+      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时模式与保留模式，为高性能原生桌面应用提供渲染与布局能力。",
+      "tags": [
+        "rust",
+        "ui",
+        "gpu",
+        "framework",
+        "desktop"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-17T05:03:42.119Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "usque-app",
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1824,
+      "forks": 296,
+      "starsToday": 1025,
+      "topics": [],
+      "author": {
+        "name": "GeorgeXie2333",
+        "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4",
+        "url": "https://github.com/GeorgeXie2333"
+      },
+      "summary": "非官方 Cloudflare WARP MASQUE 客户端，支持 Windows/macOS/Linux/Android，提供系统 VPN、SOCKS5/HTTP 代理及链式代理与路由规则。",
+      "tags": [
+        "vpn",
+        "proxy",
+        "masque",
+        "rust",
+        "cross-platform",
+        "cloudflare"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T05:03:43.643Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15091,
+      "forks": 2525,
+      "starsToday": 3204,
+      "topics": [],
+      "author": {
+        "name": "horizon-rust",
+        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4",
+        "url": "https://github.com/horizon-rust"
+      },
+      "summary": "用 Rust 重写的 Minecraft 26.3 服务端/客户端实现，主打高性能与内存安全，为玩家和服主提供更快的游戏体验。",
+      "tags": [
+        "rust",
+        "minecraft",
+        "game",
+        "server",
+        "rewrite"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-17T15:41:15.503Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nsh",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 4900,
+      "forks": 423,
+      "starsToday": 509,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、macOS、Windows、Linux 与 Web，实现真正原生渲染。",
+      "tags": [
+        "rust",
+        "ui",
+        "cross-platform",
+        "framework",
+        "native"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-17T05:03:43.172Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "RuView",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 107633,
+      "forks": 14020,
+      "starsToday": 999,
+      "topics": [],
+      "author": {
+        "name": "ruvnet",
+        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
+        "url": "https://github.com/ruvnet"
+      },
+      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面，Rust编写。",
+      "tags": [
+        "wifi",
+        "sensing",
+        "rust",
+        "privacy",
+        "iot"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-17T05:03:43.498Z",
       "deepwikiAvailable": false
     },
     {
@@ -172,147 +370,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-17T05:03:42.683Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gpui",
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 7326,
-      "forks": 311,
-      "starsToday": 4181,
-      "topics": [],
-      "author": {
-        "name": "zed-industries",
-        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
-        "url": "https://github.com/zed-industries"
-      },
-      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时模式与保留模式，为高性能原生桌面应用提供渲染与布局能力。",
-      "tags": [
-        "rust",
-        "ui",
-        "gpu",
-        "framework",
-        "desktop"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-17T05:03:42.119Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 23308,
-      "forks": 789,
-      "starsToday": 12194,
-      "topics": [],
-      "author": {
-        "name": "Ray-lea",
-        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
-        "url": "https://github.com/Ray-lea"
-      },
-      "summary": "用 Rust 和 GPUI Kit 打造的现代 Windows 任务管理器，界面简洁、性能轻量，可替代系统自带任务管理器。",
-      "tags": [
-        "rust",
-        "windows",
-        "gpui",
-        "task-manager",
-        "desktop"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-17T05:03:42.917Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "usque-app",
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 1798,
-      "forks": 289,
-      "starsToday": 1025,
-      "topics": [],
-      "author": {
-        "name": "GeorgeXie2333",
-        "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4",
-        "url": "https://github.com/GeorgeXie2333"
-      },
-      "summary": "非官方 Cloudflare WARP MASQUE 客户端，支持 Windows/macOS/Linux/Android，提供系统 VPN、SOCKS5/HTTP 代理及链式代理与路由规则。",
-      "tags": [
-        "vpn",
-        "proxy",
-        "masque",
-        "rust",
-        "cross-platform",
-        "cloudflare"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-17T05:03:43.643Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nsh",
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 4837,
-      "forks": 410,
-      "starsToday": 509,
-      "topics": [],
-      "author": {
-        "name": "longbridge",
-        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
-        "url": "https://github.com/longbridge"
-      },
-      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、macOS、Windows、Linux 与 Web，实现真正原生渲染。",
-      "tags": [
-        "rust",
-        "ui",
-        "cross-platform",
-        "framework",
-        "native"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-17T05:03:43.172Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "RuView",
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 107592,
-      "forks": 14013,
-      "starsToday": 999,
-      "topics": [],
-      "author": {
-        "name": "ruvnet",
-        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
-        "url": "https://github.com/ruvnet"
-      },
-      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面，Rust编写。",
-      "tags": [
-        "wifi",
-        "sensing",
-        "rust",
-        "privacy",
-        "iot"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-17T05:03:43.498Z",
       "deepwikiAvailable": false
     }
   ]
