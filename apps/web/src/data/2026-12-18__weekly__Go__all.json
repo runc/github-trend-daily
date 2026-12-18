@@ -2,8 +2,8 @@
   "date": "2026-12-18",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-18T04:29:35.528Z",
-  "enrichedAt": "2026-12-18T04:30:34.503Z",
+  "fetchedAt": "2026-12-18T15:38:52.765Z",
+  "enrichedAt": "2026-12-18T15:39:36.411Z",
   "repos": [
     {
       "name": "ARTEX",
@@ -12,8 +12,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 45283,
-      "forks": 16278,
+      "stars": 45828,
+      "forks": 16480,
       "starsToday": 8634,
       "topics": [],
       "author": {
@@ -41,8 +41,8 @@
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2710,
-      "forks": 367,
+      "stars": 2713,
+      "forks": 368,
       "starsToday": 324,
       "topics": [],
       "author": {
@@ -64,14 +64,70 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "router",
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6514,
+      "forks": 336,
+      "starsToday": 710,
+      "topics": [],
+      "author": {
+        "name": "weave-os",
+        "avatar": "https://avatars.githubusercontent.com/u/56594084?s=40&amp;v=4",
+        "url": "https://github.com/weave-os"
+      },
+      "summary": "面向智能体系统的模型路由器，50ms内将每个提示路由到合适的模型，仅改端点即可降低40-70%成本。",
+      "tags": [
+        "llm",
+        "router",
+        "go",
+        "agents",
+        "cost-optimization"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T04:30:32.358Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41087,
+      "forks": 2255,
+      "starsToday": 535,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "Go 语言高性能 Web 框架，借鉴 Express 的简洁 API，基于 fasthttp 实现低内存占用与高吞吐，适合快速构建 API 与微服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "api",
+        "backend"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-18T04:30:31.161Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "libredesk",
       "fullName": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5421,
-      "forks": 503,
+      "stars": 5434,
+      "forks": 504,
       "starsToday": 2122,
       "topics": [],
       "author": {
@@ -98,8 +154,8 @@
       "description": "Information gathering framework for phone numbers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18997,
-      "forks": 6583,
+      "stars": 19006,
+      "forks": 6593,
       "starsToday": 182,
       "topics": [],
       "author": {
@@ -121,31 +177,231 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "fiber",
-      "fullName": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41014,
-      "forks": 2251,
-      "starsToday": 535,
+      "stars": 41019,
+      "forks": 1086,
+      "starsToday": 603,
       "topics": [],
       "author": {
-        "name": "gofiber",
-        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
-        "url": "https://github.com/gofiber"
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
       },
-      "summary": "Go 语言高性能 Web 框架，借鉴 Express 的简洁 API，基于 fasthttp 实现低内存占用与高吞吐，适合快速构建 API 与微服务。",
+      "summary": "开源安全扫描器，检测容器、K8s、代码仓库与云环境中的漏洞、配置错误和密钥，并生成SBOM。",
+      "tags": [
+        "security",
+        "scanner",
+        "vulnerability",
+        "sbom",
+        "kubernetes",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-18T04:30:33.109Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pocket-id",
+      "fullName": "pocket-id/pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11064,
+      "forks": 388,
+      "starsToday": 396,
+      "topics": [],
+      "author": {
+        "name": "pocket-id",
+        "avatar": "https://avatars.githubusercontent.com/u/58886915?s=40&amp;v=4",
+        "url": "https://github.com/pocket-id"
+      },
+      "summary": "基于 Go 的 OpenID Connect 认证与 OAuth 2.0 身份提供者，支持用 passkey 免密码登录各类应用，部署简单易用。",
+      "tags": [
+        "oidc",
+        "oauth2",
+        "passkeys",
+        "authentication",
+        "go",
+        "selfhosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T04:30:31.377Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "d2",
+      "fullName": "d2lang/d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26251,
+      "forks": 817,
+      "starsToday": 160,
+      "topics": [],
+      "author": {
+        "name": "d2lang",
+        "avatar": "https://avatars.githubusercontent.com/u/3120367?s=40&amp;v=4",
+        "url": "https://github.com/d2lang"
+      },
+      "summary": "D2 是一款现代图表脚本语言，用文本描述即可自动生成结构清晰的图表，支持多种布局引擎与导出格式，适合文档与架构图快速绘制。",
+      "tags": [
+        "diagram",
+        "dsl",
+        "go",
+        "visualization",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-18T04:30:32.316Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "deja-vu",
+      "fullName": "vshulcz/deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1945,
+      "forks": 280,
+      "starsToday": 164,
+      "topics": [],
+      "author": {
+        "name": "vshulcz",
+        "avatar": "https://avatars.githubusercontent.com/u/99616188?s=40&amp;v=4",
+        "url": "https://github.com/vshulcz"
+      },
+      "summary": "本地零云端记忆层，为Claude Code、Cursor等50+AI编程工具索引磁盘会话日志，提供本地MCP服务与亚毫秒级检索。",
+      "tags": [
+        "mcp",
+        "memory",
+        "search",
+        "local-first",
+        "ai-agents",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-18T04:30:31.955Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "superplane",
+      "fullName": "superplanehq/superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open Source workflow engine for building your own software factory.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10594,
+      "forks": 760,
+      "starsToday": 239,
+      "topics": [],
+      "author": {
+        "name": "superplanehq",
+        "avatar": "https://avatars.githubusercontent.com/u/60622592?s=40&amp;v=4",
+        "url": "https://github.com/superplanehq"
+      },
+      "summary": "开源工作流引擎，用Go编写，帮助团队搭建自有的软件工厂，编排自动化研发流程。",
+      "tags": [
+        "workflow",
+        "automation",
+        "go",
+        "devops",
+        "orchestration"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-18T04:30:32.955Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "scion",
+      "fullName": "GoogleCloudPlatform/scion",
+      "url": "https://github.com/GoogleCloudPlatform/scion",
+      "description": "",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2227,
+      "forks": 325,
+      "starsToday": 45,
+      "topics": [],
+      "author": {
+        "name": "GoogleCloudPlatform",
+        "avatar": "https://avatars.githubusercontent.com/u/40845?s=40&amp;v=4",
+        "url": "https://github.com/GoogleCloudPlatform"
+      },
+      "summary": "Google开源的SCION容器运行时，为AI智能体提供隔离沙箱环境，支持多智能体并行运行与资源管控。",
       "tags": [
         "go",
-        "web-framework",
-        "http",
-        "api",
-        "backend"
+        "containers",
+        "ai-agents",
+        "sandbox",
+        "runtime"
       ],
-      "category": "Web",
-      "enrichedAt": "2026-12-18T04:30:31.161Z",
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T04:30:31.582Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "llama-swap",
+      "fullName": "mostlygeek/llama-swap",
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6533,
+      "forks": 602,
+      "starsToday": 88,
+      "topics": [],
+      "author": {
+        "name": "mostlygeek",
+        "avatar": "https://avatars.githubusercontent.com/u/83972?s=40&amp;v=4",
+        "url": "https://github.com/mostlygeek"
+      },
+      "summary": "Go 编写的本地 AI 模型代理，按需自动切换加载不同模型，兼容任意本地推理服务，开箱即用。",
+      "tags": [
+        "llm",
+        "proxy",
+        "go",
+        "local-ai",
+        "model-switching"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T04:30:31.957Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go-whatsapp-web-multidevice",
+      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5230,
+      "forks": 1290,
+      "starsToday": 48,
+      "topics": [],
+      "author": {
+        "name": "aldinokemal",
+        "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4",
+        "url": "https://github.com/aldinokemal"
+      },
+      "summary": "基于 Golang 的 WhatsApp REST API，支持多账号、Webhook、语音通话、MCP 与 Chatwoot 集成，内存占用低。",
+      "tags": [
+        "whatsapp",
+        "golang",
+        "rest-api",
+        "webhook",
+        "mcp",
+        "chatwoot"
+      ],
+      "category": "API",
+      "enrichedAt": "2026-12-18T04:30:34.503Z",
       "deepwikiAvailable": false
     },
     {
@@ -155,7 +411,7 @@
       "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11714,
+      "stars": 11722,
       "forks": 992,
       "starsToday": 56,
       "topics": [],
@@ -178,201 +434,203 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "pocket-id",
-      "fullName": "pocket-id/pocket-id",
-      "url": "https://github.com/pocket-id/pocket-id",
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "name": "netbird",
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11056,
-      "forks": 387,
-      "starsToday": 396,
+      "stars": 31900,
+      "forks": 1954,
+      "starsToday": 209,
       "topics": [],
       "author": {
-        "name": "pocket-id",
-        "avatar": "https://avatars.githubusercontent.com/u/58886915?s=40&amp;v=4",
-        "url": "https://github.com/pocket-id"
+        "name": "netbirdio",
+        "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4",
+        "url": "https://github.com/netbirdio"
       },
-      "summary": "基于 Go 的 OpenID Connect 认证与 OAuth 2.0 身份提供者，支持用 passkey 免密码登录各类应用，部署简单易用。",
+      "summary": "基于 WireGuard 的点对点零信任网络平台，用统一身份安全连接人员、机器与 AI 代理，替代传统 VPN。",
       "tags": [
-        "oidc",
-        "oauth2",
-        "passkeys",
-        "authentication",
+        "vpn",
+        "wireguard",
+        "zero-trust",
+        "networking",
         "go",
-        "selfhosted"
+        "p2p"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:31.377Z",
+      "enrichedAt": "2026-12-18T15:39:36.411Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "scion",
-      "fullName": "GoogleCloudPlatform/scion",
-      "url": "https://github.com/GoogleCloudPlatform/scion",
-      "description": "",
+      "name": "crush",
+      "fullName": "charmbracelet/crush",
+      "url": "https://github.com/charmbracelet/crush",
+      "description": "Glamourous agentic coding for all 💘",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2226,
-      "forks": 325,
-      "starsToday": 45,
+      "stars": 29761,
+      "forks": 2433,
+      "starsToday": 450,
       "topics": [],
       "author": {
-        "name": "GoogleCloudPlatform",
-        "avatar": "https://avatars.githubusercontent.com/u/40845?s=40&amp;v=4",
-        "url": "https://github.com/GoogleCloudPlatform"
+        "name": "charmbracelet",
+        "avatar": "https://avatars.githubusercontent.com/u/14311743?s=40&amp;v=4",
+        "url": "https://github.com/charmbracelet"
       },
-      "summary": "Google开源的SCION容器运行时，为AI智能体提供隔离沙箱环境，支持多智能体并行运行与资源管控。",
+      "summary": "Charm 出品的终端 AI 编程代理，界面美观，支持多模型与工具调用，开箱即用。",
       "tags": [
+        "ai",
+        "agent",
+        "cli",
+        "coding",
         "go",
-        "containers",
-        "ai-agents",
-        "sandbox",
-        "runtime"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:31.582Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "deja-vu",
-      "fullName": "vshulcz/deja-vu",
-      "url": "https://github.com/vshulcz/deja-vu",
-      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1940,
-      "forks": 277,
-      "starsToday": 164,
-      "topics": [],
-      "author": {
-        "name": "vshulcz",
-        "avatar": "https://avatars.githubusercontent.com/u/99616188?s=40&amp;v=4",
-        "url": "https://github.com/vshulcz"
-      },
-      "summary": "本地零云端记忆层，为Claude Code、Cursor等50+AI编程工具索引磁盘会话日志，提供本地MCP服务与亚毫秒级检索。",
-      "tags": [
-        "mcp",
-        "memory",
-        "search",
-        "local-first",
-        "ai-agents",
-        "go"
+        "tui"
       ],
       "category": "AI",
-      "enrichedAt": "2026-12-18T04:30:31.955Z",
+      "enrichedAt": "2026-12-18T04:30:33.124Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "llama-swap",
-      "fullName": "mostlygeek/llama-swap",
-      "url": "https://github.com/mostlygeek/llama-swap",
-      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "name": "alloy",
+      "fullName": "grafana/alloy",
+      "url": "https://github.com/grafana/alloy",
+      "description": "OpenTelemetry Collector distribution with programmable pipelines",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6528,
-      "forks": 602,
-      "starsToday": 88,
+      "stars": 3778,
+      "forks": 817,
+      "starsToday": 31,
       "topics": [],
       "author": {
-        "name": "mostlygeek",
-        "avatar": "https://avatars.githubusercontent.com/u/83972?s=40&amp;v=4",
-        "url": "https://github.com/mostlygeek"
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/630212?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
       },
-      "summary": "Go 编写的本地 AI 模型代理，按需自动切换加载不同模型，兼容任意本地推理服务，开箱即用。",
+      "summary": "Grafana 出品的 OpenTelemetry Collector 发行版，用可编程管道配置指标日志链路，统一采集与转发。",
       "tags": [
-        "llm",
-        "proxy",
-        "go",
-        "local-ai",
-        "model-switching"
+        "opentelemetry",
+        "observability",
+        "grafana",
+        "collector",
+        "go"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:31.957Z",
+      "enrichedAt": "2026-12-18T04:30:33.726Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "d2",
-      "fullName": "d2lang/d2",
-      "url": "https://github.com/d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "name": "sub2api",
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26249,
-      "forks": 817,
-      "starsToday": 160,
+      "stars": 47726,
+      "forks": 10404,
+      "starsToday": 489,
       "topics": [],
       "author": {
-        "name": "d2lang",
-        "avatar": "https://avatars.githubusercontent.com/u/3120367?s=40&amp;v=4",
-        "url": "https://github.com/d2lang"
+        "name": "Wei-Shaw",
+        "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&amp;v=4",
+        "url": "https://github.com/Wei-Shaw"
       },
-      "summary": "D2 是一款现代图表脚本语言，用文本描述即可自动生成结构清晰的图表，支持多种布局引擎与导出格式，适合文档与架构图快速绘制。",
+      "summary": "Go 编写的开源 API 中转服务，统一接入 Claude、OpenAI、Gemini、Grok 订阅，支持拼车共享分摊成本，原生工具无缝使用。",
       "tags": [
-        "diagram",
-        "dsl",
+        "api-gateway",
+        "proxy",
+        "llm",
         "go",
-        "visualization",
-        "cli"
+        "self-hosted",
+        "openai"
       ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-18T04:30:32.316Z",
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T04:30:33.886Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "router",
-      "fullName": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "name": "semantic-router",
+      "fullName": "vllm-project/semantic-router",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6510,
-      "forks": 336,
-      "starsToday": 710,
+      "stars": 6767,
+      "forks": 1249,
+      "starsToday": 86,
       "topics": [],
       "author": {
-        "name": "weave-os",
-        "avatar": "https://avatars.githubusercontent.com/u/56594084?s=40&amp;v=4",
-        "url": "https://github.com/weave-os"
+        "name": "vllm-project",
+        "avatar": "https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4",
+        "url": "https://github.com/vllm-project"
       },
-      "summary": "面向智能体系统的模型路由器，50ms内将每个提示路由到合适的模型，仅改端点即可降低40-70%成本。",
+      "summary": "开源可编程的模型与算力决策路由层，按语义自动选择模型和计算资源，降低推理成本。",
       "tags": [
         "llm",
         "router",
         "go",
-        "agents",
-        "cost-optimization"
+        "inference",
+        "vllm"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:32.358Z",
+      "enrichedAt": "2026-12-18T15:39:36.366Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "superplane",
-      "fullName": "superplanehq/superplane",
-      "url": "https://github.com/superplanehq/superplane",
-      "description": "Open Source workflow engine for building your own software factory.",
+      "name": "kgateway",
+      "fullName": "kgateway-dev/kgateway",
+      "url": "https://github.com/kgateway-dev/kgateway",
+      "description": "The Cloud-Native API Gateway and AI Gateway",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 10589,
-      "forks": 760,
-      "starsToday": 239,
+      "stars": 5778,
+      "forks": 866,
+      "starsToday": 6,
       "topics": [],
       "author": {
-        "name": "superplanehq",
-        "avatar": "https://avatars.githubusercontent.com/u/60622592?s=40&amp;v=4",
-        "url": "https://github.com/superplanehq"
+        "name": "kgateway-dev",
+        "avatar": "https://avatars.githubusercontent.com/in/26741?s=40&amp;v=4",
+        "url": "https://github.com/kgateway-dev"
       },
-      "summary": "开源工作流引擎，用Go编写，帮助团队搭建自有的软件工厂，编排自动化研发流程。",
+      "summary": "基于Go的云原生API网关与AI网关，支持Kubernetes流量管理、路由与AI模型代理。",
       "tags": [
-        "workflow",
-        "automation",
+        "gateway",
+        "kubernetes",
+        "api-gateway",
+        "ai",
         "go",
-        "devops",
-        "orchestration"
+        "networking"
       ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-18T04:30:32.955Z",
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T15:39:36.309Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "tailscale",
+      "fullName": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41091,
+      "forks": 3683,
+      "starsToday": 533,
+      "topics": [],
+      "author": {
+        "name": "tailscale",
+        "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&amp;v=4",
+        "url": "https://github.com/tailscale"
+      },
+      "summary": "基于WireGuard的零配置私有网络方案，提供端到端加密、身份认证与NAT穿透，让设备安全互联。",
+      "tags": [
+        "vpn",
+        "wireguard",
+        "networking",
+        "golang",
+        "security"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-18T15:39:36.365Z",
       "deepwikiAvailable": false
     },
     {
@@ -404,64 +662,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "trivy",
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40872,
-      "forks": 1083,
-      "starsToday": 603,
-      "topics": [],
-      "author": {
-        "name": "aquasecurity",
-        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
-        "url": "https://github.com/aquasecurity"
-      },
-      "summary": "开源安全扫描器，检测容器、K8s、代码仓库与云环境中的漏洞、配置错误和密钥，并生成SBOM。",
-      "tags": [
-        "security",
-        "scanner",
-        "vulnerability",
-        "sbom",
-        "kubernetes",
-        "go"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-18T04:30:33.109Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "crush",
-      "fullName": "charmbracelet/crush",
-      "url": "https://github.com/charmbracelet/crush",
-      "description": "Glamourous agentic coding for all 💘",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 29751,
-      "forks": 2429,
-      "starsToday": 450,
-      "topics": [],
-      "author": {
-        "name": "charmbracelet",
-        "avatar": "https://avatars.githubusercontent.com/u/14311743?s=40&amp;v=4",
-        "url": "https://github.com/charmbracelet"
-      },
-      "summary": "Charm 出品的终端 AI 编程代理，界面美观，支持多模型与工具调用，开箱即用。",
-      "tags": [
-        "ai",
-        "agent",
-        "cli",
-        "coding",
-        "go",
-        "tui"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-18T04:30:33.124Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "backrest",
       "fullName": "garethgeorge/backrest",
       "url": "https://github.com/garethgeorge/backrest",
@@ -490,63 +690,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "alloy",
-      "fullName": "grafana/alloy",
-      "url": "https://github.com/grafana/alloy",
-      "description": "OpenTelemetry Collector distribution with programmable pipelines",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3775,
-      "forks": 817,
-      "starsToday": 31,
-      "topics": [],
-      "author": {
-        "name": "grafana",
-        "avatar": "https://avatars.githubusercontent.com/u/630212?s=40&amp;v=4",
-        "url": "https://github.com/grafana"
-      },
-      "summary": "Grafana 出品的 OpenTelemetry Collector 发行版，用可编程管道配置指标日志链路，统一采集与转发。",
-      "tags": [
-        "opentelemetry",
-        "observability",
-        "grafana",
-        "collector",
-        "go"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:33.726Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "sub2api",
-      "fullName": "Wei-Shaw/sub2api",
-      "url": "https://github.com/Wei-Shaw/sub2api",
-      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 47692,
-      "forks": 10396,
-      "starsToday": 489,
-      "topics": [],
-      "author": {
-        "name": "Wei-Shaw",
-        "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&amp;v=4",
-        "url": "https://github.com/Wei-Shaw"
-      },
-      "summary": "Go 编写的开源 API 中转服务，统一接入 Claude、OpenAI、Gemini、Grok 订阅，支持拼车共享分摊成本，原生工具无缝使用。",
-      "tags": [
-        "api-gateway",
-        "proxy",
-        "llm",
-        "go",
-        "self-hosted",
-        "openai"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-18T04:30:33.886Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "registry",
       "fullName": "modelcontextprotocol/registry",
       "url": "https://github.com/modelcontextprotocol/registry",
@@ -572,35 +715,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-18T04:30:33.944Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "go-whatsapp-web-multidevice",
-      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5228,
-      "forks": 1289,
-      "starsToday": 48,
-      "topics": [],
-      "author": {
-        "name": "aldinokemal",
-        "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4",
-        "url": "https://github.com/aldinokemal"
-      },
-      "summary": "基于 Golang 的 WhatsApp REST API，支持多账号、Webhook、语音通话、MCP 与 Chatwoot 集成，内存占用低。",
-      "tags": [
-        "whatsapp",
-        "golang",
-        "rest-api",
-        "webhook",
-        "mcp",
-        "chatwoot"
-      ],
-      "category": "API",
-      "enrichedAt": "2026-12-18T04:30:34.503Z",
       "deepwikiAvailable": false
     }
   ]

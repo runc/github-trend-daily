@@ -2,9 +2,65 @@
   "date": "2026-12-18",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-18T04:29:35.528Z",
-  "enrichedAt": "2026-12-18T04:30:36.787Z",
+  "fetchedAt": "2026-12-18T15:38:52.765Z",
+  "enrichedAt": "2026-12-18T15:39:37.206Z",
   "repos": [
+    {
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 25704,
+      "forks": 872,
+      "starsToday": 11560,
+      "topics": [],
+      "author": {
+        "name": "Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
+        "url": "https://github.com/Ray-lea"
+      },
+      "summary": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，界面更清爽、性能监控更直观，可替代系统自带任务管理器。",
+      "tags": [
+        "rust",
+        "windows",
+        "gpui",
+        "task-manager",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-18T04:30:36.060Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gpui",
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7702,
+      "forks": 340,
+      "starsToday": 3244,
+      "topics": [],
+      "author": {
+        "name": "zed-industries",
+        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
+        "url": "https://github.com/zed-industries"
+      },
+      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时模式与保留模式，用于构建高性能原生桌面界面。",
+      "tags": [
+        "rust",
+        "ui",
+        "gpu",
+        "framework",
+        "gui"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-18T04:30:36.192Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "magnitude",
       "fullName": "magnitudedev/magnitude",
@@ -12,8 +68,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 21847,
-      "forks": 1798,
+      "stars": 22131,
+      "forks": 1834,
       "starsToday": 5835,
       "topics": [],
       "author": {
@@ -34,31 +90,31 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "mail",
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5033,
-      "forks": 319,
-      "starsToday": 1178,
+      "stars": 15206,
+      "forks": 2541,
+      "starsToday": 3221,
       "topics": [],
       "author": {
-        "name": "flectar",
-        "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4",
-        "url": "https://github.com/flectar"
+        "name": "horizon-rust",
+        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4",
+        "url": "https://github.com/horizon-rust"
       },
-      "summary": "Rust 编写的原生邮件客户端，主打极速启动与低内存占用，空闲时仅约 20MB 私有内存。",
+      "summary": "用 Rust 重写 Minecraft 26.3 的开源项目，追求更高性能与内存安全的游戏实现，适合学习与二次开发。",
       "tags": [
-        "mail",
         "rust",
-        "desktop",
-        "email-client",
+        "minecraft",
+        "game",
+        "rewrite",
         "performance"
       ],
       "category": "App",
-      "enrichedAt": "2026-12-18T04:30:35.284Z",
+      "enrichedAt": "2026-12-18T04:30:36.767Z",
       "deepwikiAvailable": false
     },
     {
@@ -68,8 +124,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 41484,
-      "forks": 2730,
+      "stars": 41526,
+      "forks": 2732,
       "starsToday": 1757,
       "topics": [],
       "author": {
@@ -90,14 +146,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "mail",
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5055,
+      "forks": 320,
+      "starsToday": 1178,
+      "topics": [],
+      "author": {
+        "name": "flectar",
+        "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4",
+        "url": "https://github.com/flectar"
+      },
+      "summary": "Rust 编写的原生邮件客户端，主打极速启动与低内存占用，空闲时仅约 20MB 私有内存。",
+      "tags": [
+        "mail",
+        "rust",
+        "desktop",
+        "email-client",
+        "performance"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-18T04:30:35.284Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "codex",
       "fullName": "openai/codex",
       "url": "https://github.com/openai/codex",
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 138971,
-      "forks": 21981,
+      "stars": 139049,
+      "forks": 21992,
       "starsToday": 1223,
       "topics": [],
       "author": {
@@ -125,8 +209,8 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23350,
-      "forks": 1458,
+      "stars": 23433,
+      "forks": 1465,
       "starsToday": 1068,
       "topics": [],
       "author": {
@@ -147,59 +231,31 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "name": "cube",
+      "fullName": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 24729,
-      "forks": 838,
-      "starsToday": 11560,
+      "stars": 21452,
+      "forks": 2233,
+      "starsToday": 81,
       "topics": [],
       "author": {
-        "name": "Ray-lea",
-        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
-        "url": "https://github.com/Ray-lea"
+        "name": "cube-js",
+        "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&amp;v=4",
+        "url": "https://github.com/cube-js"
       },
-      "summary": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，界面更清爽、性能监控更直观，可替代系统自带任务管理器。",
+      "summary": "开源语义层，为AI、BI与嵌入式分析统一指标定义，让数据查询与建模保持一致。",
       "tags": [
+        "semantic-layer",
+        "analytics",
+        "bi",
         "rust",
-        "windows",
-        "gpui",
-        "task-manager",
-        "desktop"
+        "data"
       ],
-      "category": "App",
-      "enrichedAt": "2026-12-18T04:30:36.060Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gpui",
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 7578,
-      "forks": 328,
-      "starsToday": 3244,
-      "topics": [],
-      "author": {
-        "name": "zed-industries",
-        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
-        "url": "https://github.com/zed-industries"
-      },
-      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时模式与保留模式，用于构建高性能原生桌面界面。",
-      "tags": [
-        "rust",
-        "ui",
-        "gpu",
-        "framework",
-        "gui"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-18T04:30:36.192Z",
+      "category": "Data",
+      "enrichedAt": "2026-12-18T15:39:37.164Z",
       "deepwikiAvailable": false
     },
     {
@@ -209,8 +265,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 1839,
-      "forks": 301,
+      "stars": 1864,
+      "forks": 303,
       "starsToday": 949,
       "topics": [],
       "author": {
@@ -232,42 +288,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "horizon",
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15155,
-      "forks": 2531,
-      "starsToday": 3221,
-      "topics": [],
-      "author": {
-        "name": "horizon-rust",
-        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4",
-        "url": "https://github.com/horizon-rust"
-      },
-      "summary": "用 Rust 重写 Minecraft 26.3 的开源项目，追求更高性能与内存安全的游戏实现，适合学习与二次开发。",
-      "tags": [
-        "rust",
-        "minecraft",
-        "game",
-        "rewrite",
-        "performance"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-18T04:30:36.767Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "nsh",
       "fullName": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 4941,
-      "forks": 426,
+      "stars": 5060,
+      "forks": 434,
       "starsToday": 563,
       "topics": [],
       "author": {
@@ -285,6 +313,35 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-18T04:30:36.787Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "LetRecovery",
+      "fullName": "NORMAL-EX/LetRecovery",
+      "url": "https://github.com/NORMAL-EX/LetRecovery",
+      "description": "一款免费开源的 Windows 系统重装工具",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3825,
+      "forks": 405,
+      "starsToday": 890,
+      "topics": [],
+      "author": {
+        "name": "NORMAL-EX",
+        "avatar": "https://avatars.githubusercontent.com/u/198231480?s=40&amp;v=4",
+        "url": "https://github.com/NORMAL-EX"
+      },
+      "summary": "免费开源的 Windows 系统重装工具，用 Rust 编写，提供图形化流程简化系统重装与恢复操作。",
+      "tags": [
+        "windows",
+        "rust",
+        "system",
+        "installer",
+        "open-source",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-18T15:39:37.206Z",
       "deepwikiAvailable": false
     },
     {
