@@ -2,8 +2,8 @@
   "date": "2026-12-19",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-19T04:23:34.557Z",
-  "enrichedAt": "2026-12-19T04:24:09.127Z",
+  "fetchedAt": "2026-12-19T14:54:04.285Z",
+  "enrichedAt": "2026-12-19T14:54:41.572Z",
   "repos": [
     {
       "name": "trivy",
@@ -12,9 +12,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41132,
-      "forks": 1092,
-      "starsToday": 323,
+      "stars": 41205,
+      "forks": 1098,
+      "starsToday": 242,
       "topics": [],
       "author": {
         "name": "aquasecurity",
@@ -35,15 +35,354 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "LocalAI",
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 50967,
+      "forks": 4714,
+      "starsToday": 27,
+      "topics": [],
+      "author": {
+        "name": "mudler",
+        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
+        "url": "https://github.com/mudler"
+      },
+      "summary": "开源本地AI引擎，无需GPU即可在任意硬件运行LLM、视觉、语音、图像与视频模型，提供OpenAI兼容API。",
+      "tags": [
+        "ai",
+        "llm",
+        "self-hosted",
+        "go",
+        "openai-api",
+        "inference"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T14:54:36.233Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "betterleaks",
+      "fullName": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3566,
+      "forks": 265,
+      "starsToday": 128,
+      "topics": [],
+      "author": {
+        "name": "betterleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/betterleaks"
+      },
+      "summary": "Go 编写的密钥泄露扫描工具，可在代码库与各类来源中快速发现硬编码凭证与敏感信息，帮助团队提前拦截泄露风险。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "golang",
+        "devsecops"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T14:54:37.148Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3731,
+      "forks": 735,
+      "starsToday": 113,
+      "topics": [],
+      "author": {
+        "name": "Armur-Ai",
+        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
+        "url": "https://github.com/Armur-Ai"
+      },
+      "summary": "开源自主AI渗透测试工具，由侦察、利用、报告多智能体协同测试Web与REST/GraphQL接口，用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI兼容及本地Ollama模型。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T14:54:37.226Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "vikunja",
+      "fullName": "go-vikunja/vikunja",
+      "url": "https://github.com/go-vikunja/vikunja",
+      "description": "The task manager you actually own.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6399,
+      "forks": 939,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "go-vikunja",
+        "avatar": "https://avatars.githubusercontent.com/u/13721712?s=40&amp;v=4",
+        "url": "https://github.com/go-vikunja"
+      },
+      "summary": "开源自托管待办与项目管理工具，支持看板、列表、日历、甘特图与团队协作，数据完全由自己掌控。",
+      "tags": [
+        "task-management",
+        "self-hosted",
+        "go",
+        "productivity",
+        "kanban"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-19T14:54:36.621Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1261,
+      "forks": 211,
+      "starsToday": 42,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "Echo Show 5 一代/二代的开源固件，用 Alpine Linux 替换 Android 并去除 Alexa，作为本地 Home Assistant 语音卫星，支持触屏、端侧唤醒词、SSH 与 A/B OTA 更新。",
+      "tags": [
+        "firmware",
+        "alpine-linux",
+        "home-assistant",
+        "voice-assistant",
+        "ota",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T14:54:37.862Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "AgentTeams",
+      "fullName": "agentscope-ai/AgentTeams",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6369,
+      "forks": 790,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "agentscope-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/6763318?s=40&amp;v=4",
+        "url": "https://github.com/agentscope-ai"
+      },
+      "summary": "开源多智能体协作操作系统，基于Matrix房间实现透明、人在回路的任务协调。",
+      "tags": [
+        "multi-agent",
+        "matrix",
+        "go",
+        "collaboration",
+        "human-in-the-loop"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T04:24:06.640Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gophertube",
+      "fullName": "krishnassh/gophertube",
+      "url": "https://github.com/krishnassh/gophertube",
+      "description": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1011,
+      "forks": 45,
+      "starsToday": 117,
+      "topics": [],
+      "author": {
+        "name": "krishnassh",
+        "avatar": "https://avatars.githubusercontent.com/u/125943937?s=40&amp;v=4",
+        "url": "https://github.com/krishnassh"
+      },
+      "summary": "Go 编写的终端 YouTube 客户端，支持搜索视频并调用 mpv 播放、chafa 在终端渲染缩略图，无需浏览器即可观看。",
+      "tags": [
+        "go",
+        "tui",
+        "youtube",
+        "mpv",
+        "cli"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-19T14:54:38.258Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ttt",
+      "fullName": "eugenioenko/ttt",
+      "url": "https://github.com/eugenioenko/ttt",
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1408,
+      "forks": 176,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "eugenioenko",
+        "avatar": "https://avatars.githubusercontent.com/u/17834212?s=40&amp;v=4",
+        "url": "https://github.com/eugenioenko"
+      },
+      "summary": "Go 编写的终端文本编辑器 TUI，界面体验接近 GUI，单二进制零配置，可作为 VS Code、Zed、Sublime 的终端替代方案。",
+      "tags": [
+        "editor",
+        "tui",
+        "go",
+        "terminal",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T14:54:38.760Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pentagi",
+      "fullName": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36556,
+      "forks": 6040,
+      "starsToday": 76,
+      "topics": [],
+      "author": {
+        "name": "vxcontrol",
+        "avatar": "https://avatars.githubusercontent.com/u/7765123?s=40&amp;v=4",
+        "url": "https://github.com/vxcontrol"
+      },
+      "summary": "基于Go的全自主AI智能体系统，可自动执行复杂渗透测试任务，覆盖侦察、漏洞利用与报告生成全流程。",
+      "tags": [
+        "ai-agents",
+        "pentest",
+        "security",
+        "go",
+        "automation"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T14:54:38.643Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12557,
+      "forks": 4548,
+      "starsToday": 17,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "Meshery 是云原生服务网格与基础设施管理平台，可视化设计、部署并管理多集群网格与 Kubernetes 工作负载。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "infrastructure"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T14:54:39.198Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 127590,
+      "forks": 7485,
+      "starsToday": 193,
+      "topics": [],
+      "author": {
+        "name": "JuliusBrussee",
+        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
+        "url": "https://github.com/JuliusBrussee"
+      },
+      "summary": "面向编码代理的本地代理与技能包，压缩回答与工具输出以省token，且原文可完整还原。",
+      "tags": [
+        "llm",
+        "proxy",
+        "tokens",
+        "coding-agent",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T14:54:39.133Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "magpie",
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 50423,
+      "forks": 4770,
+      "starsToday": 274,
+      "topics": [],
+      "author": {
+        "name": "yetone",
+        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
+        "url": "https://github.com/yetone"
+      },
+      "summary": "聚合 Claude、ChatGPT、Copilot 等多个 AI 订阅额度，统一供 Claude Code、Codex 等任意 agent 调用，额度耗尽自动切换下一个。",
+      "tags": [
+        "ai",
+        "proxy",
+        "llm",
+        "go",
+        "cli",
+        "quota"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T04:24:08.686Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "fiber",
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41093,
-      "forks": 2257,
-      "starsToday": 209,
+      "stars": 41098,
+      "forks": 2258,
+      "starsToday": 20,
       "topics": [],
       "author": {
         "name": "gofiber",
@@ -60,6 +399,234 @@
       ],
       "category": "Web",
       "enrichedAt": "2026-12-19T04:24:04.687Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "3x-ui",
+      "fullName": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51881,
+      "forks": 13094,
+      "starsToday": 54,
+      "topics": [],
+      "author": {
+        "name": "MHSanaei",
+        "avatar": "https://avatars.githubusercontent.com/u/33454419?s=40&amp;v=4",
+        "url": "https://github.com/MHSanaei"
+      },
+      "summary": "基于Go的Xray面板，支持Vmess、Vless、Trojan、Wireguard等多协议多用户管理，提供Web界面与流量统计。",
+      "tags": [
+        "xray",
+        "proxy",
+        "vpn",
+        "go",
+        "panel",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T14:54:39.659Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pojun",
+      "fullName": "chu0119/Pojun",
+      "url": "https://github.com/chu0119/Pojun",
+      "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 915,
+      "forks": 512,
+      "starsToday": 6,
+      "topics": [],
+      "author": {
+        "name": "chu0119",
+        "avatar": "https://avatars.githubusercontent.com/u/66305618?s=40&amp;v=4",
+        "url": "https://github.com/chu0119"
+      },
+      "summary": "基于多Agent自主推进的AI渗透测试与红队作战平台，支持漏洞情报运营、后渗透与C2，LLM三通道轮询并全程证据留痕。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai",
+        "agents",
+        "redteam",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T14:54:39.829Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "skydive",
+      "fullName": "skydive-project/skydive",
+      "url": "https://github.com/skydive-project/skydive",
+      "description": "An open source real-time network topology and protocols analyzer",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3117,
+      "forks": 473,
+      "starsToday": 33,
+      "topics": [],
+      "author": {
+        "name": "skydive-project",
+        "avatar": "https://avatars.githubusercontent.com/u/2663912?s=40&amp;v=4",
+        "url": "https://github.com/skydive-project"
+      },
+      "summary": "开源实时网络拓扑与协议分析器，用Go编写，可动态发现并可视化网络拓扑、追踪协议流量，辅助云与容器环境的网络排障。",
+      "tags": [
+        "networking",
+        "topology",
+        "monitoring",
+        "go",
+        "observability"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:04.714Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "new-api",
+      "fullName": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 53769,
+      "forks": 13197,
+      "starsToday": 48,
+      "topics": [],
+      "author": {
+        "name": "QuantumNous",
+        "avatar": "https://avatars.githubusercontent.com/u/61247483?s=40&amp;v=4",
+        "url": "https://github.com/QuantumNous"
+      },
+      "summary": "开源自托管AI网关，兼容OpenAI、Claude与Gemini接口，支持模型路由、访问控制、用量统计与成本核算。",
+      "tags": [
+        "llm",
+        "gateway",
+        "api",
+        "openai",
+        "self-hosted",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T14:54:40.355Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "seaweedfs",
+      "fullName": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36679,
+      "forks": 3182,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "seaweedfs",
+        "avatar": "https://avatars.githubusercontent.com/u/1543151?s=40&amp;v=4",
+        "url": "https://github.com/seaweedfs"
+      },
+      "summary": "分布式存储系统，支持S3对象存储、文件系统、Iceberg表与Lance向量桶，可承载数十亿文件，O(1)磁盘访问并轻松横向扩展。",
+      "tags": [
+        "storage",
+        "distributed",
+        "s3",
+        "golang",
+        "object-storage"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T14:54:40.418Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dagger",
+      "fullName": "dagger/dagger",
+      "url": "https://github.com/dagger/dagger",
+      "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16710,
+      "forks": 978,
+      "starsToday": 2,
+      "topics": [],
+      "author": {
+        "name": "dagger",
+        "avatar": "https://avatars.githubusercontent.com/u/30126853?s=40&amp;v=4",
+        "url": "https://github.com/dagger"
+      },
+      "summary": "用 Go 编写的容器化自动化引擎，以代码定义流水线，可在本地、CI 或云端构建、测试并发布任意代码库。",
+      "tags": [
+        "ci",
+        "devops",
+        "containers",
+        "pipeline",
+        "golang"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T14:54:41.524Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "woodpecker",
+      "fullName": "woodpecker-ci/woodpecker",
+      "url": "https://github.com/woodpecker-ci/woodpecker",
+      "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8421,
+      "forks": 786,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "woodpecker-ci",
+        "avatar": "https://avatars.githubusercontent.com/u/817538?s=40&amp;v=4",
+        "url": "https://github.com/woodpecker-ci"
+      },
+      "summary": "基于 Go 的轻量级 CI/CD 引擎，配置简单、扩展性强，支持多种代码托管平台与插件流水线。",
+      "tags": [
+        "ci",
+        "cd",
+        "devops",
+        "go",
+        "self-hosted",
+        "pipeline"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T14:54:41.461Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Ant-Browser",
+      "fullName": "black-ant/Ant-Browser",
+      "url": "https://github.com/black-ant/Ant-Browser",
+      "description": "指纹浏览器",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2367,
+      "forks": 402,
+      "starsToday": 9,
+      "topics": [],
+      "author": {
+        "name": "black-ant",
+        "avatar": "https://avatars.githubusercontent.com/u/26599473?s=40&amp;v=4",
+        "url": "https://github.com/black-ant"
+      },
+      "summary": "Go 编写的指纹浏览器，通过隔离与伪装浏览器指纹实现多账号防关联，适用于跨境电商与多开场景。",
+      "tags": [
+        "browser",
+        "fingerprint",
+        "go",
+        "privacy",
+        "anti-detect"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-19T14:54:41.571Z",
       "deepwikiAvailable": false
     },
     {
@@ -89,34 +656,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-19T04:24:04.780Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "skydive",
-      "fullName": "skydive-project/skydive",
-      "url": "https://github.com/skydive-project/skydive",
-      "description": "An open source real-time network topology and protocols analyzer",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3104,
-      "forks": 472,
-      "starsToday": 59,
-      "topics": [],
-      "author": {
-        "name": "skydive-project",
-        "avatar": "https://avatars.githubusercontent.com/u/2663912?s=40&amp;v=4",
-        "url": "https://github.com/skydive-project"
-      },
-      "summary": "开源实时网络拓扑与协议分析器，用Go编写，可动态发现并可视化网络拓扑、追踪协议流量，辅助云与容器环境的网络排障。",
-      "tags": [
-        "networking",
-        "topology",
-        "monitoring",
-        "go",
-        "observability"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-19T04:24:04.714Z",
       "deepwikiAvailable": false
     },
     {
@@ -286,34 +825,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-19T04:24:07.067Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "AgentTeams",
-      "fullName": "agentscope-ai/AgentTeams",
-      "url": "https://github.com/agentscope-ai/AgentTeams",
-      "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6360,
-      "forks": 789,
-      "starsToday": 12,
-      "topics": [],
-      "author": {
-        "name": "agentscope-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/6763318?s=40&amp;v=4",
-        "url": "https://github.com/agentscope-ai"
-      },
-      "summary": "开源多智能体协作操作系统，基于Matrix房间实现透明、人在回路的任务协调。",
-      "tags": [
-        "multi-agent",
-        "matrix",
-        "go",
-        "collaboration",
-        "human-in-the-loop"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-19T04:24:06.640Z",
       "deepwikiAvailable": false
     },
     {
@@ -487,35 +998,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-19T04:24:08.211Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "magpie",
-      "fullName": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 50264,
-      "forks": 4749,
-      "starsToday": 332,
-      "topics": [],
-      "author": {
-        "name": "yetone",
-        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
-        "url": "https://github.com/yetone"
-      },
-      "summary": "聚合 Claude、ChatGPT、Copilot 等多个 AI 订阅额度，统一供 Claude Code、Codex 等任意 agent 调用，额度耗尽自动切换下一个。",
-      "tags": [
-        "ai",
-        "proxy",
-        "llm",
-        "go",
-        "cli",
-        "quota"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-19T04:24:08.686Z",
       "deepwikiAvailable": false
     },
     {
