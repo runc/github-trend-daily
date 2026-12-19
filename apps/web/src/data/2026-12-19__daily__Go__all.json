@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-19",
+  "since": "daily",
+  "language": "Go",
+  "fetchedAt": "2026-12-19T04:23:34.557Z",
+  "enrichedAt": "2026-12-19T04:24:09.127Z",
+  "repos": [
+    {
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41132,
+      "forks": 1092,
+      "starsToday": 323,
+      "topics": [],
+      "author": {
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
+      },
+      "summary": "开源安全扫描器，检测容器、K8s、代码仓库与云环境中的漏洞、配置错误和密钥，并生成SBOM。",
+      "tags": [
+        "security",
+        "vulnerability-scanner",
+        "sbom",
+        "kubernetes",
+        "containers",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T04:24:04.953Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41093,
+      "forks": 2257,
+      "starsToday": 209,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "受Express启发的Go语言Web框架，主打高性能与极低内存占用，API简洁易上手，适合快速构建高并发HTTP服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "backend",
+        "performance"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-19T04:24:04.687Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "traefik",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66022,
+      "forks": 6383,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "traefik",
+        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
+        "url": "https://github.com/traefik"
+      },
+      "summary": "云原生应用代理与反向代理网关，自动发现服务并动态配置路由、负载均衡和TLS，是Kubernetes等容器环境的入口流量核心组件。",
+      "tags": [
+        "proxy",
+        "gateway",
+        "kubernetes",
+        "reverse-proxy",
+        "go",
+        "cloud-native"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:04.780Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "skydive",
+      "fullName": "skydive-project/skydive",
+      "url": "https://github.com/skydive-project/skydive",
+      "description": "An open source real-time network topology and protocols analyzer",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3104,
+      "forks": 472,
+      "starsToday": 59,
+      "topics": [],
+      "author": {
+        "name": "skydive-project",
+        "avatar": "https://avatars.githubusercontent.com/u/2663912?s=40&amp;v=4",
+        "url": "https://github.com/skydive-project"
+      },
+      "summary": "开源实时网络拓扑与协议分析器，用Go编写，可动态发现并可视化网络拓扑、追踪协议流量，辅助云与容器环境的网络排障。",
+      "tags": [
+        "networking",
+        "topology",
+        "monitoring",
+        "go",
+        "observability"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:04.714Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "trufflehog",
+      "fullName": "trufflesecurity/trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30201,
+      "forks": 2890,
+      "starsToday": 31,
+      "topics": [],
+      "author": {
+        "name": "trufflesecurity",
+        "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&amp;v=4",
+        "url": "https://github.com/trufflesecurity"
+      },
+      "summary": "Go 编写的密钥泄露扫描工具，可查找、验证并分析代码库与文件系统中的凭据泄露，支持数百种检测器。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "go",
+        "credentials"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T04:24:05.517Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sub2api",
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47734,
+      "forks": 10415,
+      "starsToday": 74,
+      "topics": [],
+      "author": {
+        "name": "Wei-Shaw",
+        "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&amp;v=4",
+        "url": "https://github.com/Wei-Shaw"
+      },
+      "summary": "一站式开源API中转服务，将Claude、OpenAI、Gemini、Grok订阅统一接入，支持拼车共享分摊成本，原生工具无缝使用。",
+      "tags": [
+        "api-gateway",
+        "proxy",
+        "llm",
+        "go",
+        "openai",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:05.526Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go",
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138346,
+      "forks": 19623,
+      "starsToday": 55,
+      "topics": [],
+      "author": {
+        "name": "golang",
+        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4",
+        "url": "https://github.com/golang"
+      },
+      "summary": "Go 语言官方源码仓库，包含编译器、运行时与标准库，是构建高并发、编译快速服务端程序的核心工具链。",
+      "tags": [
+        "go",
+        "programming-language",
+        "compiler",
+        "standard-library",
+        "runtime"
+      ],
+      "category": "Language",
+      "enrichedAt": "2026-12-19T04:24:05.726Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "keda",
+      "fullName": "kedacore/keda",
+      "url": "https://github.com/kedacore/keda",
+      "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10788,
+      "forks": 1640,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "kedacore",
+        "avatar": "https://avatars.githubusercontent.com/u/726523?s=40&amp;v=4",
+        "url": "https://github.com/kedacore"
+      },
+      "summary": "KEDA 是 Kubernetes 事件驱动自动扩缩容组件，可依据队列、消息等事件源为任意容器弹性伸缩，支持缩容到零。",
+      "tags": [
+        "kubernetes",
+        "autoscaling",
+        "event-driven",
+        "go",
+        "serverless"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:06.020Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "openpost",
+      "fullName": "getopenpost/openpost",
+      "url": "https://github.com/getopenpost/openpost",
+      "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1167,
+      "forks": 172,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "getopenpost",
+        "avatar": "https://avatars.githubusercontent.com/u/77681625?s=40&amp;v=4",
+        "url": "https://github.com/getopenpost"
+      },
+      "summary": "开源社交媒体内容创作、适配、排期与效果追踪工具，支持托管或自托管部署。",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "self-hosted",
+        "go",
+        "open-source"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-19T04:24:06.428Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "argo-workflows",
+      "fullName": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 17166,
+      "forks": 3779,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "argoproj",
+        "avatar": "https://avatars.githubusercontent.com/u/1142830?s=40&amp;v=4",
+        "url": "https://github.com/argoproj"
+      },
+      "summary": "Kubernetes 原生工作流引擎，用 YAML 定义容器化 DAG 与步骤流水线，支持并行、条件分支、产物传递与重试，适合 CI/CD 与批处理编排。",
+      "tags": [
+        "kubernetes",
+        "workflow",
+        "go",
+        "ci-cd",
+        "orchestration"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:07.067Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "AgentTeams",
+      "fullName": "agentscope-ai/AgentTeams",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6360,
+      "forks": 789,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "agentscope-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/6763318?s=40&amp;v=4",
+        "url": "https://github.com/agentscope-ai"
+      },
+      "summary": "开源多智能体协作操作系统，基于Matrix房间实现透明、人在回路的任务协调。",
+      "tags": [
+        "multi-agent",
+        "matrix",
+        "go",
+        "collaboration",
+        "human-in-the-loop"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T04:24:06.640Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "LoopForge",
+      "fullName": "Tencent/LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6920,
+      "forks": 985,
+      "starsToday": 69,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "自托管编码智能体工作流编排平台，用脚本串联CodeBuddy、Codex与Claude Code，并内置人工审批关卡，实现可控的自动化交付。",
+      "tags": [
+        "ai",
+        "workflow",
+        "coding-agent",
+        "orchestration",
+        "self-hosted",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T04:24:06.952Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go2rtc",
+      "fullName": "AlexxIT/go2rtc",
+      "url": "https://github.com/AlexxIT/go2rtc",
+      "description": "Ultimate camera streaming application and universal low-latency media gateway",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14952,
+      "forks": 1597,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "AlexxIT",
+        "avatar": "https://avatars.githubusercontent.com/u/511909?s=40&amp;v=4",
+        "url": "https://github.com/AlexxIT"
+      },
+      "summary": "通用低延迟摄像头流媒体网关，支持RTSP/WebRTC/RTMP等多协议互转，可将各类摄像头接入Home Assistant等平台。",
+      "tags": [
+        "rtsp",
+        "webrtc",
+        "streaming",
+        "camera",
+        "gateway",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:07.230Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "HAMi",
+      "fullName": "Project-HAMi/HAMi",
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "description": "Heterogeneous GPU Sharing on Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5504,
+      "forks": 940,
+      "starsToday": 18,
+      "topics": [],
+      "author": {
+        "name": "Project-HAMi",
+        "avatar": "https://avatars.githubusercontent.com/u/58680927?s=40&amp;v=4",
+        "url": "https://github.com/Project-HAMi"
+      },
+      "summary": "Kubernetes 上的异构 GPU 共享调度方案，支持多厂商显卡切分与虚拟化，提升集群 GPU 利用率。",
+      "tags": [
+        "kubernetes",
+        "gpu",
+        "scheduling",
+        "go",
+        "cloud-native"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:07.675Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WeKnora",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 39687,
+      "forks": 5690,
+      "starsToday": 46,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "开源LLM知识平台，将原始文档转为可查询的RAG、自主推理Agent与自维护Wiki。",
+      "tags": [
+        "rag",
+        "llm",
+        "knowledge-base",
+        "agent",
+        "go",
+        "wiki"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T04:24:07.812Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netbird",
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 31912,
+      "forks": 1957,
+      "starsToday": 38,
+      "topics": [],
+      "author": {
+        "name": "netbirdio",
+        "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4",
+        "url": "https://github.com/netbirdio"
+      },
+      "summary": "基于 WireGuard 的点对点 Zero Trust 组网平台，用统一身份安全连接人员、机器与 AI 代理，无需公网暴露即可跨网络互联。",
+      "tags": [
+        "wireguard",
+        "zero-trust",
+        "vpn",
+        "networking",
+        "go",
+        "p2p"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:07.856Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "tailscale",
+      "fullName": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41122,
+      "forks": 3691,
+      "starsToday": 96,
+      "topics": [],
+      "author": {
+        "name": "tailscale",
+        "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&amp;v=4",
+        "url": "https://github.com/tailscale"
+      },
+      "summary": "基于WireGuard的零配置私有网络方案，提供端到端加密、身份认证与NAT穿透，让设备安全互联。",
+      "tags": [
+        "vpn",
+        "wireguard",
+        "networking",
+        "mesh",
+        "security",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-19T04:24:08.211Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "magpie",
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 50264,
+      "forks": 4749,
+      "starsToday": 332,
+      "topics": [],
+      "author": {
+        "name": "yetone",
+        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
+        "url": "https://github.com/yetone"
+      },
+      "summary": "聚合 Claude、ChatGPT、Copilot 等多个 AI 订阅额度，统一供 Claude Code、Codex 等任意 agent 调用，额度耗尽自动切换下一个。",
+      "tags": [
+        "ai",
+        "proxy",
+        "llm",
+        "go",
+        "cli",
+        "quota"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-19T04:24:08.686Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ragflow",
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 95687,
+      "forks": 11645,
+      "starsToday": 35,
+      "topics": [],
+      "author": {
+        "name": "infiniflow",
+        "avatar": "https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4",
+        "url": "https://github.com/infiniflow"
+      },
+      "summary": "开源RAG引擎，提供深度文档理解与检索增强生成能力，为智能体应用构建上下文基础设施。",
+      "tags": [
+        "rag",
+        "llm",
+        "retrieval",
+        "agent",
+        "vector-db",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-19T04:24:09.127Z",
+      "deepwikiAvailable": false
+    }
+  ]
+}
