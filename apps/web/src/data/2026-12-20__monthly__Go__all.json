@@ -2,8 +2,8 @@
   "date": "2026-12-20",
   "since": "monthly",
   "language": "Go",
-  "fetchedAt": "2026-12-20T04:04:49.786Z",
-  "enrichedAt": "2026-12-20T04:06:03.210Z",
+  "fetchedAt": "2026-12-20T15:06:15.351Z",
+  "enrichedAt": "2026-12-20T15:07:04.474Z",
   "repos": [
     {
       "name": "ARTEX",
@@ -12,8 +12,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 46956,
-      "forks": 16903,
+      "stars": 47348,
+      "forks": 17064,
       "starsToday": 36442,
       "topics": [],
       "author": {
@@ -41,8 +41,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 60996,
-      "forks": 8026,
+      "stars": 61040,
+      "forks": 8031,
       "starsToday": 4443,
       "topics": [],
       "author": {
@@ -70,8 +70,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78623,
-      "forks": 15103,
+      "stars": 78630,
+      "forks": 15104,
       "starsToday": 969,
       "topics": [],
       "author": {
@@ -99,8 +99,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47638,
-      "forks": 9532,
+      "stars": 47655,
+      "forks": 9534,
       "starsToday": 871,
       "topics": [],
       "author": {
@@ -127,8 +127,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41185,
-      "forks": 3701,
+      "stars": 41227,
+      "forks": 3708,
       "starsToday": 2150,
       "topics": [],
       "author": {
@@ -150,14 +150,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41235,
+      "forks": 1103,
+      "starsToday": 1744,
+      "topics": [],
+      "author": {
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
+      },
+      "summary": "Go 编写的开源安全扫描器，可检测容器、K8s、代码仓库与云环境中的漏洞、配置错误和密钥，并生成 SBOM，适合 CI/CD 集成。",
+      "tags": [
+        "security",
+        "vulnerability-scanner",
+        "sbom",
+        "kubernetes",
+        "containers",
+        "go"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-20T04:06:01.426Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "fiber",
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41112,
-      "forks": 2259,
+      "stars": 41114,
+      "forks": 2257,
       "starsToday": 1012,
       "topics": [],
       "author": {
@@ -184,8 +213,8 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5453,
-      "forks": 392,
+      "stars": 5492,
+      "forks": 396,
       "starsToday": 4931,
       "topics": [],
       "author": {
@@ -212,8 +241,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4121,
-      "forks": 2369,
+      "stars": 4142,
+      "forks": 2380,
       "starsToday": 1858,
       "topics": [],
       "author": {
@@ -234,42 +263,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "caveman",
-      "fullName": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 127683,
-      "forks": 7494,
-      "starsToday": 6719,
-      "topics": [],
-      "author": {
-        "name": "JuliusBrussee",
-        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
-        "url": "https://github.com/JuliusBrussee"
-      },
-      "summary": "面向编码代理的技能与本地代理，压缩回答和工具输出以省 token，原始内容均可还原。",
-      "tags": [
-        "llm",
-        "proxy",
-        "token-saving",
-        "coding-agent",
-        "go"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-20T04:06:00.886Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "traefik",
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 66043,
-      "forks": 6383,
+      "stars": 66050,
+      "forks": 6384,
       "starsToday": 718,
       "topics": [],
       "author": {
@@ -298,7 +299,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": 29625,
-      "forks": 4258,
+      "forks": 4259,
       "starsToday": 569,
       "topics": [],
       "author": {
@@ -319,32 +320,87 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "trivy",
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41219,
-      "forks": 1101,
-      "starsToday": 1744,
+      "stars": 127782,
+      "forks": 7497,
+      "starsToday": 6719,
       "topics": [],
       "author": {
-        "name": "aquasecurity",
-        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
-        "url": "https://github.com/aquasecurity"
+        "name": "JuliusBrussee",
+        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
+        "url": "https://github.com/JuliusBrussee"
       },
-      "summary": "Go 编写的开源安全扫描器，可检测容器、K8s、代码仓库与云环境中的漏洞、配置错误和密钥，并生成 SBOM，适合 CI/CD 集成。",
+      "summary": "面向编码代理的技能与本地代理，压缩回答和工具输出以省 token，原始内容均可还原。",
       "tags": [
-        "security",
-        "vulnerability-scanner",
-        "sbom",
-        "kubernetes",
-        "containers",
+        "llm",
+        "proxy",
+        "token-saving",
+        "coding-agent",
         "go"
       ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-20T04:06:01.426Z",
+      "category": "AI",
+      "enrichedAt": "2026-12-20T04:06:00.886Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "viper",
+      "fullName": "spf13/viper",
+      "url": "https://github.com/spf13/viper",
+      "description": "Go configuration with fangs",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30608,
+      "forks": 2241,
+      "starsToday": 235,
+      "topics": [],
+      "author": {
+        "name": "spf13",
+        "avatar": "https://avatars.githubusercontent.com/u/1226384?s=40&amp;v=4",
+        "url": "https://github.com/spf13"
+      },
+      "summary": "Go 配置库，支持多格式文件、环境变量、远程配置与实时监听，是 Go 生态最常用的配置管理方案。",
+      "tags": [
+        "go",
+        "config",
+        "library",
+        "yaml",
+        "env"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-20T04:06:02.101Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "awesome-go",
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 200686,
+      "forks": 13873,
+      "starsToday": 6263,
+      "topics": [],
+      "author": {
+        "name": "avelino",
+        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
+        "url": "https://github.com/avelino"
+      },
+      "summary": "精选 Go 语言框架、库与软件的资源清单，为 Go 开发者提供权威导航，是选型与学习的首选参考。",
+      "tags": [
+        "go",
+        "awesome-list",
+        "resources",
+        "golang",
+        "curated"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-20T04:06:02.357Z",
       "deepwikiAvailable": false
     },
     {
@@ -376,41 +432,13 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "viper",
-      "fullName": "spf13/viper",
-      "url": "https://github.com/spf13/viper",
-      "description": "Go configuration with fangs",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30608,
-      "forks": 2242,
-      "starsToday": 235,
-      "topics": [],
-      "author": {
-        "name": "spf13",
-        "avatar": "https://avatars.githubusercontent.com/u/1226384?s=40&amp;v=4",
-        "url": "https://github.com/spf13"
-      },
-      "summary": "Go 配置库，支持多格式文件、环境变量、远程配置与实时监听，是 Go 生态最常用的配置管理方案。",
-      "tags": [
-        "go",
-        "config",
-        "library",
-        "yaml",
-        "env"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-20T04:06:02.101Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "harbor",
       "fullName": "goharbor/harbor",
       "url": "https://github.com/goharbor/harbor",
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 30230,
+      "stars": 30232,
       "forks": 5504,
       "starsToday": 519,
       "topics": [],
@@ -433,70 +461,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "awesome-go",
-      "fullName": "avelino/awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 200578,
-      "forks": 13869,
-      "starsToday": 6263,
-      "topics": [],
-      "author": {
-        "name": "avelino",
-        "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&amp;v=4",
-        "url": "https://github.com/avelino"
-      },
-      "summary": "精选 Go 语言框架、库与软件的资源清单，为 Go 开发者提供权威导航，是选型与学习的首选参考。",
-      "tags": [
-        "go",
-        "awesome-list",
-        "resources",
-        "golang",
-        "curated"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-20T04:06:02.357Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 190783,
-      "forks": 19724,
-      "starsToday": 4087,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地运行大模型的工具，一条命令即可下载并启动 Qwen、Gemma、DeepSeek 等开源模型，提供兼容 OpenAI 的 API。",
-      "tags": [
-        "llm",
-        "local-inference",
-        "go",
-        "openai-api",
-        "self-hosted"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-20T04:06:02.363Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "tailcat",
       "fullName": "tailscale/tailcat",
       "url": "https://github.com/tailscale/tailcat",
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12579,
-      "forks": 601,
+      "stars": 12586,
+      "forks": 600,
       "starsToday": 2530,
       "topics": [],
       "author": {
@@ -523,8 +495,8 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18253,
-      "forks": 1163,
+      "stars": 18254,
+      "forks": 1164,
       "starsToday": 351,
       "topics": [],
       "author": {
@@ -543,6 +515,119 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-20T04:06:03.010Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rclone",
+      "fullName": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 61810,
+      "forks": 5895,
+      "starsToday": 873,
+      "topics": [],
+      "author": {
+        "name": "rclone",
+        "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&amp;v=4",
+        "url": "https://github.com/rclone"
+      },
+      "summary": "Go 编写的云存储同步工具，支持 Google Drive、S3、Dropbox 等数十种后端，实现跨云文件复制、挂载与加密。",
+      "tags": [
+        "cloud-storage",
+        "sync",
+        "go",
+        "cli",
+        "backup"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-20T15:07:04.474Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sing-box",
+      "fullName": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41120,
+      "forks": 5124,
+      "starsToday": 1144,
+      "topics": [],
+      "author": {
+        "name": "SagerNet",
+        "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&amp;v=4",
+        "url": "https://github.com/SagerNet"
+      },
+      "summary": "Go编写的通用代理平台，支持多种协议与传输方式，可自建代理服务器与客户端，配置灵活、跨平台。",
+      "tags": [
+        "proxy",
+        "golang",
+        "networking",
+        "vpn",
+        "cross-platform"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T15:07:03.181Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "headscale",
+      "fullName": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47085,
+      "forks": 2701,
+      "starsToday": 1270,
+      "topics": [],
+      "author": {
+        "name": "juanfont",
+        "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&amp;v=4",
+        "url": "https://github.com/juanfont"
+      },
+      "summary": "开源自托管的 Tailscale 控制服务器实现，可完全自主掌控 WireGuard 组网与设备协调，无需依赖官方云服务。",
+      "tags": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "self-hosted",
+        "go",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T04:06:03.210Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 190837,
+      "forks": 19744,
+      "starsToday": 4087,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地运行大模型的工具，一条命令即可下载并启动 Qwen、Gemma、DeepSeek 等开源模型，提供兼容 OpenAI 的 API。",
+      "tags": [
+        "llm",
+        "local-inference",
+        "go",
+        "openai-api",
+        "self-hosted"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-20T04:06:02.363Z",
       "deepwikiAvailable": false
     },
     {
@@ -572,35 +657,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-20T04:06:03.180Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "headscale",
-      "fullName": "juanfont/headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 47065,
-      "forks": 2702,
-      "starsToday": 1270,
-      "topics": [],
-      "author": {
-        "name": "juanfont",
-        "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&amp;v=4",
-        "url": "https://github.com/juanfont"
-      },
-      "summary": "开源自托管的 Tailscale 控制服务器实现，可完全自主掌控 WireGuard 组网与设备协调，无需依赖官方云服务。",
-      "tags": [
-        "tailscale",
-        "wireguard",
-        "vpn",
-        "self-hosted",
-        "go",
-        "networking"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-20T04:06:03.210Z",
       "deepwikiAvailable": false
     }
   ]

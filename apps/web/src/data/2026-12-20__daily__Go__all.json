@@ -2,9 +2,635 @@
   "date": "2026-12-20",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-20T04:04:49.786Z",
-  "enrichedAt": "2026-12-20T04:05:22.196Z",
+  "fetchedAt": "2026-12-20T15:06:15.351Z",
+  "enrichedAt": "2026-12-20T15:06:46.381Z",
   "repos": [
+    {
+      "name": "gemini-api-cli",
+      "fullName": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5492,
+      "forks": 396,
+      "starsToday": 129,
+      "topics": [],
+      "author": {
+        "name": "google-gemini",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
+        "url": "https://github.com/google-gemini"
+      },
+      "summary": "Google 官方实验性 Gemini API 命令行工具，用 Go 编写，可在终端直接调用 Gemini 模型进行文本生成与交互，免去手写请求代码。",
+      "tags": [
+        "gemini",
+        "cli",
+        "go",
+        "llm",
+        "google"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-20T15:06:42.762Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "3x-ui",
+      "fullName": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51939,
+      "forks": 13125,
+      "starsToday": 63,
+      "topics": [],
+      "author": {
+        "name": "MHSanaei",
+        "avatar": "https://avatars.githubusercontent.com/u/33454419?s=40&amp;v=4",
+        "url": "https://github.com/MHSanaei"
+      },
+      "summary": "基于Go的Xray面板，支持Vmess、Vless、Trojan、Wireguard等多协议多用户管理，提供Web界面与流量统计。",
+      "tags": [
+        "proxy",
+        "xray",
+        "vpn",
+        "golang",
+        "panel",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T04:05:20.510Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12575,
+      "forks": 4564,
+      "starsToday": 20,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "云原生管理平台，统一管理Kubernetes与多种服务网格，提供可视化拓扑、性能测试与配置管理。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "platform"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T04:05:19.750Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3754,
+      "forks": 743,
+      "starsToday": 126,
+      "topics": [],
+      "author": {
+        "name": "Armur-Ai",
+        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
+        "url": "https://github.com/Armur-Ai"
+      },
+      "summary": "开源自主AI渗透测试工具，多智能体协作完成侦察、利用与报告，支持Web及REST/GraphQL API，用非LLM验证器核实漏洞，可接Claude、Gemini、OpenAI或本地Ollama。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "llm",
+        "automation"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-20T04:05:18.315Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gortex",
+      "fullName": "zzet/gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2985,
+      "forks": 357,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "zzet",
+        "avatar": "https://avatars.githubusercontent.com/u/510788?s=40&amp;v=4",
+        "url": "https://github.com/zzet"
+      },
+      "summary": "基于图的高性能代码智能引擎，支持257种语言与多仓库，通过CLI、MCP和API为AI代理与IDE按需提供代码上下文，token消耗最多降低50倍，100%本地运行。",
+      "tags": [
+        "code-intelligence",
+        "mcp",
+        "ai-agents",
+        "graph",
+        "golang",
+        "local-first"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-20T15:06:43.181Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go-whatsapp-web-multidevice",
+      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5291,
+      "forks": 1296,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "aldinokemal",
+        "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4",
+        "url": "https://github.com/aldinokemal"
+      },
+      "summary": "基于Golang的WhatsApp REST API，支持多账号、Webhook、语音通话、MCP与Chatwoot集成，内存占用低。",
+      "tags": [
+        "whatsapp",
+        "golang",
+        "rest-api",
+        "webhook",
+        "mcp"
+      ],
+      "category": "API",
+      "enrichedAt": "2026-12-20T15:06:43.101Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "betterleaks",
+      "fullName": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3607,
+      "forks": 273,
+      "starsToday": 95,
+      "topics": [],
+      "author": {
+        "name": "betterleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/betterleaks"
+      },
+      "summary": "用 Go 编写的密钥泄露扫描工具，可在代码库与各类来源中快速发现硬编码的 API 密钥、令牌等敏感信息，帮助防止凭证泄露。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "go",
+        "devsecops"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-20T04:05:18.355Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dagu",
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4867,
+      "forks": 485,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "dagucloud",
+        "avatar": "https://avatars.githubusercontent.com/u/1475839?s=40&amp;v=4",
+        "url": "https://github.com/dagucloud"
+      },
+      "summary": "自托管工作流编排器，用声明式YAML编排脚本、SSH命令与容器，单二进制无数据库，低资源运行，可替代Airflow/Cron。",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "yaml",
+        "go",
+        "self-hosted",
+        "scheduler"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T15:06:43.146Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "freehire",
+      "fullName": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4067,
+      "forks": 434,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "strelov1",
+        "avatar": "https://avatars.githubusercontent.com/u/10761735?s=40&amp;v=4",
+        "url": "https://github.com/strelov1"
+      },
+      "summary": "开源技术职位搜索引擎，抓取公司招聘页并提供API、MCP服务、网页端与浏览器插件，免费聚合职位信息。",
+      "tags": [
+        "job-search",
+        "crawler",
+        "go",
+        "mcp",
+        "search-engine"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T15:06:43.640Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cockroach",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32693,
+      "forks": 4201,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "cockroachdb",
+        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
+        "url": "https://github.com/cockroachdb"
+      },
+      "summary": "云原生分布式SQL数据库，支持高可用、弹性扩展与数据放置控制，兼容PostgreSQL协议。",
+      "tags": [
+        "database",
+        "sql",
+        "distributed",
+        "go",
+        "postgresql",
+        "cloud-native"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-20T15:06:43.961Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nofx",
+      "fullName": "NoFxAiOS/nofx",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 13450,
+      "forks": 3081,
+      "starsToday": 9,
+      "topics": [],
+      "author": {
+        "name": "NoFxAiOS",
+        "avatar": "https://avatars.githubusercontent.com/u/240652709?s=40&amp;v=4",
+        "url": "https://github.com/NoFxAiOS"
+      },
+      "summary": "Go编写的AI交易终端助手，覆盖美股、大宗商品、外汇与加密货币，提供智能行情分析与交易决策支持。",
+      "tags": [
+        "ai",
+        "trading",
+        "go",
+        "crypto",
+        "finance"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-20T15:06:43.934Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "silo-server",
+      "fullName": "Silo-Server/silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1470,
+      "forks": 148,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "Silo-Server",
+        "avatar": "https://avatars.githubusercontent.com/u/31828688?s=40&amp;v=4",
+        "url": "https://github.com/Silo-Server"
+      },
+      "summary": "Go 编写的自托管媒体流服务器，带 React 网页界面、Docker 部署、转码与 Jellyfin 兼容 API，可替代主流媒体库服务。",
+      "tags": [
+        "media-server",
+        "go",
+        "self-hosted",
+        "streaming",
+        "jellyfin",
+        "docker"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T15:06:44.046Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 190837,
+      "forks": 19744,
+      "starsToday": 147,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen 等大模型的开源推理工具，Go 编写，提供简单命令行与 API 接口。",
+      "tags": [
+        "llm",
+        "go",
+        "local-inference",
+        "cli",
+        "ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-20T15:06:44.344Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "milvus",
+      "fullName": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46916,
+      "forks": 4381,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "milvus-io",
+        "avatar": "https://avatars.githubusercontent.com/u/84113973?s=40&amp;v=4",
+        "url": "https://github.com/milvus-io"
+      },
+      "summary": "Milvus 是高性能云原生向量数据库，面向可扩展的向量近似最近邻搜索，支持海量向量检索与混合查询。",
+      "tags": [
+        "vector-database",
+        "ann-search",
+        "go",
+        "cloud-native",
+        "database",
+        "search"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-20T15:06:45.053Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sing-box",
+      "fullName": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41120,
+      "forks": 5124,
+      "starsToday": 51,
+      "topics": [],
+      "author": {
+        "name": "SagerNet",
+        "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&amp;v=4",
+        "url": "https://github.com/SagerNet"
+      },
+      "summary": "Go 编写的通用代理平台，集成多种协议与传输方式，支持路由分流与规则配置，可自建代理服务端与客户端。",
+      "tags": [
+        "proxy",
+        "golang",
+        "networking",
+        "vpn",
+        "privacy"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T15:06:44.689Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "micro",
+      "fullName": "micro-editor/micro",
+      "url": "https://github.com/micro-editor/micro",
+      "description": "A modern and intuitive terminal-based text editor",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30133,
+      "forks": 1426,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "micro-editor",
+        "avatar": "https://avatars.githubusercontent.com/u/5513065?s=40&amp;v=4",
+        "url": "https://github.com/micro-editor"
+      },
+      "summary": "Go 编写的现代终端文本编辑器，操作直观、开箱即用，支持语法高亮、多光标与插件扩展。",
+      "tags": [
+        "editor",
+        "terminal",
+        "go",
+        "cli",
+        "tui"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-20T15:06:44.706Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "YesPlayMusic",
+      "fullName": "qier222/YesPlayMusic",
+      "url": "https://github.com/qier222/YesPlayMusic",
+      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34119,
+      "forks": 4688,
+      "starsToday": 17,
+      "topics": [],
+      "author": {
+        "name": "qier222",
+        "avatar": "https://avatars.githubusercontent.com/u/68148142?s=40&amp;v=4",
+        "url": "https://github.com/qier222"
+      },
+      "summary": "开源跨平台桌面音乐播放器，支持macOS/Windows/Linux，界面精致并支持插件扩展，聚合在线音乐源。",
+      "tags": [
+        "music",
+        "desktop",
+        "player",
+        "cross-platform",
+        "plugins",
+        "electron"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T15:06:45.061Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "AgentBaker",
+      "fullName": "Azure/AgentBaker",
+      "url": "https://github.com/Azure/AgentBaker",
+      "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 163,
+      "forks": 285,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "Azure",
+        "avatar": "https://avatars.githubusercontent.com/u/26747662?s=40&amp;v=4",
+        "url": "https://github.com/Azure"
+      },
+      "summary": "集中式可移植的 Kubernetes 节点配置库，支持多种 OS 镜像并优化 k8s 二进制组件。",
+      "tags": [
+        "kubernetes",
+        "provisioning",
+        "go",
+        "azure",
+        "node",
+        "infra"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T15:06:45.565Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "navidrome",
+      "fullName": "navidrome/navidrome",
+      "url": "https://github.com/navidrome/navidrome",
+      "description": "🎧 Your Personal Streaming Service",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 25440,
+      "forks": 1911,
+      "starsToday": 20,
+      "topics": [],
+      "author": {
+        "name": "navidrome",
+        "avatar": "https://avatars.githubusercontent.com/u/331353?s=40&amp;v=4",
+        "url": "https://github.com/navidrome"
+      },
+      "summary": "Go 编写的自托管个人音乐流媒体服务，扫描本地曲库并通过 Web 与 Subsonic 兼容客户端随时播放，支持多用户与转码。",
+      "tags": [
+        "music",
+        "streaming",
+        "selfhosted",
+        "go",
+        "subsonic"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T15:06:45.497Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "azure-dev",
+      "fullName": "Azure/azure-dev",
+      "url": "https://github.com/Azure/azure-dev",
+      "description": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 577,
+      "forks": 404,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "Azure",
+        "avatar": "https://avatars.githubusercontent.com/u/24213737?s=40&amp;v=4",
+        "url": "https://github.com/Azure"
+      },
+      "summary": "Azure 官方开发者 CLI，用 Go 编写，覆盖代码、构建、部署、监控全流程，简化 Azure 资源与 AI 应用的开发部署。",
+      "tags": [
+        "azure",
+        "cli",
+        "devops",
+        "deployment",
+        "golang",
+        "cloud"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-20T15:06:45.744Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "hugo",
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 90783,
+      "forks": 8537,
+      "starsToday": 11,
+      "topics": [],
+      "author": {
+        "name": "gohugoio",
+        "avatar": "https://avatars.githubusercontent.com/u/394382?s=40&amp;v=4",
+        "url": "https://github.com/gohugoio"
+      },
+      "summary": "Go 编写的静态网站生成框架，以极快构建速度著称，支持 Markdown 内容、主题与多语言，适合博客和文档站点。",
+      "tags": [
+        "hugo",
+        "static-site",
+        "go",
+        "ssg",
+        "web"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-20T15:06:45.855Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "erigon",
+      "fullName": "erigontech/erigon",
+      "url": "https://github.com/erigontech/erigon",
+      "description": "Ethereum implementation on the efficiency frontier",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3630,
+      "forks": 1609,
+      "starsToday": 2,
+      "topics": [],
+      "author": {
+        "name": "erigontech",
+        "avatar": "https://avatars.githubusercontent.com/u/46885206?s=40&amp;v=4",
+        "url": "https://github.com/erigontech"
+      },
+      "summary": "Go 编写的以太坊执行层客户端，主打高性能与低资源占用，支持归档节点与快速同步，适合节点运维与链上数据查询。",
+      "tags": [
+        "ethereum",
+        "go",
+        "blockchain",
+        "node",
+        "client"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-20T15:06:46.381Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "trivy",
       "fullName": "aquasecurity/trivy",
@@ -61,63 +687,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-20T04:05:17.889Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "betterleaks",
-      "fullName": "betterleaks/betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3593,
-      "forks": 272,
-      "starsToday": 95,
-      "topics": [],
-      "author": {
-        "name": "betterleaks",
-        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
-        "url": "https://github.com/betterleaks"
-      },
-      "summary": "用 Go 编写的密钥泄露扫描工具，可在代码库与各类来源中快速发现硬编码的 API 密钥、令牌等敏感信息，帮助防止凭证泄露。",
-      "tags": [
-        "security",
-        "secrets",
-        "scanner",
-        "go",
-        "devsecops"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-20T04:05:18.355Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Pentest-Swarm-AI",
-      "fullName": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3747,
-      "forks": 740,
-      "starsToday": 126,
-      "topics": [],
-      "author": {
-        "name": "Armur-Ai",
-        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
-        "url": "https://github.com/Armur-Ai"
-      },
-      "summary": "开源自主AI渗透测试工具，多智能体协作完成侦察、利用与报告，支持Web及REST/GraphQL API，用非LLM验证器核实漏洞，可接Claude、Gemini、OpenAI或本地Ollama。",
-      "tags": [
-        "security",
-        "pentest",
-        "ai-agents",
-        "golang",
-        "llm",
-        "automation"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-20T04:05:18.315Z",
       "deepwikiAvailable": false
     },
     {
@@ -291,34 +860,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "meshery",
-      "fullName": "meshery/meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12564,
-      "forks": 4554,
-      "starsToday": 16,
-      "topics": [],
-      "author": {
-        "name": "meshery",
-        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
-        "url": "https://github.com/meshery"
-      },
-      "summary": "云原生管理平台，统一管理Kubernetes与多种服务网格，提供可视化拓扑、性能测试与配置管理。",
-      "tags": [
-        "kubernetes",
-        "service-mesh",
-        "cloud-native",
-        "go",
-        "platform"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-20T04:05:19.750Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "caveman",
       "fullName": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
@@ -401,35 +942,6 @@
       ],
       "category": "Web",
       "enrichedAt": "2026-12-20T04:05:20.174Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "3x-ui",
-      "fullName": "MHSanaei/3x-ui",
-      "url": "https://github.com/MHSanaei/3x-ui",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51902,
-      "forks": 13105,
-      "starsToday": 63,
-      "topics": [],
-      "author": {
-        "name": "MHSanaei",
-        "avatar": "https://avatars.githubusercontent.com/u/33454419?s=40&amp;v=4",
-        "url": "https://github.com/MHSanaei"
-      },
-      "summary": "基于Go的Xray面板，支持Vmess、Vless、Trojan、Wireguard等多协议多用户管理，提供Web界面与流量统计。",
-      "tags": [
-        "proxy",
-        "xray",
-        "vpn",
-        "golang",
-        "panel",
-        "self-hosted"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-20T04:05:20.510Z",
       "deepwikiAvailable": false
     },
     {

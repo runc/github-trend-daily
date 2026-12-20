@@ -2,8 +2,8 @@
   "date": "2026-12-20",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-20T04:04:49.786Z",
-  "enrichedAt": "2026-12-20T04:05:44.577Z",
+  "fetchedAt": "2026-12-20T15:06:15.351Z",
+  "enrichedAt": "2026-12-20T15:06:58.176Z",
   "repos": [
     {
       "name": "Argus",
@@ -12,8 +12,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 27816,
-      "forks": 931,
+      "stars": 28665,
+      "forks": 953,
       "starsToday": 11610,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23010,
-      "forks": 1917,
+      "stars": 23195,
+      "forks": 1949,
       "starsToday": 4755,
       "topics": [],
       "author": {
@@ -62,42 +62,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "gpui",
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8020,
-      "forks": 388,
-      "starsToday": 2226,
-      "topics": [],
-      "author": {
-        "name": "zed-industries",
-        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
-        "url": "https://github.com/zed-industries"
-      },
-      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时与保留两种模式，为高性能桌面应用提供渲染与布局能力。",
-      "tags": [
-        "rust",
-        "ui",
-        "gpu",
-        "framework",
-        "rendering"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-20T04:05:42.638Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "horizon",
       "fullName": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15368,
-      "forks": 2584,
+      "stars": 15410,
+      "forks": 2596,
       "starsToday": 3315,
       "topics": [],
       "author": {
@@ -118,31 +90,60 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "llmfit",
-      "fullName": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "name": "gpui",
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 41679,
-      "forks": 2741,
-      "starsToday": 1896,
+      "stars": 8119,
+      "forks": 400,
+      "starsToday": 2226,
       "topics": [],
       "author": {
-        "name": "AlexsJones",
-        "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4",
-        "url": "https://github.com/AlexsJones"
+        "name": "zed-industries",
+        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4",
+        "url": "https://github.com/zed-industries"
       },
-      "summary": "一条命令检测本机硬件能跑哪些大模型，覆盖数百个模型与推理提供方，帮助快速选型。",
+      "summary": "Rust 编写的 GPU 加速开源 UI 框架，融合即时与保留两种模式，为高性能桌面应用提供渲染与布局能力。",
       "tags": [
-        "llm",
         "rust",
-        "cli",
-        "hardware",
-        "benchmark"
+        "ui",
+        "gpu",
+        "framework",
+        "rendering"
       ],
-      "category": "CLI",
-      "enrichedAt": "2026-12-20T04:05:43.147Z",
+      "category": "Library",
+      "enrichedAt": "2026-12-20T04:05:42.638Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "anarlog",
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 11425,
+      "forks": 918,
+      "starsToday": 809,
+      "topics": [],
+      "author": {
+        "name": "fastrepl",
+        "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4",
+        "url": "https://github.com/fastrepl"
+      },
+      "summary": "开源本地优先的AI会议记事本，无需机器人入会，数据存本地SQLite，支持自带密钥，是Granola的Rust/GPUI原生替代方案。",
+      "tags": [
+        "rust",
+        "ai",
+        "notepad",
+        "meetings",
+        "local-first",
+        "sqlite"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T04:05:43.961Z",
       "deepwikiAvailable": false
     },
     {
@@ -152,8 +153,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5122,
-      "forks": 324,
+      "stars": 5151,
+      "forks": 326,
       "starsToday": 1072,
       "topics": [],
       "author": {
@@ -174,14 +175,156 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "clash-verge-rev",
+      "fullName": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 166154,
+      "forks": 11885,
+      "starsToday": 2148,
+      "topics": [],
+      "author": {
+        "name": "clash-verge-rev",
+        "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4",
+        "url": "https://github.com/clash-verge-rev"
+      },
+      "summary": "基于Tauri的跨平台现代代理客户端GUI，为Windows、macOS和Linux提供定制化代理体验。",
+      "tags": [
+        "proxy",
+        "tauri",
+        "rust",
+        "cross-platform",
+        "gui",
+        "clash"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T04:05:43.901Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nsh",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5268,
+      "forks": 451,
+      "starsToday": 752,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、桌面与 Web，提供原生渲染能力。",
+      "tags": [
+        "rust",
+        "ui-framework",
+        "cross-platform",
+        "native",
+        "mobile",
+        "desktop"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-20T04:05:44.158Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "llmfit",
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 41708,
+      "forks": 2745,
+      "starsToday": 1896,
+      "topics": [],
+      "author": {
+        "name": "AlexsJones",
+        "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4",
+        "url": "https://github.com/AlexsJones"
+      },
+      "summary": "一条命令检测本机硬件能跑哪些大模型，覆盖数百个模型与推理提供方，帮助快速选型。",
+      "tags": [
+        "llm",
+        "rust",
+        "cli",
+        "hardware",
+        "benchmark"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-20T04:05:43.147Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "LetRecovery",
+      "fullName": "NORMAL-EX/LetRecovery",
+      "url": "https://github.com/NORMAL-EX/LetRecovery",
+      "description": "一款免费开源的 Windows 系统重装工具",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 4032,
+      "forks": 421,
+      "starsToday": 936,
+      "topics": [],
+      "author": {
+        "name": "NORMAL-EX",
+        "avatar": "https://avatars.githubusercontent.com/u/198231480?s=40&amp;v=4",
+        "url": "https://github.com/NORMAL-EX"
+      },
+      "summary": "免费开源的 Windows 系统重装工具，用 Rust 编写，简化重装流程并保障数据安全。",
+      "tags": [
+        "windows",
+        "rust",
+        "system-tool",
+        "open-source",
+        "reinstall"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T04:05:44.577Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Cap",
+      "fullName": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 26862,
+      "forks": 2683,
+      "starsToday": 540,
+      "topics": [],
+      "author": {
+        "name": "CapSoftware",
+        "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&amp;v=4",
+        "url": "https://github.com/CapSoftware"
+      },
+      "summary": "开源版 Loom 替代品，用 Rust 打造，可快速录制并生成美观可分享的屏幕录像，支持本地与云端共享。",
+      "tags": [
+        "screen-recording",
+        "rust",
+        "video",
+        "open-source",
+        "loom-alternative"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T15:06:58.176Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "codex",
       "fullName": "openai/codex",
       "url": "https://github.com/openai/codex",
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 139225,
-      "forks": 22029,
+      "stars": 139305,
+      "forks": 22043,
       "starsToday": 1258,
       "topics": [],
       "author": {
@@ -200,6 +343,35 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-20T04:05:43.250Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "usque-app",
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1932,
+      "forks": 312,
+      "starsToday": 815,
+      "topics": [],
+      "author": {
+        "name": "GeorgeXie2333",
+        "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4",
+        "url": "https://github.com/GeorgeXie2333"
+      },
+      "summary": "非官方 Cloudflare WARP MASQUE 客户端，跨 Windows/macOS/Linux/Android，支持系统 VPN、SOCKS5/HTTP 代理、链式代理与路由规则。",
+      "tags": [
+        "rust",
+        "vpn",
+        "masque",
+        "proxy",
+        "cloudflare",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-20T04:05:44.512Z",
       "deepwikiAvailable": false
     },
     {
@@ -257,150 +429,6 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-20T04:05:43.838Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "clash-verge-rev",
-      "fullName": "clash-verge-rev/clash-verge-rev",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 166002,
-      "forks": 11879,
-      "starsToday": 2148,
-      "topics": [],
-      "author": {
-        "name": "clash-verge-rev",
-        "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4",
-        "url": "https://github.com/clash-verge-rev"
-      },
-      "summary": "基于Tauri的跨平台现代代理客户端GUI，为Windows、macOS和Linux提供定制化代理体验。",
-      "tags": [
-        "proxy",
-        "tauri",
-        "rust",
-        "cross-platform",
-        "gui",
-        "clash"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-20T04:05:43.901Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "anarlog",
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 11159,
-      "forks": 909,
-      "starsToday": 809,
-      "topics": [],
-      "author": {
-        "name": "fastrepl",
-        "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4",
-        "url": "https://github.com/fastrepl"
-      },
-      "summary": "开源本地优先的AI会议记事本，无需机器人入会，数据存本地SQLite，支持自带密钥，是Granola的Rust/GPUI原生替代方案。",
-      "tags": [
-        "rust",
-        "ai",
-        "notepad",
-        "meetings",
-        "local-first",
-        "sqlite"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-20T04:05:43.961Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nsh",
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5218,
-      "forks": 445,
-      "starsToday": 752,
-      "topics": [],
-      "author": {
-        "name": "longbridge",
-        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
-        "url": "https://github.com/longbridge"
-      },
-      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、桌面与 Web，提供原生渲染能力。",
-      "tags": [
-        "rust",
-        "ui-framework",
-        "cross-platform",
-        "native",
-        "mobile",
-        "desktop"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-20T04:05:44.158Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "usque-app",
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 1905,
-      "forks": 311,
-      "starsToday": 815,
-      "topics": [],
-      "author": {
-        "name": "GeorgeXie2333",
-        "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4",
-        "url": "https://github.com/GeorgeXie2333"
-      },
-      "summary": "非官方 Cloudflare WARP MASQUE 客户端，跨 Windows/macOS/Linux/Android，支持系统 VPN、SOCKS5/HTTP 代理、链式代理与路由规则。",
-      "tags": [
-        "rust",
-        "vpn",
-        "masque",
-        "proxy",
-        "cloudflare",
-        "cross-platform"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-20T04:05:44.512Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "LetRecovery",
-      "fullName": "NORMAL-EX/LetRecovery",
-      "url": "https://github.com/NORMAL-EX/LetRecovery",
-      "description": "一款免费开源的 Windows 系统重装工具",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3992,
-      "forks": 418,
-      "starsToday": 936,
-      "topics": [],
-      "author": {
-        "name": "NORMAL-EX",
-        "avatar": "https://avatars.githubusercontent.com/u/198231480?s=40&amp;v=4",
-        "url": "https://github.com/NORMAL-EX"
-      },
-      "summary": "免费开源的 Windows 系统重装工具，用 Rust 编写，简化重装流程并保障数据安全。",
-      "tags": [
-        "windows",
-        "rust",
-        "system-tool",
-        "open-source",
-        "reinstall"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-20T04:05:44.577Z",
       "deepwikiAvailable": false
     }
   ]
