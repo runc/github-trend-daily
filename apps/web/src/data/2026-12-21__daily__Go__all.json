@@ -2,9 +2,122 @@
   "date": "2026-12-21",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-21T04:37:43.749Z",
-  "enrichedAt": "2026-12-21T04:38:30.992Z",
+  "fetchedAt": "2026-12-21T18:42:30.157Z",
+  "enrichedAt": "2026-12-21T18:43:02.386Z",
   "repos": [
+    {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1642,
+      "forks": 222,
+      "starsToday": 158,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "为 Echo Show 5 一代/二代打造的开放固件，用 Alpine Linux 取代 Android 并去除 Alexa，成为带触摸屏、本地唤醒词、SSH 与 A/B 空中升级的 Home Assistant 语音终端。",
+      "tags": [
+        "firmware",
+        "alpine-linux",
+        "home-assistant",
+        "voice",
+        "ota",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:00.362Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12611,
+      "forks": 4588,
+      "starsToday": 40,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "Meshery 是云原生管理器，统一管理 Kubernetes 与多种服务网格的部署、配置和性能测试，提供可视化控制台。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "management"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T04:38:22.906Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 190961,
+      "forks": 19776,
+      "starsToday": 114,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen、Gemma 等大模型的 Go 工具，提供统一命令行与 API，简化模型下载和推理部署。",
+      "tags": [
+        "llm",
+        "go",
+        "local-inference",
+        "cli",
+        "model-runner"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T04:38:27.345Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2170,
+      "forks": 523,
+      "starsToday": 60,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板与配置热更新。",
+      "tags": [
+        "go",
+        "api-gateway",
+        "openai",
+        "account-pool",
+        "web-panel"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:00.216Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "gemini-api-cli",
       "fullName": "google-gemini/gemini-api-cli",
@@ -12,9 +125,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5547,
-      "forks": 400,
-      "starsToday": 120,
+      "stars": 5581,
+      "forks": 403,
+      "starsToday": 74,
       "topics": [],
       "author": {
         "name": "google-gemini",
@@ -40,9 +153,9 @@
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 51964,
-      "forks": 13131,
-      "starsToday": 66,
+      "stars": 52003,
+      "forks": 13136,
+      "starsToday": 58,
       "topics": [],
       "author": {
         "name": "MHSanaei",
@@ -63,31 +176,259 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "meshery",
-      "fullName": "meshery/meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "name": "Ydisks-Xianyu-Helper",
+      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12598,
-      "forks": 4581,
-      "starsToday": 20,
+      "stars": 2856,
+      "forks": 736,
+      "starsToday": 72,
       "topics": [],
       "author": {
-        "name": "meshery",
-        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
-        "url": "https://github.com/meshery"
+        "name": "Christ9038",
+        "avatar": "https://avatars.githubusercontent.com/u/3616298?s=40&amp;v=4",
+        "url": "https://github.com/Christ9038"
       },
-      "summary": "Meshery 是云原生管理器，统一管理 Kubernetes 与多种服务网格的部署、配置和性能测试，提供可视化控制台。",
+      "summary": "基于 Go 与 React 的闲鱼多账号自动发货与消息回复系统，帮助卖家自动化处理订单和客服沟通。",
       "tags": [
-        "kubernetes",
-        "service-mesh",
-        "cloud-native",
         "go",
-        "management"
+        "react",
+        "automation",
+        "ecommerce",
+        "bot"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-21T18:43:00.065Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "LocalAI",
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51046,
+      "forks": 4721,
+      "starsToday": 50,
+      "topics": [],
+      "author": {
+        "name": "mudler",
+        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
+        "url": "https://github.com/mudler"
+      },
+      "summary": "开源本地AI推理引擎，无需GPU即可在任意硬件运行LLM、视觉、语音、图像与视频模型，提供兼容OpenAI的API。",
+      "tags": [
+        "ai",
+        "llm",
+        "local-inference",
+        "openai-api",
+        "go",
+        "self-hosted"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T18:42:59.952Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prometheus",
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68481,
+      "forks": 11163,
+      "starsToday": 24,
+      "topics": [],
+      "author": {
+        "name": "prometheus",
+        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
+        "url": "https://github.com/prometheus"
+      },
+      "summary": "Prometheus 监控系统与时序数据库，提供指标采集、存储、PromQL 查询与告警，是云原生可观测性的事实标准。",
+      "tags": [
+        "monitoring",
+        "metrics",
+        "time-series",
+        "observability",
+        "promql",
+        "go"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-21T04:38:22.906Z",
+      "enrichedAt": "2026-12-21T18:43:00.883Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "github-mcp-server",
+      "fullName": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "description": "GitHub's official MCP Server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 35451,
+      "forks": 5599,
+      "starsToday": 30,
+      "topics": [],
+      "author": {
+        "name": "github",
+        "avatar": "https://avatars.githubusercontent.com/u/4811358?s=40&amp;v=4",
+        "url": "https://github.com/github"
+      },
+      "summary": "GitHub官方MCP服务器，用Go实现，让AI助手通过MCP协议直接读写仓库、Issue和PR等GitHub数据。",
+      "tags": [
+        "mcp",
+        "github",
+        "go",
+        "ai",
+        "api"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T18:43:00.887Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "etcd",
+      "fullName": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52793,
+      "forks": 10681,
+      "starsToday": 17,
+      "topics": [],
+      "author": {
+        "name": "etcd-io",
+        "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4",
+        "url": "https://github.com/etcd-io"
+      },
+      "summary": "Go 编写的分布式可靠键值存储，为关键分布式系统提供强一致配置与服务发现，是 Kubernetes 等集群的核心协调组件。",
+      "tags": [
+        "etcd",
+        "key-value",
+        "distributed",
+        "go",
+        "raft",
+        "consensus"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:01.484Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "arcane",
+      "fullName": "getarcaneapp/arcane",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11186,
+      "forks": 510,
+      "starsToday": 31,
+      "topics": [],
+      "author": {
+        "name": "getarcaneapp",
+        "avatar": "https://avatars.githubusercontent.com/u/25576967?s=40&amp;v=4",
+        "url": "https://github.com/getarcaneapp"
+      },
+      "summary": "面向所有人的现代化 Docker 管理平台，用 Go 编写，提供容器、镜像与编排的可视化管理与运维能力。",
+      "tags": [
+        "docker",
+        "container",
+        "devops",
+        "go",
+        "selfhosted"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-21T18:43:01.641Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 128037,
+      "forks": 7507,
+      "starsToday": 233,
+      "topics": [],
+      "author": {
+        "name": "JuliusBrussee",
+        "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&amp;v=4",
+        "url": "https://github.com/JuliusBrussee"
+      },
+      "summary": "面向编码代理的省 token 技能与本地代理，压缩回答与工具输出，原始内容可完整还原。",
+      "tags": [
+        "llm",
+        "proxy",
+        "tokens",
+        "go",
+        "coding-agent"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T18:43:02.174Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "syncthing",
+      "fullName": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 91955,
+      "forks": 5705,
+      "starsToday": 57,
+      "topics": [],
+      "author": {
+        "name": "syncthing",
+        "avatar": "https://avatars.githubusercontent.com/u/125426?s=40&amp;v=4",
+        "url": "https://github.com/syncthing"
+      },
+      "summary": "开源持续文件同步工具，去中心化点对点同步多设备文件，无需云服务，支持加密与跨平台自托管。",
+      "tags": [
+        "file-sync",
+        "p2p",
+        "go",
+        "self-hosted",
+        "encryption",
+        "cross-platform"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:02.258Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "litestream",
+      "fullName": "benbjohnson/litestream",
+      "url": "https://github.com/benbjohnson/litestream",
+      "description": "Streaming replication for SQLite.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14835,
+      "forks": 479,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "benbjohnson",
+        "avatar": "https://avatars.githubusercontent.com/u/585100?s=40&amp;v=4",
+        "url": "https://github.com/benbjohnson"
+      },
+      "summary": "为 SQLite 提供流式复制的 Go 工具，持续将变更同步到 S3 等对象存储，实现低成本备份与灾难恢复。",
+      "tags": [
+        "sqlite",
+        "replication",
+        "backup",
+        "go",
+        "s3"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-21T18:43:02.385Z",
       "deepwikiAvailable": false
     },
     {
@@ -345,34 +686,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-21T04:38:26.402Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 190898,
-      "forks": 19755,
-      "starsToday": 140,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen、Gemma 等大模型的 Go 工具，提供统一命令行与 API，简化模型下载和推理部署。",
-      "tags": [
-        "llm",
-        "go",
-        "local-inference",
-        "cli",
-        "model-runner"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-21T04:38:27.345Z",
       "deepwikiAvailable": false
     },
     {

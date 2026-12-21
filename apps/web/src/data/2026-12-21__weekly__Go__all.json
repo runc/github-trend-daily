@@ -2,8 +2,8 @@
   "date": "2026-12-21",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-21T04:37:43.749Z",
-  "enrichedAt": "2026-12-21T04:38:59.347Z",
+  "fetchedAt": "2026-12-21T18:42:30.157Z",
+  "enrichedAt": "2026-12-21T18:43:17.141Z",
   "repos": [
     {
       "name": "libredesk",
@@ -12,8 +12,8 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5628,
-      "forks": 521,
+      "stars": 5667,
+      "forks": 527,
       "starsToday": 1662,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41249,
-      "forks": 1106,
+      "stars": 41262,
+      "forks": 1105,
       "starsToday": 1079,
       "topics": [],
       "author": {
@@ -69,8 +69,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41121,
-      "forks": 2258,
+      "stars": 41132,
+      "forks": 2190,
       "starsToday": 751,
       "topics": [],
       "author": {
@@ -97,8 +97,8 @@
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2734,
-      "forks": 371,
+      "stars": 2769,
+      "forks": 373,
       "starsToday": 178,
       "topics": [],
       "author": {
@@ -125,8 +125,8 @@
       "description": "Information gathering framework for phone numbers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 19045,
-      "forks": 6636,
+      "stars": 19057,
+      "forks": 6641,
       "starsToday": 170,
       "topics": [],
       "author": {
@@ -148,32 +148,60 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "Pentest-Swarm-AI",
-      "fullName": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "name": "betterleaks",
+      "fullName": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3770,
-      "forks": 747,
-      "starsToday": 235,
+      "stars": 3636,
+      "forks": 280,
+      "starsToday": 293,
       "topics": [],
       "author": {
-        "name": "Armur-Ai",
-        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
-        "url": "https://github.com/Armur-Ai"
+        "name": "betterleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/betterleaks"
       },
-      "summary": "开源自主AI渗透测试工具，多智能体协作侦察、利用与报告，用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI兼容及本地Ollama模型，可测Web与REST/GraphQL接口。",
+      "summary": "Go 编写的密钥泄露扫描工具，可在代码与仓库中快速发现硬编码的 API Key、令牌等敏感凭据，帮助团队提前阻断泄露风险。",
       "tags": [
         "security",
-        "pentest",
-        "ai-agents",
-        "golang",
-        "llm",
-        "automation"
+        "secrets",
+        "scanner",
+        "go",
+        "devsecops"
       ],
-      "category": "AI",
-      "enrichedAt": "2026-12-21T04:38:55.046Z",
+      "category": "DevTool",
+      "enrichedAt": "2026-12-21T04:38:55.774Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1642,
+      "forks": 222,
+      "starsToday": 359,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "为Echo Show 5一二代打造的开放固件，用Alpine Linux替代Android并去除Alexa，成为带触摸屏、本地唤醒词、SSH与A/B OTA更新的Home Assistant语音终端。",
+      "tags": [
+        "firmware",
+        "alpine-linux",
+        "home-assistant",
+        "voice",
+        "iot",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T04:38:57.537Z",
       "deepwikiAvailable": false
     },
     {
@@ -183,8 +211,8 @@
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 46922,
-      "forks": 4382,
+      "stars": 46923,
+      "forks": 4380,
       "starsToday": 70,
       "topics": [],
       "author": {
@@ -206,14 +234,299 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "go-whatsapp-web-multidevice",
+      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5312,
+      "forks": 1299,
+      "starsToday": 99,
+      "topics": [],
+      "author": {
+        "name": "aldinokemal",
+        "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4",
+        "url": "https://github.com/aldinokemal"
+      },
+      "summary": "基于Go的WhatsApp REST API，支持多账号、Webhook、语音通话、MCP与Chatwoot集成，内存占用低。",
+      "tags": [
+        "whatsapp",
+        "golang",
+        "rest-api",
+        "webhook",
+        "mcp"
+      ],
+      "category": "API",
+      "enrichedAt": "2026-12-21T04:38:55.959Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 190961,
+      "forks": 19776,
+      "starsToday": 967,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "Go 编写的本地大模型运行工具，一条命令即可下载并运行 Qwen、Gemma、DeepSeek 等开源模型，提供简洁 API。",
+      "tags": [
+        "llm",
+        "go",
+        "local-inference",
+        "ai",
+        "cli"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T04:38:59.346Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "talos",
+      "fullName": "siderolabs/talos",
+      "url": "https://github.com/siderolabs/talos",
+      "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11747,
+      "forks": 997,
+      "starsToday": 66,
+      "topics": [],
+      "author": {
+        "name": "siderolabs",
+        "avatar": "https://avatars.githubusercontent.com/u/55211?s=40&amp;v=4",
+        "url": "https://github.com/siderolabs"
+      },
+      "summary": "面向 Kubernetes 的现代 Linux 发行版，以 API 驱动方式实现不可变、极简的节点操作系统，简化集群部署与运维。",
+      "tags": [
+        "kubernetes",
+        "linux",
+        "os",
+        "golang",
+        "immutable",
+        "infra"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:15.853Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dagu",
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4888,
+      "forks": 495,
+      "starsToday": 58,
+      "topics": [],
+      "author": {
+        "name": "dagucloud",
+        "avatar": "https://avatars.githubusercontent.com/u/1475839?s=40&amp;v=4",
+        "url": "https://github.com/dagucloud"
+      },
+      "summary": "自托管工作流编排器，用声明式YAML编排脚本、SSH命令与容器，单二进制无数据库，轻量替代Airflow和Cron。",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "yaml",
+        "go",
+        "self-hosted",
+        "scheduler"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-21T04:38:58.475Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3778,
+      "forks": 746,
+      "starsToday": 235,
+      "topics": [],
+      "author": {
+        "name": "Armur-Ai",
+        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
+        "url": "https://github.com/Armur-Ai"
+      },
+      "summary": "开源自主AI渗透测试工具，多智能体协作侦察、利用与报告，用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI兼容及本地Ollama模型，可测Web与REST/GraphQL接口。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "llm",
+        "automation"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-21T04:38:55.046Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2170,
+      "forks": 523,
+      "starsToday": 271,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板。",
+      "tags": [
+        "go",
+        "openai-api",
+        "gateway",
+        "proxy",
+        "automation",
+        "panel"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:15.884Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ttt",
+      "fullName": "eugenioenko/ttt",
+      "url": "https://github.com/eugenioenko/ttt",
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1452,
+      "forks": 181,
+      "starsToday": 154,
+      "topics": [],
+      "author": {
+        "name": "eugenioenko",
+        "avatar": "https://avatars.githubusercontent.com/u/17834212?s=40&amp;v=4",
+        "url": "https://github.com/eugenioenko"
+      },
+      "summary": "终端文本编辑器 TTT，用 TUI 实现类 GUI 体验，单二进制零配置，可替代 VS Code、Zed 等编辑器。",
+      "tags": [
+        "editor",
+        "tui",
+        "go",
+        "terminal",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-21T18:43:15.909Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "external-secrets",
+      "fullName": "external-secrets/external-secrets",
+      "url": "https://github.com/external-secrets/external-secrets",
+      "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7015,
+      "forks": 1528,
+      "starsToday": 17,
+      "topics": [],
+      "author": {
+        "name": "external-secrets",
+        "avatar": "https://avatars.githubusercontent.com/u/182850?s=40&amp;v=4",
+        "url": "https://github.com/external-secrets"
+      },
+      "summary": "Kubernetes 外部密钥管理 Operator，从 AWS Secrets Manager 等第三方服务读取密钥并自动同步为 K8s Secret，实现集中化密钥治理。",
+      "tags": [
+        "kubernetes",
+        "secrets",
+        "operator",
+        "go",
+        "security",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:15.946Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "superplane",
+      "fullName": "superplanehq/superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open Source workflow engine for building your own software factory.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10620,
+      "forks": 762,
+      "starsToday": 200,
+      "topics": [],
+      "author": {
+        "name": "superplanehq",
+        "avatar": "https://avatars.githubusercontent.com/u/60622592?s=40&amp;v=4",
+        "url": "https://github.com/superplanehq"
+      },
+      "summary": "开源工作流引擎，用于搭建自定义软件工厂，编排自动化流程与事件触发任务。",
+      "tags": [
+        "workflow",
+        "automation",
+        "go",
+        "orchestration",
+        "devtool"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T04:38:56.703Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "d2",
+      "fullName": "d2lang/d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26277,
+      "forks": 821,
+      "starsToday": 151,
+      "topics": [],
+      "author": {
+        "name": "d2lang",
+        "avatar": "https://avatars.githubusercontent.com/u/3120367?s=40&amp;v=4",
+        "url": "https://github.com/d2lang"
+      },
+      "summary": "D2 是一种现代图表脚本语言，用文本描述即可生成清晰美观的架构图与流程图，适合文档与工程可视化。",
+      "tags": [
+        "diagram",
+        "dsl",
+        "visualization",
+        "go",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-21T04:38:55.916Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "deja-vu",
       "fullName": "vshulcz/deja-vu",
       "url": "https://github.com/vshulcz/deja-vu",
       "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1958,
-      "forks": 285,
+      "stars": 1964,
+      "forks": 287,
       "starsToday": 128,
       "topics": [],
       "author": {
@@ -235,87 +548,60 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "betterleaks",
-      "fullName": "betterleaks/betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
+      "name": "LocalAI",
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3623,
-      "forks": 277,
-      "starsToday": 293,
+      "stars": 51046,
+      "forks": 4721,
+      "starsToday": 190,
       "topics": [],
       "author": {
-        "name": "betterleaks",
-        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
-        "url": "https://github.com/betterleaks"
+        "name": "mudler",
+        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
+        "url": "https://github.com/mudler"
       },
-      "summary": "Go 编写的密钥泄露扫描工具，可在代码与仓库中快速发现硬编码的 API Key、令牌等敏感凭据，帮助团队提前阻断泄露风险。",
+      "summary": "开源本地AI推理引擎，无需GPU即可在任意硬件运行LLM、视觉、语音、图像与视频模型，提供OpenAI兼容API。",
       "tags": [
-        "security",
-        "secrets",
-        "scanner",
-        "go",
-        "devsecops"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-21T04:38:55.774Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "d2",
-      "fullName": "d2lang/d2",
-      "url": "https://github.com/d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26270,
-      "forks": 819,
-      "starsToday": 151,
-      "topics": [],
-      "author": {
-        "name": "d2lang",
-        "avatar": "https://avatars.githubusercontent.com/u/3120367?s=40&amp;v=4",
-        "url": "https://github.com/d2lang"
-      },
-      "summary": "D2 是一种现代图表脚本语言，用文本描述即可生成清晰美观的架构图与流程图，适合文档与工程可视化。",
-      "tags": [
-        "diagram",
-        "dsl",
-        "visualization",
-        "go",
-        "cli"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-21T04:38:55.916Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "go-whatsapp-web-multidevice",
-      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5304,
-      "forks": 1298,
-      "starsToday": 99,
-      "topics": [],
-      "author": {
-        "name": "aldinokemal",
-        "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4",
-        "url": "https://github.com/aldinokemal"
-      },
-      "summary": "基于Go的WhatsApp REST API，支持多账号、Webhook、语音通话、MCP与Chatwoot集成，内存占用低。",
-      "tags": [
-        "whatsapp",
+        "ai",
+        "llm",
+        "self-hosted",
+        "inference",
         "golang",
-        "rest-api",
-        "webhook",
-        "mcp"
+        "openai-api"
       ],
-      "category": "API",
-      "enrichedAt": "2026-12-21T04:38:55.959Z",
+      "category": "AI",
+      "enrichedAt": "2026-12-21T04:38:57.837Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12611,
+      "forks": 4588,
+      "starsToday": 109,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "云原生服务网格管理平台，统一可视化与配置管理 Istio、Linkerd 等多种网格及 Kubernetes 资源。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-21T18:43:17.141Z",
       "deepwikiAvailable": false
     },
     {
@@ -348,34 +634,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "superplane",
-      "fullName": "superplanehq/superplane",
-      "url": "https://github.com/superplanehq/superplane",
-      "description": "Open Source workflow engine for building your own software factory.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10615,
-      "forks": 761,
-      "starsToday": 200,
-      "topics": [],
-      "author": {
-        "name": "superplanehq",
-        "avatar": "https://avatars.githubusercontent.com/u/60622592?s=40&amp;v=4",
-        "url": "https://github.com/superplanehq"
-      },
-      "summary": "开源工作流引擎，用于搭建自定义软件工厂，编排自动化流程与事件触发任务。",
-      "tags": [
-        "workflow",
-        "automation",
-        "go",
-        "orchestration",
-        "devtool"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-21T04:38:56.703Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "semantic-router",
       "fullName": "vllm-project/semantic-router",
       "url": "https://github.com/vllm-project/semantic-router",
@@ -401,35 +659,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-21T04:38:56.753Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "techo5",
-      "fullName": "HuskerMinion/techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1504,
-      "forks": 219,
-      "starsToday": 359,
-      "topics": [],
-      "author": {
-        "name": "HuskerMinion",
-        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
-        "url": "https://github.com/HuskerMinion"
-      },
-      "summary": "为Echo Show 5一二代打造的开放固件，用Alpine Linux替代Android并去除Alexa，成为带触摸屏、本地唤醒词、SSH与A/B OTA更新的Home Assistant语音终端。",
-      "tags": [
-        "firmware",
-        "alpine-linux",
-        "home-assistant",
-        "voice",
-        "iot",
-        "go"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-21T04:38:57.537Z",
       "deepwikiAvailable": false
     },
     {
@@ -462,35 +691,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "LocalAI",
-      "fullName": "mudler/LocalAI",
-      "url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51026,
-      "forks": 4719,
-      "starsToday": 190,
-      "topics": [],
-      "author": {
-        "name": "mudler",
-        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
-        "url": "https://github.com/mudler"
-      },
-      "summary": "开源本地AI推理引擎，无需GPU即可在任意硬件运行LLM、视觉、语音、图像与视频模型，提供OpenAI兼容API。",
-      "tags": [
-        "ai",
-        "llm",
-        "self-hosted",
-        "inference",
-        "golang",
-        "openai-api"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-21T04:38:57.837Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "argo-workflows",
       "fullName": "argoproj/argo-workflows",
       "url": "https://github.com/argoproj/argo-workflows",
@@ -519,35 +719,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "dagu",
-      "fullName": "dagucloud/dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4878,
-      "forks": 487,
-      "starsToday": 58,
-      "topics": [],
-      "author": {
-        "name": "dagucloud",
-        "avatar": "https://avatars.githubusercontent.com/u/1475839?s=40&amp;v=4",
-        "url": "https://github.com/dagucloud"
-      },
-      "summary": "自托管工作流编排器，用声明式YAML编排脚本、SSH命令与容器，单二进制无数据库，轻量替代Airflow和Cron。",
-      "tags": [
-        "workflow",
-        "orchestration",
-        "yaml",
-        "go",
-        "self-hosted",
-        "scheduler"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-21T04:38:58.475Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "openpost",
       "fullName": "getopenpost/openpost",
       "url": "https://github.com/getopenpost/openpost",
@@ -573,34 +744,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-21T04:38:58.701Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 190898,
-      "forks": 19755,
-      "starsToday": 967,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "Go 编写的本地大模型运行工具，一条命令即可下载并运行 Qwen、Gemma、DeepSeek 等开源模型，提供简洁 API。",
-      "tags": [
-        "llm",
-        "go",
-        "local-inference",
-        "ai",
-        "cli"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-21T04:38:59.346Z",
       "deepwikiAvailable": false
     }
   ]
