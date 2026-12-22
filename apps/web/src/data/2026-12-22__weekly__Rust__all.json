@@ -2,9 +2,37 @@
   "date": "2026-12-22",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-22T05:55:36.223Z",
-  "enrichedAt": "2026-12-22T05:56:43.064Z",
+  "fetchedAt": "2026-12-22T16:31:27.378Z",
+  "enrichedAt": "2026-12-22T16:32:17.653Z",
   "repos": [
+    {
+      "name": "rusty-teams",
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3722,
+      "forks": 405,
+      "starsToday": 2750,
+      "topics": [],
+      "author": {
+        "name": "danieldaeschle",
+        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4",
+        "url": "https://github.com/danieldaeschle"
+      },
+      "summary": "用 Rust 编写的原生 Microsoft Teams 聊天客户端，主打轻量快速，替代官方 Electron 版的高内存占用。",
+      "tags": [
+        "rust",
+        "teams",
+        "chat",
+        "desktop",
+        "native"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-22T05:56:42.119Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "Argus",
       "fullName": "Ray-lea/Argus",
@@ -12,8 +40,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 31569,
-      "forks": 1049,
+      "stars": 32573,
+      "forks": 1083,
       "starsToday": 11237,
       "topics": [],
       "author": {
@@ -34,70 +62,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "magnitude",
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 23972,
-      "forks": 2008,
-      "starsToday": 4335,
-      "topics": [],
-      "author": {
-        "name": "magnitudedev",
-        "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4",
-        "url": "https://github.com/magnitudedev"
-      },
-      "summary": "开源推理引擎，将模型权重分散到GPU、内存和SSD，让大模型能在普通Mac和PC上运行，支持Apple Silicon、NVIDIA、AMD、Intel及纯CPU。",
-      "tags": [
-        "llm",
-        "inference",
-        "rust",
-        "gpu",
-        "local-ai"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-22T05:56:40.381Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "horizon",
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15625,
-      "forks": 2625,
-      "starsToday": 3261,
-      "topics": [],
-      "author": {
-        "name": "horizon-rust",
-        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-        "url": "https://github.com/horizon-rust"
-      },
-      "summary": "用 Rust 重写的 Minecraft 26.3 服务端实现，性能与内存占用优于原版 Java 版，适合自建服务器。",
-      "tags": [
-        "rust",
-        "minecraft",
-        "game-server",
-        "rewrite",
-        "performance"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-22T05:56:40.822Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "anarlog",
       "fullName": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 12736,
-      "forks": 981,
+      "stars": 13054,
+      "forks": 995,
       "starsToday": 2079,
       "topics": [],
       "author": {
@@ -119,14 +91,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15694,
+      "forks": 2627,
+      "starsToday": 3261,
+      "topics": [],
+      "author": {
+        "name": "horizon-rust",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/horizon-rust"
+      },
+      "summary": "用 Rust 重写的 Minecraft 26.3 服务端实现，性能与内存占用优于原版 Java 版，适合自建服务器。",
+      "tags": [
+        "rust",
+        "minecraft",
+        "game-server",
+        "rewrite",
+        "performance"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-22T05:56:40.822Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "rune",
       "fullName": "anomalyco/rune",
       "url": "https://github.com/anomalyco/rune",
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13654,
-      "forks": 614,
+      "stars": 13939,
+      "forks": 619,
       "starsToday": 3009,
       "topics": [],
       "author": {
@@ -144,6 +144,262 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-22T05:56:41.225Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 24227,
+      "forks": 2039,
+      "starsToday": 4335,
+      "topics": [],
+      "author": {
+        "name": "magnitudedev",
+        "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4",
+        "url": "https://github.com/magnitudedev"
+      },
+      "summary": "开源推理引擎，将模型权重分散到GPU、内存和SSD，让大模型能在普通Mac和PC上运行，支持Apple Silicon、NVIDIA、AMD、Intel及纯CPU。",
+      "tags": [
+        "llm",
+        "inference",
+        "rust",
+        "gpu",
+        "local-ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-22T05:56:40.381Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "jcode",
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 23661,
+      "forks": 2774,
+      "starsToday": 760,
+      "topics": [],
+      "author": {
+        "name": "1jehuang",
+        "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4",
+        "url": "https://github.com/1jehuang"
+      },
+      "summary": "Rust 编写的高性能编码智能体框架，面向多智能体重型开发工作流，提供低开销调度与并行协作能力。",
+      "tags": [
+        "rust",
+        "coding-agent",
+        "multi-agent",
+        "llm",
+        "cli"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-22T05:56:42.465Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "op-studio",
+      "fullName": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7853,
+      "forks": 678,
+      "starsToday": 245,
+      "topics": [],
+      "author": {
+        "name": "ZSeven-W",
+        "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&amp;v=4",
+        "url": "https://github.com/ZSeven-W"
+      },
+      "summary": "开源AI原生矢量设计编辑器，支持原型与可编辑3D场景，Rust构建，内置MCP服务器与GLB导出。",
+      "tags": [
+        "rust",
+        "ai",
+        "design",
+        "3d",
+        "mcp",
+        "editor"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-22T16:32:17.574Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cube",
+      "fullName": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 21757,
+      "forks": 2268,
+      "starsToday": 354,
+      "topics": [],
+      "author": {
+        "name": "cube-js",
+        "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&amp;v=4",
+        "url": "https://github.com/cube-js"
+      },
+      "summary": "开源语义层，为AI、BI与嵌入式分析统一指标定义，让大模型和报表共享一致的数据口径。",
+      "tags": [
+        "semantic-layer",
+        "analytics",
+        "bi",
+        "rust",
+        "data"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-22T16:32:17.566Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "open-ontologies",
+      "fullName": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3527,
+      "forks": 398,
+      "starsToday": 269,
+      "topics": [],
+      "author": {
+        "name": "fabio-rovai",
+        "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&amp;v=4",
+        "url": "https://github.com/fabio-rovai"
+      },
+      "summary": "用Rust实现的本体变更管理工具，支持对生产本体做计划、应用与回滚，并输出影响范围报告和可供审计复核的证明。",
+      "tags": [
+        "ontology",
+        "rust",
+        "audit",
+        "rollback",
+        "governance"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-22T16:32:17.579Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "clash-verge-rev",
+      "fullName": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 166745,
+      "forks": 11918,
+      "starsToday": 2193,
+      "topics": [],
+      "author": {
+        "name": "clash-verge-rev",
+        "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4",
+        "url": "https://github.com/clash-verge-rev"
+      },
+      "summary": "基于 Tauri 的跨平台代理客户端，为 Windows/macOS/Linux 提供现代化图形界面与定制化代理体验。",
+      "tags": [
+        "tauri",
+        "proxy",
+        "rust",
+        "desktop",
+        "cross-platform",
+        "gui"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-22T05:56:41.454Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cua",
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 36794,
+      "forks": 2794,
+      "starsToday": 970,
+      "topics": [],
+      "author": {
+        "name": "trycua",
+        "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&amp;v=4",
+        "url": "https://github.com/trycua"
+      },
+      "summary": "开源计算机使用代理基础设施，提供跨系统沙箱、驱动与基准，用于训练、评测和数据生成。",
+      "tags": [
+        "computer-use",
+        "agents",
+        "sandbox",
+        "benchmark",
+        "rust",
+        "ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-22T16:32:17.653Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nsh",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5431,
+      "forks": 466,
+      "starsToday": 836,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、桌面与 Web，主打原生渲染与高性能。",
+      "tags": [
+        "rust",
+        "ui",
+        "cross-platform",
+        "framework",
+        "native"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-22T05:56:42.336Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ardia",
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5552,
+      "forks": 687,
+      "starsToday": 1115,
+      "topics": [],
+      "author": {
+        "name": "ardia-browser",
+        "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4",
+        "url": "https://github.com/ardia-browser"
+      },
+      "summary": "开源 Chromium 浏览器，融合 Arc 侧边栏与 Dia 的精致体验，内置 uBlock Origin，并提供供自建智能体调用的 CLI，支持全平台。",
+      "tags": [
+        "browser",
+        "chromium",
+        "rust",
+        "open-source",
+        "cli",
+        "agents"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-22T05:56:43.064Z",
       "deepwikiAvailable": false
     },
     {
@@ -175,35 +431,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "clash-verge-rev",
-      "fullName": "clash-verge-rev/clash-verge-rev",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 166584,
-      "forks": 11909,
-      "starsToday": 2193,
-      "topics": [],
-      "author": {
-        "name": "clash-verge-rev",
-        "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4",
-        "url": "https://github.com/clash-verge-rev"
-      },
-      "summary": "基于 Tauri 的跨平台代理客户端，为 Windows/macOS/Linux 提供现代化图形界面与定制化代理体验。",
-      "tags": [
-        "tauri",
-        "proxy",
-        "rust",
-        "desktop",
-        "cross-platform",
-        "gui"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-22T05:56:41.454Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "llmfit",
       "fullName": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
@@ -232,90 +459,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "rusty-teams",
-      "fullName": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3664,
-      "forks": 395,
-      "starsToday": 2750,
-      "topics": [],
-      "author": {
-        "name": "danieldaeschle",
-        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4",
-        "url": "https://github.com/danieldaeschle"
-      },
-      "summary": "用 Rust 编写的原生 Microsoft Teams 聊天客户端，主打轻量快速，替代官方 Electron 版的高内存占用。",
-      "tags": [
-        "rust",
-        "teams",
-        "chat",
-        "desktop",
-        "native"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-22T05:56:42.119Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nsh",
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5397,
-      "forks": 466,
-      "starsToday": 836,
-      "topics": [],
-      "author": {
-        "name": "longbridge",
-        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
-        "url": "https://github.com/longbridge"
-      },
-      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、桌面与 Web，主打原生渲染与高性能。",
-      "tags": [
-        "rust",
-        "ui",
-        "cross-platform",
-        "framework",
-        "native"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-22T05:56:42.336Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "jcode",
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 23514,
-      "forks": 2764,
-      "starsToday": 760,
-      "topics": [],
-      "author": {
-        "name": "1jehuang",
-        "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4",
-        "url": "https://github.com/1jehuang"
-      },
-      "summary": "Rust 编写的高性能编码智能体框架，面向多智能体重型开发工作流，提供低开销调度与并行协作能力。",
-      "tags": [
-        "rust",
-        "coding-agent",
-        "multi-agent",
-        "llm",
-        "cli"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-22T05:56:42.465Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "mail",
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
@@ -341,35 +484,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-22T05:56:42.663Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ardia",
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5419,
-      "forks": 666,
-      "starsToday": 1115,
-      "topics": [],
-      "author": {
-        "name": "ardia-browser",
-        "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4",
-        "url": "https://github.com/ardia-browser"
-      },
-      "summary": "开源 Chromium 浏览器，融合 Arc 侧边栏与 Dia 的精致体验，内置 uBlock Origin，并提供供自建智能体调用的 CLI，支持全平台。",
-      "tags": [
-        "browser",
-        "chromium",
-        "rust",
-        "open-source",
-        "cli",
-        "agents"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-22T05:56:43.064Z",
       "deepwikiAvailable": false
     }
   ]
