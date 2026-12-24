@@ -2,8 +2,8 @@
   "date": "2026-12-24",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-24T05:20:31.601Z",
-  "enrichedAt": "2026-12-24T05:21:53.664Z",
+  "fetchedAt": "2026-12-24T16:12:18.222Z",
+  "enrichedAt": "2026-12-24T16:13:09.454Z",
   "repos": [
     {
       "name": "anarlog",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13846,
-      "forks": 1035,
+      "stars": 13999,
+      "forks": 1044,
       "starsToday": 3416,
       "topics": [],
       "author": {
@@ -41,8 +41,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 34980,
-      "forks": 1141,
+      "stars": 35844,
+      "forks": 1168,
       "starsToday": 11651,
       "topics": [],
       "author": {
@@ -69,8 +69,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 14293,
-      "forks": 644,
+      "stars": 14391,
+      "forks": 653,
       "starsToday": 3396,
       "topics": [],
       "author": {
@@ -97,8 +97,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23974,
-      "forks": 2791,
+      "stars": 24000,
+      "forks": 2796,
       "starsToday": 1315,
       "topics": [],
       "author": {
@@ -119,14 +119,154 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "open-ontologies",
+      "fullName": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3572,
+      "forks": 404,
+      "starsToday": 319,
+      "topics": [],
+      "author": {
+        "name": "fabio-rovai",
+        "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&amp;v=4",
+        "url": "https://github.com/fabio-rovai"
+      },
+      "summary": "用Rust实现的本体变更管理工具，支持对生产本体做计划、应用与回滚，并生成影响范围报告和可供审计复核的证明。",
+      "tags": [
+        "ontology",
+        "rust",
+        "audit",
+        "rollback",
+        "governance"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T16:13:08.715Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bun",
+      "fullName": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 97505,
+      "forks": 5289,
+      "starsToday": 341,
+      "topics": [],
+      "author": {
+        "name": "oven-sh",
+        "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&amp;v=4",
+        "url": "https://github.com/oven-sh"
+      },
+      "summary": "一体化超快JavaScript运行时，集成打包器、测试运行器与包管理器，用单一工具替代Node生态多套工具链。",
+      "tags": [
+        "javascript",
+        "runtime",
+        "bundler",
+        "package-manager",
+        "test-runner"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T16:13:08.670Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rust",
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 121998,
+      "forks": 16217,
+      "starsToday": 670,
+      "topics": [],
+      "author": {
+        "name": "rust-lang",
+        "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4",
+        "url": "https://github.com/rust-lang"
+      },
+      "summary": "Rust 官方编译器与标准库仓库，提供内存安全且高性能的系统编程语言工具链，是 Rust 生态的核心基础。",
+      "tags": [
+        "rust",
+        "compiler",
+        "programming-language",
+        "systems",
+        "toolchain"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T16:13:08.808Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "influxdb",
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31905,
+      "forks": 3778,
+      "starsToday": 53,
+      "topics": [],
+      "author": {
+        "name": "influxdata",
+        "avatar": "https://avatars.githubusercontent.com/in/29196?s=40&amp;v=4",
+        "url": "https://github.com/influxdata"
+      },
+      "summary": "可扩展的时序数据库，用于存储指标、事件并支持实时分析，是监控与可观测性场景的主流数据存储方案。",
+      "tags": [
+        "timeseries",
+        "database",
+        "metrics",
+        "rust",
+        "analytics"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-24T16:13:08.676Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "opencode",
+      "fullName": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 235917,
+      "forks": 32585,
+      "starsToday": 2339,
+      "topics": [],
+      "author": {
+        "name": "anomalyco",
+        "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4",
+        "url": "https://github.com/anomalyco"
+      },
+      "summary": "开源 AI 编码代理，可在终端中理解代码库并自动完成改代码、修 bug 等开发任务。",
+      "tags": [
+        "ai",
+        "coding-agent",
+        "cli",
+        "rust",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-24T05:21:53.664Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "magnitude",
       "fullName": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 24765,
-      "forks": 2092,
+      "stars": 24916,
+      "forks": 2108,
       "starsToday": 3718,
       "topics": [],
       "author": {
@@ -144,6 +284,175 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-24T05:21:52.605Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ytm-rs",
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6346,
+      "forks": 561,
+      "starsToday": 1356,
+      "topics": [],
+      "author": {
+        "name": "grapedjuice",
+        "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&amp;v=4",
+        "url": "https://github.com/grapedjuice"
+      },
+      "summary": "用 Rust 编写的原生 YouTube Music 桌面客户端，跨 Windows/macOS/Linux，无 Electron，支持同步卡拉OK歌词与30套主题，启动快、占用低。",
+      "tags": [
+        "rust",
+        "music",
+        "desktop",
+        "youtube",
+        "tauri"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-24T16:13:09.357Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ardia",
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5913,
+      "forks": 730,
+      "starsToday": 1374,
+      "topics": [],
+      "author": {
+        "name": "ardia-browser",
+        "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4",
+        "url": "https://github.com/ardia-browser"
+      },
+      "summary": "开源免费 Chromium 浏览器，融合 Arc 侧边栏与 Dia 的精致体验，内置 uBlock Origin 并提供 CLI 供自建 AI 代理调用，跨 Mac/Windows/Linux/iOS/Android。",
+      "tags": [
+        "browser",
+        "chromium",
+        "rust",
+        "open-source",
+        "ai-agents",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-24T05:21:53.502Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rusty-teams",
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3883,
+      "forks": 431,
+      "starsToday": 1597,
+      "topics": [],
+      "author": {
+        "name": "danieldaeschle",
+        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4",
+        "url": "https://github.com/danieldaeschle"
+      },
+      "summary": "用Rust编写的原生微软Teams聊天客户端，主打轻量快速，替代官方Electron版的高内存占用。",
+      "tags": [
+        "rust",
+        "teams",
+        "chat",
+        "desktop",
+        "native"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-24T05:21:52.646Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "RuView",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 110335,
+      "forks": 14207,
+      "starsToday": 2572,
+      "topics": [],
+      "author": {
+        "name": "ruvnet",
+        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
+        "url": "https://github.com/ruvnet"
+      },
+      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面。",
+      "tags": [
+        "wifi-sensing",
+        "rust",
+        "presence-detection",
+        "vital-signs",
+        "privacy"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-24T05:21:53.526Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "RustGIS",
+      "fullName": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3621,
+      "forks": 563,
+      "starsToday": 253,
+      "topics": [],
+      "author": {
+        "name": "opengeos",
+        "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&amp;v=4",
+        "url": "https://github.com/opengeos"
+      },
+      "summary": "纯Rust实现的免费开源GIS工具，主打高性能地理空间数据处理与可视化，可替代传统桌面GIS。",
+      "tags": [
+        "rust",
+        "gis",
+        "geospatial",
+        "open-source",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-24T16:13:09.454Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cua",
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 37004,
+      "forks": 2812,
+      "starsToday": 932,
+      "topics": [],
+      "author": {
+        "name": "trycua",
+        "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&amp;v=4",
+        "url": "https://github.com/trycua"
+      },
+      "summary": "开源计算机使用代理基础设施，提供跨系统沙箱、驱动与基准，用于训练、评测和数据生成。",
+      "tags": [
+        "computer-use",
+        "agents",
+        "sandbox",
+        "benchmark",
+        "rust"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-24T05:21:53.449Z",
       "deepwikiAvailable": false
     },
     {
@@ -201,147 +510,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-24T05:21:52.516Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "rusty-teams",
-      "fullName": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3864,
-      "forks": 423,
-      "starsToday": 1597,
-      "topics": [],
-      "author": {
-        "name": "danieldaeschle",
-        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4",
-        "url": "https://github.com/danieldaeschle"
-      },
-      "summary": "用Rust编写的原生微软Teams聊天客户端，主打轻量快速，替代官方Electron版的高内存占用。",
-      "tags": [
-        "rust",
-        "teams",
-        "chat",
-        "desktop",
-        "native"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-24T05:21:52.646Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "opencode",
-      "fullName": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 235735,
-      "forks": 32548,
-      "starsToday": 2339,
-      "topics": [],
-      "author": {
-        "name": "anomalyco",
-        "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4",
-        "url": "https://github.com/anomalyco"
-      },
-      "summary": "开源 AI 编码代理，可在终端中理解代码库并自动完成改代码、修 bug 等开发任务。",
-      "tags": [
-        "ai",
-        "coding-agent",
-        "cli",
-        "rust",
-        "llm"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-24T05:21:53.664Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "cua",
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 36943,
-      "forks": 2805,
-      "starsToday": 932,
-      "topics": [],
-      "author": {
-        "name": "trycua",
-        "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&amp;v=4",
-        "url": "https://github.com/trycua"
-      },
-      "summary": "开源计算机使用代理基础设施，提供跨系统沙箱、驱动与基准，用于训练、评测和数据生成。",
-      "tags": [
-        "computer-use",
-        "agents",
-        "sandbox",
-        "benchmark",
-        "rust"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-24T05:21:53.449Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ardia",
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5842,
-      "forks": 722,
-      "starsToday": 1374,
-      "topics": [],
-      "author": {
-        "name": "ardia-browser",
-        "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4",
-        "url": "https://github.com/ardia-browser"
-      },
-      "summary": "开源免费 Chromium 浏览器，融合 Arc 侧边栏与 Dia 的精致体验，内置 uBlock Origin 并提供 CLI 供自建 AI 代理调用，跨 Mac/Windows/Linux/iOS/Android。",
-      "tags": [
-        "browser",
-        "chromium",
-        "rust",
-        "open-source",
-        "ai-agents",
-        "cross-platform"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-24T05:21:53.502Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "RuView",
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 110169,
-      "forks": 14187,
-      "starsToday": 2572,
-      "topics": [],
-      "author": {
-        "name": "ruvnet",
-        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
-        "url": "https://github.com/ruvnet"
-      },
-      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面。",
-      "tags": [
-        "wifi-sensing",
-        "rust",
-        "presence-detection",
-        "vital-signs",
-        "privacy"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-24T05:21:53.526Z",
       "deepwikiAvailable": false
     }
   ]

@@ -2,8 +2,8 @@
   "date": "2026-12-24",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-24T05:20:31.601Z",
-  "enrichedAt": "2026-12-24T05:21:50.437Z",
+  "fetchedAt": "2026-12-24T16:12:18.222Z",
+  "enrichedAt": "2026-12-24T16:13:07.867Z",
   "repos": [
     {
       "name": "trivy",
@@ -12,8 +12,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41333,
-      "forks": 1123,
+      "stars": 41351,
+      "forks": 1125,
       "starsToday": 1025,
       "topics": [],
       "author": {
@@ -35,14 +35,615 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 191281,
+      "forks": 19855,
+      "starsToday": 950,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen 等大模型的开源工具，提供简洁命令行与 API，让本地部署推理开箱即用。",
+      "tags": [
+        "llm",
+        "local-inference",
+        "go",
+        "cli",
+        "model-serving"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-24T05:21:48.080Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kubernetes",
+      "fullName": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 127817,
+      "forks": 44602,
+      "starsToday": 247,
+      "topics": [],
+      "author": {
+        "name": "kubernetes",
+        "avatar": "https://avatars.githubusercontent.com/u/20407524?s=40&amp;v=4",
+        "url": "https://github.com/kubernetes"
+      },
+      "summary": "Kubernetes 是生产级容器编排平台，提供容器调度、自动扩缩、服务发现与声明式管理能力，是云原生基础设施的事实标准。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "orchestration",
+        "go",
+        "cloud-native",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:05.830Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gitea",
+      "fullName": "go-gitea/gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59824,
+      "forks": 7572,
+      "starsToday": 170,
+      "topics": [],
+      "author": {
+        "name": "go-gitea",
+        "avatar": "https://avatars.githubusercontent.com/u/81045?s=40&amp;v=4",
+        "url": "https://github.com/go-gitea"
+      },
+      "summary": "自托管一体化软件开发平台，提供Git托管、代码评审、团队协作、包仓库与CI/CD，轻量易部署。",
+      "tags": [
+        "git",
+        "self-hosted",
+        "devops",
+        "ci-cd",
+        "golang",
+        "code-review"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T05:21:50.437Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "skydive",
+      "fullName": "skydive-project/skydive",
+      "url": "https://github.com/skydive-project/skydive",
+      "description": "An open source real-time network topology and protocols analyzer",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3292,
+      "forks": 493,
+      "starsToday": 272,
+      "topics": [],
+      "author": {
+        "name": "skydive-project",
+        "avatar": "https://avatars.githubusercontent.com/u/2663912?s=40&amp;v=4",
+        "url": "https://github.com/skydive-project"
+      },
+      "summary": "开源实时网络拓扑与协议分析器，用Go实现，可动态发现并可视化网络拓扑、抓包分析协议流量，辅助云原生环境网络排障与安全审计。",
+      "tags": [
+        "networking",
+        "topology",
+        "go",
+        "monitoring",
+        "observability"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:05.907Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "containerd",
+      "fullName": "containerd/containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21656,
+      "forks": 4304,
+      "starsToday": 65,
+      "topics": [],
+      "author": {
+        "name": "containerd",
+        "avatar": "https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4",
+        "url": "https://github.com/containerd"
+      },
+      "summary": "开源可靠的容器运行时，为Docker和Kubernetes提供底层容器生命周期管理与镜像分发能力。",
+      "tags": [
+        "containers",
+        "runtime",
+        "kubernetes",
+        "go",
+        "oci"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:05.785Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2105,
+      "forks": 243,
+      "starsToday": 815,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "为 Echo Show/Spot 等智能屏提供开源固件，用 Alpine Linux 替代 Fire OS，去除 Alexa，实现本地 Home Assistant 语音终端与离线唤醒词、签名 A/B 更新。",
+      "tags": [
+        "firmware",
+        "home-assistant",
+        "alpine-linux",
+        "voice-assistant",
+        "smart-display",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T05:21:46.721Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "podman",
+      "fullName": "podman-container-tools/podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33604,
+      "forks": 3538,
+      "starsToday": 89,
+      "topics": [],
+      "author": {
+        "name": "podman-container-tools",
+        "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&amp;v=4",
+        "url": "https://github.com/podman-container-tools"
+      },
+      "summary": "Podman 是无需守护进程的 OCI 容器与 Pod 管理工具，支持 rootless 运行，是 Docker 的替代方案。",
+      "tags": [
+        "podman",
+        "containers",
+        "oci",
+        "go",
+        "devops",
+        "rootless"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T05:21:47.225Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "grafana",
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78559,
+      "forks": 15119,
+      "starsToday": 186,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "开源可组合的可观测性与数据可视化平台，统一展示来自Prometheus、Loki、Elasticsearch等数据源的指标、日志与链路追踪。",
+      "tags": [
+        "observability",
+        "visualization",
+        "monitoring",
+        "metrics",
+        "go",
+        "dashboard"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:05.809Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3821,
+      "forks": 760,
+      "starsToday": 249,
+      "topics": [],
+      "author": {
+        "name": "Armur-Ai",
+        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
+        "url": "https://github.com/Armur-Ai"
+      },
+      "summary": "开源自主AI渗透测试工具，由侦察、利用、报告智能体组成蜂群，测试Web与REST/GraphQL接口，用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI及本地Ollama。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai-agents",
+        "golang",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-24T05:21:47.448Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fiber",
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41189,
+      "forks": 2201,
+      "starsToday": 551,
+      "topics": [],
+      "author": {
+        "name": "gofiber",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
+        "url": "https://github.com/gofiber"
+      },
+      "summary": "受Express启发的Go语言高性能Web框架，API简洁、零内存分配路由，适合快速构建高并发HTTP服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "express",
+        "performance"
+      ],
+      "category": "Web",
+      "enrichedAt": "2026-12-24T05:21:49.014Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cockroach",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32746,
+      "forks": 4204,
+      "starsToday": 82,
+      "topics": [],
+      "author": {
+        "name": "cockroachdb",
+        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
+        "url": "https://github.com/cockroachdb"
+      },
+      "summary": "云原生分布式SQL数据库，支持高可用、弹性扩展与数据放置控制，兼容PostgreSQL协议。",
+      "tags": [
+        "database",
+        "sql",
+        "distributed",
+        "go",
+        "cloud-native",
+        "postgresql"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-24T16:13:06.526Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "terraform",
+      "fullName": "hashicorp/terraform",
+      "url": "https://github.com/hashicorp/terraform",
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 50603,
+      "forks": 10601,
+      "starsToday": 149,
+      "topics": [],
+      "author": {
+        "name": "hashicorp",
+        "avatar": "https://avatars.githubusercontent.com/u/35067?s=40&amp;v=4",
+        "url": "https://github.com/hashicorp"
+      },
+      "summary": "用声明式配置文件将云与基础设施 API 编码为代码，实现可版本化、可评审、可共享的安全可预测的基础设施编排工具。",
+      "tags": [
+        "terraform",
+        "iac",
+        "infrastructure",
+        "devops",
+        "go",
+        "cloud"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:06.614Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rclone",
+      "fullName": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 61922,
+      "forks": 5931,
+      "starsToday": 199,
+      "topics": [],
+      "author": {
+        "name": "rclone",
+        "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&amp;v=4",
+        "url": "https://github.com/rclone"
+      },
+      "summary": "Go 编写的云存储同步工具，支持 Google Drive、S3、Dropbox 等数十种后端，提供类 rsync 的加密、校验与挂载能力。",
+      "tags": [
+        "go",
+        "cloud-storage",
+        "sync",
+        "cli",
+        "backup",
+        "s3"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-24T16:13:06.621Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "motty",
+      "fullName": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5494,
+      "forks": 516,
+      "starsToday": 972,
+      "topics": [],
+      "author": {
+        "name": "t8y2",
+        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
+        "url": "https://github.com/t8y2"
+      },
+      "summary": "Go 编写的原生桌面应用，把 SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP 集成在一个窗口，无需 webview。",
+      "tags": [
+        "ssh",
+        "sftp",
+        "vnc",
+        "rdp",
+        "mcp",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-24T05:21:47.541Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "traefik",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66165,
+      "forks": 6417,
+      "starsToday": 184,
+      "topics": [],
+      "author": {
+        "name": "traefik",
+        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
+        "url": "https://github.com/traefik"
+      },
+      "summary": "云原生反向代理与负载均衡器，自动发现容器与K8s服务并动态配置路由、TLS和中间件。",
+      "tags": [
+        "proxy",
+        "kubernetes",
+        "golang",
+        "networking",
+        "reverse-proxy",
+        "cloud-native"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:07.019Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go",
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138508,
+      "forks": 19597,
+      "starsToday": 407,
+      "topics": [],
+      "author": {
+        "name": "golang",
+        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4",
+        "url": "https://github.com/golang"
+      },
+      "summary": "Go语言官方源码仓库，包含编译器、运行时与标准库，提供高并发、简洁高效的静态编译系统编程语言。",
+      "tags": [
+        "go",
+        "programming-language",
+        "compiler",
+        "runtime",
+        "stdlib"
+      ],
+      "category": "Language",
+      "enrichedAt": "2026-12-24T16:13:07.259Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "istio",
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38636,
+      "forks": 8523,
+      "starsToday": 50,
+      "topics": [],
+      "author": {
+        "name": "istio",
+        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
+        "url": "https://github.com/istio"
+      },
+      "summary": "Istio 是开源服务网格平台，为微服务提供连接、安全、流量控制与可观测性，无需改动业务代码。",
+      "tags": [
+        "service-mesh",
+        "kubernetes",
+        "microservices",
+        "envoy",
+        "networking",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T05:21:48.459Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "etcd",
+      "fullName": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52850,
+      "forks": 10707,
+      "starsToday": 115,
+      "topics": [],
+      "author": {
+        "name": "etcd-io",
+        "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4",
+        "url": "https://github.com/etcd-io"
+      },
+      "summary": "etcd 是分布式可靠的键值存储，为分布式系统保存最关键的数据，提供强一致性与高可用服务发现能力。",
+      "tags": [
+        "etcd",
+        "key-value",
+        "distributed",
+        "go",
+        "raft",
+        "consensus"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:07.446Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "betterleaks",
+      "fullName": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3686,
+      "forks": 285,
+      "starsToday": 324,
+      "topics": [],
+      "author": {
+        "name": "betterleaks",
+        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
+        "url": "https://github.com/betterleaks"
+      },
+      "summary": "Go 编写的密钥泄露扫描工具，可在代码库、文件与各类来源中检测硬编码的 API 密钥、令牌和凭证，帮助开发者提前发现敏感信息泄露。",
+      "tags": [
+        "security",
+        "secrets",
+        "scanner",
+        "go",
+        "devsecops"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-24T05:21:47.889Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pulumi",
+      "fullName": "pulumi/pulumi",
+      "url": "https://github.com/pulumi/pulumi",
+      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26059,
+      "forks": 1556,
+      "starsToday": 58,
+      "topics": [],
+      "author": {
+        "name": "pulumi",
+        "avatar": "https://avatars.githubusercontent.com/u/1398274?s=40&amp;v=4",
+        "url": "https://github.com/pulumi"
+      },
+      "summary": "用任意编程语言（Go/Python/TS等）编写基础设施即代码，通过真实语言与工具链统一管理多云资源。",
+      "tags": [
+        "iac",
+        "infrastructure",
+        "cloud",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-24T16:13:07.406Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "LocalAI",
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51121,
+      "forks": 4735,
+      "starsToday": 230,
+      "topics": [],
+      "author": {
+        "name": "mudler",
+        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
+        "url": "https://github.com/mudler"
+      },
+      "summary": "开源本地AI推理引擎，支持LLM、视觉、语音、图像、视频等模型，无需GPU即可在任意硬件上自托管运行。",
+      "tags": [
+        "llm",
+        "self-hosted",
+        "inference",
+        "go",
+        "openai-api",
+        "local-ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-24T05:21:49.451Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "go-whatsapp-web-multidevice",
       "fullName": "aldinokemal/go-whatsapp-web-multidevice",
       "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5339,
-      "forks": 1307,
+      "stars": 5346,
+      "forks": 1308,
       "starsToday": 116,
       "topics": [],
       "author": {
@@ -64,32 +665,32 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "techo5",
-      "fullName": "HuskerMinion/techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "name": "jaeger",
+      "fullName": "jaegertracing/jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2000,
-      "forks": 241,
-      "starsToday": 815,
+      "stars": 23583,
+      "forks": 3405,
+      "starsToday": 67,
       "topics": [],
       "author": {
-        "name": "HuskerMinion",
-        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
-        "url": "https://github.com/HuskerMinion"
+        "name": "jaegertracing",
+        "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&amp;v=4",
+        "url": "https://github.com/jaegertracing"
       },
-      "summary": "为 Echo Show/Spot 等智能屏提供开源固件，用 Alpine Linux 替代 Fire OS，去除 Alexa，实现本地 Home Assistant 语音终端与离线唤醒词、签名 A/B 更新。",
+      "summary": "CNCF 开源分布式追踪平台，提供链路采集、存储与查询分析，支持 OpenTelemetry，用于微服务性能与故障排查。",
       "tags": [
-        "firmware",
-        "home-assistant",
-        "alpine-linux",
-        "voice-assistant",
-        "smart-display",
-        "go"
+        "tracing",
+        "observability",
+        "distributed-systems",
+        "go",
+        "opentelemetry",
+        "cncf"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-24T05:21:46.721Z",
+      "enrichedAt": "2026-12-24T16:13:07.867Z",
       "deepwikiAvailable": false
     },
     {
@@ -122,148 +723,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "podman",
-      "fullName": "podman-container-tools/podman",
-      "url": "https://github.com/podman-container-tools/podman",
-      "description": "Podman: A tool for managing OCI containers and pods.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 33599,
-      "forks": 3538,
-      "starsToday": 89,
-      "topics": [],
-      "author": {
-        "name": "podman-container-tools",
-        "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&amp;v=4",
-        "url": "https://github.com/podman-container-tools"
-      },
-      "summary": "Podman 是无需守护进程的 OCI 容器与 Pod 管理工具，支持 rootless 运行，是 Docker 的替代方案。",
-      "tags": [
-        "podman",
-        "containers",
-        "oci",
-        "go",
-        "devops",
-        "rootless"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-24T05:21:47.225Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Pentest-Swarm-AI",
-      "fullName": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3817,
-      "forks": 760,
-      "starsToday": 249,
-      "topics": [],
-      "author": {
-        "name": "Armur-Ai",
-        "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4",
-        "url": "https://github.com/Armur-Ai"
-      },
-      "summary": "开源自主AI渗透测试工具，由侦察、利用、报告智能体组成蜂群，测试Web与REST/GraphQL接口，用非LLM验证器核实漏洞，支持Claude、Gemini、OpenAI及本地Ollama。",
-      "tags": [
-        "security",
-        "pentest",
-        "ai-agents",
-        "golang",
-        "llm"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-24T05:21:47.448Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "motty",
-      "fullName": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5422,
-      "forks": 506,
-      "starsToday": 972,
-      "topics": [],
-      "author": {
-        "name": "t8y2",
-        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
-        "url": "https://github.com/t8y2"
-      },
-      "summary": "Go 编写的原生桌面应用，把 SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP 集成在一个窗口，无需 webview。",
-      "tags": [
-        "ssh",
-        "sftp",
-        "vnc",
-        "rdp",
-        "mcp",
-        "desktop"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-24T05:21:47.541Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "betterleaks",
-      "fullName": "betterleaks/betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3678,
-      "forks": 285,
-      "starsToday": 324,
-      "topics": [],
-      "author": {
-        "name": "betterleaks",
-        "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4",
-        "url": "https://github.com/betterleaks"
-      },
-      "summary": "Go 编写的密钥泄露扫描工具，可在代码库、文件与各类来源中检测硬编码的 API 密钥、令牌和凭证，帮助开发者提前发现敏感信息泄露。",
-      "tags": [
-        "security",
-        "secrets",
-        "scanner",
-        "go",
-        "devsecops"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-24T05:21:47.889Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 191228,
-      "forks": 19852,
-      "starsToday": 950,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen 等大模型的开源工具，提供简洁命令行与 API，让本地部署推理开箱即用。",
-      "tags": [
-        "llm",
-        "local-inference",
-        "go",
-        "cli",
-        "model-serving"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-24T05:21:48.080Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "ttt",
       "fullName": "eugenioenko/ttt",
       "url": "https://github.com/eugenioenko/ttt",
@@ -289,35 +748,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-24T05:21:48.543Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "istio",
-      "fullName": "istio/istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 38638,
-      "forks": 8523,
-      "starsToday": 50,
-      "topics": [],
-      "author": {
-        "name": "istio",
-        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
-        "url": "https://github.com/istio"
-      },
-      "summary": "Istio 是开源服务网格平台，为微服务提供连接、安全、流量控制与可观测性，无需改动业务代码。",
-      "tags": [
-        "service-mesh",
-        "kubernetes",
-        "microservices",
-        "envoy",
-        "networking",
-        "go"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-24T05:21:48.459Z",
       "deepwikiAvailable": false
     },
     {
@@ -350,34 +780,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "fiber",
-      "fullName": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41184,
-      "forks": 2199,
-      "starsToday": 551,
-      "topics": [],
-      "author": {
-        "name": "gofiber",
-        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4",
-        "url": "https://github.com/gofiber"
-      },
-      "summary": "受Express启发的Go语言高性能Web框架，API简洁、零内存分配路由，适合快速构建高并发HTTP服务。",
-      "tags": [
-        "go",
-        "web-framework",
-        "http",
-        "express",
-        "performance"
-      ],
-      "category": "Web",
-      "enrichedAt": "2026-12-24T05:21:49.014Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "meshery",
       "fullName": "meshery/meshery",
       "url": "https://github.com/meshery/meshery",
@@ -403,35 +805,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-24T05:21:49.391Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "LocalAI",
-      "fullName": "mudler/LocalAI",
-      "url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51111,
-      "forks": 4735,
-      "starsToday": 230,
-      "topics": [],
-      "author": {
-        "name": "mudler",
-        "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4",
-        "url": "https://github.com/mudler"
-      },
-      "summary": "开源本地AI推理引擎，支持LLM、视觉、语音、图像、视频等模型，无需GPU即可在任意硬件上自托管运行。",
-      "tags": [
-        "llm",
-        "self-hosted",
-        "inference",
-        "go",
-        "openai-api",
-        "local-ai"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-24T05:21:49.451Z",
       "deepwikiAvailable": false
     },
     {
@@ -490,35 +863,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-24T05:21:49.845Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gitea",
-      "fullName": "go-gitea/gitea",
-      "url": "https://github.com/go-gitea/gitea",
-      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 59816,
-      "forks": 7572,
-      "starsToday": 170,
-      "topics": [],
-      "author": {
-        "name": "go-gitea",
-        "avatar": "https://avatars.githubusercontent.com/u/81045?s=40&amp;v=4",
-        "url": "https://github.com/go-gitea"
-      },
-      "summary": "自托管一体化软件开发平台，提供Git托管、代码评审、团队协作、包仓库与CI/CD，轻量易部署。",
-      "tags": [
-        "git",
-        "self-hosted",
-        "devops",
-        "ci-cd",
-        "golang",
-        "code-review"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-24T05:21:50.437Z",
       "deepwikiAvailable": false
     },
     {
