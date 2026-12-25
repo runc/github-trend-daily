@@ -2,9 +2,322 @@
   "date": "2026-12-25",
   "since": "daily",
   "language": "Rust",
-  "fetchedAt": "2026-12-25T05:03:06.752Z",
-  "enrichedAt": "2026-12-25T05:03:51.079Z",
+  "fetchedAt": "2026-12-25T16:19:45.241Z",
+  "enrichedAt": "2026-12-25T16:20:18.486Z",
   "repos": [
+    {
+      "name": "monty",
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 10102,
+      "forks": 597,
+      "starsToday": 281,
+      "topics": [],
+      "author": {
+        "name": "pydantic",
+        "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&amp;v=4",
+        "url": "https://github.com/pydantic"
+      },
+      "summary": "用Rust实现的Python安全沙箱，专为运行AI生成的代码设计，隔离执行防风险。",
+      "tags": [
+        "python",
+        "sandbox",
+        "rust",
+        "ai",
+        "security"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-25T05:03:48.124Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "coreutils",
+      "fullName": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "description": "Cross-platform Rust rewrite of the GNU coreutils",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 24551,
+      "forks": 2310,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "uutils",
+        "avatar": "https://avatars.githubusercontent.com/u/733326?s=40&amp;v=4",
+        "url": "https://github.com/uutils"
+      },
+      "summary": "用Rust重写GNU coreutils的跨平台实现，提供ls、cp等常用命令行工具，强调内存安全与可移植性。",
+      "tags": [
+        "rust",
+        "coreutils",
+        "cli",
+        "cross-platform",
+        "gnu"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-25T16:20:17.562Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "craft-libs",
+      "fullName": "storytold/craft-libs",
+      "url": "https://github.com/storytold/craft-libs",
+      "description": "Rust libraries for the Craft Apps",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 691,
+      "forks": 1516,
+      "starsToday": 5,
+      "topics": [],
+      "author": {
+        "name": "storytold",
+        "avatar": "https://avatars.githubusercontent.com/u/1206598?s=40&amp;v=4",
+        "url": "https://github.com/storytold"
+      },
+      "summary": "为 Craft 系列应用提供的一组 Rust 基础库，封装通用组件与工具，便于复用构建桌面应用。",
+      "tags": [
+        "rust",
+        "libraries",
+        "desktop",
+        "apps",
+        "toolkit"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T16:20:17.410Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cc-switch",
+      "fullName": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 164030,
+      "forks": 10622,
+      "starsToday": 300,
+      "topics": [],
+      "author": {
+        "name": "farion1231",
+        "avatar": "https://avatars.githubusercontent.com/u/44939412?s=40&amp;v=4",
+        "url": "https://github.com/farion1231"
+      },
+      "summary": "跨平台桌面端AI编程助手管理工具，统一切换Claude Code、Codex、OpenCode等多家配置与账号，Rust实现。",
+      "tags": [
+        "desktop",
+        "ai",
+        "claude-code",
+        "codex",
+        "rust",
+        "switcher"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-25T05:03:50.031Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "offdesk",
+      "fullName": "zalify/offdesk",
+      "url": "https://github.com/zalify/offdesk",
+      "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 248,
+      "forks": 69,
+      "starsToday": 101,
+      "topics": [],
+      "author": {
+        "name": "zalify",
+        "avatar": "https://avatars.githubusercontent.com/u/1624785?s=40&amp;v=4",
+        "url": "https://github.com/zalify"
+      },
+      "summary": "自托管的AI智能体团队运行平台，可在自己的电脑上调度Claude Code、Codex与Antigravity协同工作。",
+      "tags": [
+        "ai-agents",
+        "self-hosted",
+        "rust",
+        "claude-code",
+        "codex",
+        "orchestration"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-25T16:20:17.679Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "op-studio",
+      "fullName": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8049,
+      "forks": 696,
+      "starsToday": 56,
+      "topics": [],
+      "author": {
+        "name": "ZSeven-W",
+        "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&amp;v=4",
+        "url": "https://github.com/ZSeven-W"
+      },
+      "summary": "开源AI原生设计编辑器，支持矢量设计、原型与可编辑3D场景，Rust编写，内置MCP服务器并支持GLB导出。",
+      "tags": [
+        "design",
+        "ai",
+        "rust",
+        "mcp",
+        "3d",
+        "vector"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-25T05:03:49.822Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kite-cli",
+      "fullName": "zerodha/kite-cli",
+      "url": "https://github.com/zerodha/kite-cli",
+      "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 211,
+      "forks": 61,
+      "starsToday": 68,
+      "topics": [],
+      "author": {
+        "name": "zerodha",
+        "avatar": "https://avatars.githubusercontent.com/u/5689132?s=40&amp;v=4",
+        "url": "https://github.com/zerodha"
+      },
+      "summary": "Zerodha Kite 官方命令行与终端界面工具，用 Rust 编写，支持在终端查看行情、下单与管理持仓。",
+      "tags": [
+        "rust",
+        "cli",
+        "tui",
+        "trading",
+        "finance"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-25T16:20:17.323Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-hud-open",
+      "fullName": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1948,
+      "forks": 201,
+      "starsToday": 108,
+      "topics": [],
+      "author": {
+        "name": "jazzenchen",
+        "avatar": "https://avatars.githubusercontent.com/u/138549279?s=40&amp;v=4",
+        "url": "https://github.com/jazzenchen"
+      },
+      "summary": "为 Claude Code、Codex 等 26 款编码代理提供统一 HUD，实时查看配额、token 与会话，一键应答请求并跳回任务，支持 Mac/Windows/Linux 及手机手表。",
+      "tags": [
+        "rust",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "monitoring",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-25T05:03:47.809Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Caruspex",
+      "fullName": "SenseiIssei/Caruspex",
+      "url": "https://github.com/SenseiIssei/Caruspex",
+      "description": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 365,
+      "forks": 60,
+      "starsToday": 46,
+      "topics": [],
+      "author": {
+        "name": "SenseiIssei",
+        "avatar": "https://avatars.githubusercontent.com/u/54678128?s=40&amp;v=4",
+        "url": "https://github.com/SenseiIssei"
+      },
+      "summary": "开源免费汽车诊断工具，支持OBD-II与UDS全车控制单元、BMW ENET、DoIP、EV电池健康，兼容ELM327/J2534/SocketCAN，跨平台多语言。",
+      "tags": [
+        "rust",
+        "obd2",
+        "diagnostics",
+        "automotive",
+        "uds",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-25T16:20:18.158Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-wechat",
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 698,
+      "forks": 286,
+      "starsToday": 62,
+      "topics": [],
+      "author": {
+        "name": "thisnick",
+        "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4",
+        "url": "https://github.com/thisnick"
+      },
+      "summary": "开源微信桌面客户端替代方案，用Rust实现，提供CLI、API与AI Agent接口，让程序化操作微信成为可能。",
+      "tags": [
+        "wechat",
+        "rust",
+        "cli",
+        "api",
+        "ai-agent"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-25T16:20:18.486Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fframes",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7787,
+      "forks": 313,
+      "starsToday": 102,
+      "topics": [],
+      "author": {
+        "name": "dmtrKovalenko",
+        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
+        "url": "https://github.com/dmtrKovalenko"
+      },
+      "summary": "用代码生成视频的渲染框架，主打高性能与快速出片，Rust 实现，适合程序化动画与批量视频生产。",
+      "tags": [
+        "rust",
+        "video",
+        "rendering",
+        "animation",
+        "framework"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T05:03:50.889Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "anarlog",
       "fullName": "fastrepl/anarlog",
@@ -32,63 +345,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-25T05:03:48.171Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "monty",
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 9920,
-      "forks": 587,
-      "starsToday": 118,
-      "topics": [],
-      "author": {
-        "name": "pydantic",
-        "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&amp;v=4",
-        "url": "https://github.com/pydantic"
-      },
-      "summary": "用Rust实现的Python安全沙箱，专为运行AI生成的代码设计，隔离执行防风险。",
-      "tags": [
-        "python",
-        "sandbox",
-        "rust",
-        "ai",
-        "security"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-25T05:03:48.124Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "agent-hud-open",
-      "fullName": "jazzenchen/agent-hud-open",
-      "url": "https://github.com/jazzenchen/agent-hud-open",
-      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 1894,
-      "forks": 195,
-      "starsToday": 153,
-      "topics": [],
-      "author": {
-        "name": "jazzenchen",
-        "avatar": "https://avatars.githubusercontent.com/u/138549279?s=40&amp;v=4",
-        "url": "https://github.com/jazzenchen"
-      },
-      "summary": "为 Claude Code、Codex 等 26 款编码代理提供统一 HUD，实时查看配额、token 与会话，一键应答请求并跳回任务，支持 Mac/Windows/Linux 及手机手表。",
-      "tags": [
-        "rust",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "monitoring",
-        "cross-platform"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-25T05:03:47.809Z",
       "deepwikiAvailable": false
     },
     {
@@ -263,35 +519,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "op-studio",
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8019,
-      "forks": 693,
-      "starsToday": 89,
-      "topics": [],
-      "author": {
-        "name": "ZSeven-W",
-        "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&amp;v=4",
-        "url": "https://github.com/ZSeven-W"
-      },
-      "summary": "开源AI原生设计编辑器，支持矢量设计、原型与可编辑3D场景，Rust编写，内置MCP服务器并支持GLB导出。",
-      "tags": [
-        "design",
-        "ai",
-        "rust",
-        "mcp",
-        "3d",
-        "vector"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-25T05:03:49.822Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "RuView",
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
@@ -320,35 +547,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "cc-switch",
-      "fullName": "farion1231/cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 163868,
-      "forks": 10616,
-      "starsToday": 309,
-      "topics": [],
-      "author": {
-        "name": "farion1231",
-        "avatar": "https://avatars.githubusercontent.com/u/44939412?s=40&amp;v=4",
-        "url": "https://github.com/farion1231"
-      },
-      "summary": "跨平台桌面端AI编程助手管理工具，统一切换Claude Code、Codex、OpenCode等多家配置与账号，Rust实现。",
-      "tags": [
-        "desktop",
-        "ai",
-        "claude-code",
-        "codex",
-        "rust",
-        "switcher"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-25T05:03:50.031Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "sccache",
       "fullName": "mozilla/sccache",
       "url": "https://github.com/mozilla/sccache",
@@ -374,34 +572,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-25T05:03:50.755Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "fframes",
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 7747,
-      "forks": 311,
-      "starsToday": 153,
-      "topics": [],
-      "author": {
-        "name": "dmtrKovalenko",
-        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
-        "url": "https://github.com/dmtrKovalenko"
-      },
-      "summary": "用代码生成视频的渲染框架，主打高性能与快速出片，Rust 实现，适合程序化动画与批量视频生产。",
-      "tags": [
-        "rust",
-        "video",
-        "rendering",
-        "animation",
-        "framework"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-25T05:03:50.889Z",
       "deepwikiAvailable": false
     },
     {

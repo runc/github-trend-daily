@@ -2,9 +2,38 @@
   "date": "2026-12-25",
   "since": "daily",
   "language": "Java",
-  "fetchedAt": "2026-12-25T05:03:06.752Z",
-  "enrichedAt": "2026-12-25T05:03:55.645Z",
+  "fetchedAt": "2026-12-25T16:19:45.241Z",
+  "enrichedAt": "2026-12-25T16:20:21.702Z",
   "repos": [
+    {
+      "name": "kafka",
+      "fullName": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 34538,
+      "forks": 15804,
+      "starsToday": 121,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache Kafka 是分布式事件流平台，提供高吞吐、可持久化的消息发布订阅与流处理能力，广泛用于实时数据管道和事件驱动架构。",
+      "tags": [
+        "kafka",
+        "streaming",
+        "distributed",
+        "messaging",
+        "java",
+        "event-driven"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-25T05:03:53.554Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "lawnchair",
       "fullName": "LawnchairLauncher/lawnchair",
@@ -12,8 +41,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": 14311,
-      "forks": 1967,
+      "stars": 14321,
+      "forks": 1968,
       "starsToday": 45,
       "topics": [],
       "author": {
@@ -31,6 +60,463 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-25T05:03:51.958Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "traccar",
+      "fullName": "traccar/traccar",
+      "url": "https://github.com/traccar/traccar",
+      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 8421,
+      "forks": 3576,
+      "starsToday": 14,
+      "topics": [],
+      "author": {
+        "name": "traccar",
+        "avatar": "https://avatars.githubusercontent.com/u/1161863?s=40&amp;v=4",
+        "url": "https://github.com/traccar"
+      },
+      "summary": "开源GPS追踪平台，支持自托管，兼容200多种设备协议，可实时定位与轨迹管理。",
+      "tags": [
+        "gps",
+        "tracking",
+        "java",
+        "iot",
+        "self-hosted"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-25T16:20:19.357Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gravitino",
+      "fullName": "apache/gravitino",
+      "url": "https://github.com/apache/gravitino",
+      "description": "World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 3522,
+      "forks": 1042,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/15794564?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache Gravitino 是开源数据目录，为高性能、地理分布式与联邦化元数据湖提供统一元数据管理。",
+      "tags": [
+        "metadata",
+        "data-catalog",
+        "lakehouse",
+        "java",
+        "apache"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-25T16:20:19.230Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "openapi-generator",
+      "fullName": "OpenAPITools/openapi-generator",
+      "url": "https://github.com/OpenAPITools/openapi-generator",
+      "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 26930,
+      "forks": 7834,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "OpenAPITools",
+        "avatar": "https://avatars.githubusercontent.com/u/934260?s=40&amp;v=4",
+        "url": "https://github.com/OpenAPITools"
+      },
+      "summary": "根据 OpenAPI 规范自动生成 API 客户端 SDK、服务端桩代码与文档，支持数十种语言和框架，是接口开发的通用代码生成工具。",
+      "tags": [
+        "openapi",
+        "codegen",
+        "sdk",
+        "api",
+        "java"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-25T16:20:19.272Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "seatunnel",
+      "fullName": "apache/seatunnel",
+      "url": "https://github.com/apache/seatunnel",
+      "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 9902,
+      "forks": 2522,
+      "starsToday": 2,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/2291859?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache SeaTunnel 是高性能分布式海量数据集成工具，支持多模态数据源间同步与转换，适合大规模数据管道场景。",
+      "tags": [
+        "data-integration",
+        "etl",
+        "distributed",
+        "java",
+        "apache",
+        "streaming"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-25T16:20:19.277Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "keycloak",
+      "fullName": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 38741,
+      "forks": 9433,
+      "starsToday": 178,
+      "topics": [],
+      "author": {
+        "name": "keycloak",
+        "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4",
+        "url": "https://github.com/keycloak"
+      },
+      "summary": "开源身份与访问管理平台，提供单点登录、OAuth2/OIDC、用户联邦与细粒度授权，适用于现代应用与服务。",
+      "tags": [
+        "iam",
+        "sso",
+        "oauth2",
+        "oidc",
+        "java",
+        "security"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-25T05:03:53.064Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "jenkins",
+      "fullName": "jenkinsci/jenkins",
+      "url": "https://github.com/jenkinsci/jenkins",
+      "description": "Jenkins automation server",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 26865,
+      "forks": 9874,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "jenkinsci",
+        "avatar": "https://avatars.githubusercontent.com/u/50003?s=40&amp;v=4",
+        "url": "https://github.com/jenkinsci"
+      },
+      "summary": "Jenkins 是开源持续集成与自动化服务器，通过大量插件支持构建、测试与部署流水线编排。",
+      "tags": [
+        "jenkins",
+        "ci",
+        "cd",
+        "automation",
+        "java",
+        "devops"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-25T16:20:19.976Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "langchain4j",
+      "fullName": "langchain4j/langchain4j",
+      "url": "https://github.com/langchain4j/langchain4j",
+      "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 13563,
+      "forks": 2782,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "langchain4j",
+        "avatar": "https://avatars.githubusercontent.com/u/3154404?s=40&amp;v=4",
+        "url": "https://github.com/langchain4j"
+      },
+      "summary": "Java版LangChain：统一API接入主流LLM与向量库，简化工具调用、MCP、Agent与RAG开发，无缝集成Quarkus和Spring Boot。",
+      "tags": [
+        "java",
+        "llm",
+        "rag",
+        "agents",
+        "mcp",
+        "spring-boot"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T16:20:20.507Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "doris",
+      "fullName": "apache/doris",
+      "url": "https://github.com/apache/doris",
+      "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 16355,
+      "forks": 4076,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/2899462?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache Doris 是实时分析与混合检索数据库，支持高并发 OLAP 查询与 AI 智能体场景，Java 实现、性能强、生态成熟。",
+      "tags": [
+        "database",
+        "olap",
+        "analytics",
+        "sql",
+        "java",
+        "search"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-25T05:03:52.329Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netty",
+      "fullName": "netty/netty",
+      "url": "https://github.com/netty/netty",
+      "description": "Netty project - an event-driven asynchronous network application framework",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 35080,
+      "forks": 16836,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "netty",
+        "avatar": "https://avatars.githubusercontent.com/u/439362?s=40&amp;v=4",
+        "url": "https://github.com/netty"
+      },
+      "summary": "Netty 是事件驱动异步网络应用框架，提供高性能非阻塞 TCP/UDP/HTTP 通信能力，是 Java 网络编程的事实标准。",
+      "tags": [
+        "java",
+        "networking",
+        "async",
+        "event-driven",
+        "framework"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T16:20:20.113Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "paimon",
+      "fullName": "apache/paimon",
+      "url": "https://github.com/apache/paimon",
+      "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 3478,
+      "forks": 1480,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/9601882?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache Paimon 是流批一体的湖格式，配合 Flink 与 Spark 构建实时湖仓架构，支持流式与批处理读写。",
+      "tags": [
+        "lakehouse",
+        "flink",
+        "spark",
+        "streaming",
+        "table-format",
+        "java"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-25T16:20:20.100Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fineract",
+      "fullName": "apache/fineract",
+      "url": "https://github.com/apache/fineract",
+      "description": "Apache Fineract",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 2755,
+      "forks": 3164,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/7602740?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache Fineract 是开源核心银行系统，支持贷款、储蓄、会计与客户管理，面向金融机构提供可扩展的微金融服务平台。",
+      "tags": [
+        "banking",
+        "fintech",
+        "java",
+        "core-banking",
+        "microfinance"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-25T16:20:20.845Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "starrocks",
+      "fullName": "StarRocks/starrocks",
+      "url": "https://github.com/StarRocks/starrocks",
+      "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 12377,
+      "forks": 2744,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "StarRocks",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/StarRocks"
+      },
+      "summary": "StarRocks 是开源亚秒级分析型查询引擎，支持数据湖仓内外多维分析、实时分析与即席查询，性能领先。",
+      "tags": [
+        "olap",
+        "analytics",
+        "query-engine",
+        "database",
+        "lakehouse",
+        "sql"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-25T16:20:20.876Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nacos",
+      "fullName": "alibaba/nacos",
+      "url": "https://github.com/alibaba/nacos",
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 33607,
+      "forks": 13275,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "alibaba",
+        "avatar": "https://avatars.githubusercontent.com/u/37170243?s=40&amp;v=4",
+        "url": "https://github.com/alibaba"
+      },
+      "summary": "阿里开源的动态服务发现、配置管理与服务治理平台，助力构建云原生与AI应用。",
+      "tags": [
+        "nacos",
+        "service-discovery",
+        "configuration",
+        "microservices",
+        "cloud-native",
+        "java"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-25T16:20:20.841Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bazel",
+      "fullName": "bazelbuild/bazel",
+      "url": "https://github.com/bazelbuild/bazel",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 26245,
+      "forks": 4748,
+      "starsToday": 6,
+      "topics": [],
+      "author": {
+        "name": "bazelbuild",
+        "avatar": "https://avatars.githubusercontent.com/u/3524818?s=40&amp;v=4",
+        "url": "https://github.com/bazelbuild"
+      },
+      "summary": "Bazel是谷歌开源的多语言可扩展构建系统，支持Java、C++、Go等，以快速增量构建和远程缓存著称，适合大型单体仓库。",
+      "tags": [
+        "bazel",
+        "build-system",
+        "monorepo",
+        "java",
+        "hermetic-builds"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-25T16:20:21.438Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "feign",
+      "fullName": "OpenFeign/feign",
+      "url": "https://github.com/OpenFeign/feign",
+      "description": "Feign makes writing java http clients easier",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 9796,
+      "forks": 1962,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "OpenFeign",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/OpenFeign"
+      },
+      "summary": "声明式Java HTTP客户端框架，用接口注解定义请求，简化REST调用与编解码，广泛用于微服务间通信。",
+      "tags": [
+        "java",
+        "http-client",
+        "rest",
+        "microservices",
+        "declarative"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T16:20:21.702Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "poi",
+      "fullName": "apache/poi",
+      "url": "https://github.com/apache/poi",
+      "description": "Mirror of Apache POI gitbox. The Java API for Microsoft Documents.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 2299,
+      "forks": 883,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "apache",
+        "avatar": "https://avatars.githubusercontent.com/u/11783444?s=40&amp;v=4",
+        "url": "https://github.com/apache"
+      },
+      "summary": "Apache POI 是读写 Microsoft Office 文档的 Java API，支持 Excel、Word、PowerPoint 等格式的解析与生成。",
+      "tags": [
+        "java",
+        "office",
+        "excel",
+        "word",
+        "document",
+        "library"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-25T16:20:21.576Z",
       "deepwikiAvailable": false
     },
     {
@@ -92,35 +578,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "doris",
-      "fullName": "apache/doris",
-      "url": "https://github.com/apache/doris",
-      "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 16350,
-      "forks": 4076,
-      "starsToday": 7,
-      "topics": [],
-      "author": {
-        "name": "apache",
-        "avatar": "https://avatars.githubusercontent.com/u/2899462?s=40&amp;v=4",
-        "url": "https://github.com/apache"
-      },
-      "summary": "Apache Doris 是实时分析与混合检索数据库，支持高并发 OLAP 查询与 AI 智能体场景，Java 实现、性能强、生态成熟。",
-      "tags": [
-        "database",
-        "olap",
-        "analytics",
-        "sql",
-        "java",
-        "search"
-      ],
-      "category": "Data",
-      "enrichedAt": "2026-12-25T05:03:52.329Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "druid",
       "fullName": "apache/druid",
       "url": "https://github.com/apache/druid",
@@ -176,64 +633,6 @@
       ],
       "category": "Data",
       "enrichedAt": "2026-12-25T05:03:53.127Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "keycloak",
-      "fullName": "keycloak/keycloak",
-      "url": "https://github.com/keycloak/keycloak",
-      "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 38731,
-      "forks": 9429,
-      "starsToday": 178,
-      "topics": [],
-      "author": {
-        "name": "keycloak",
-        "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4",
-        "url": "https://github.com/keycloak"
-      },
-      "summary": "开源身份与访问管理平台，提供单点登录、OAuth2/OIDC、用户联邦与细粒度授权，适用于现代应用与服务。",
-      "tags": [
-        "iam",
-        "sso",
-        "oauth2",
-        "oidc",
-        "java",
-        "security"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-25T05:03:53.064Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "kafka",
-      "fullName": "apache/kafka",
-      "url": "https://github.com/apache/kafka",
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 34534,
-      "forks": 15802,
-      "starsToday": 121,
-      "topics": [],
-      "author": {
-        "name": "apache",
-        "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&amp;v=4",
-        "url": "https://github.com/apache"
-      },
-      "summary": "Apache Kafka 是分布式事件流平台，提供高吞吐、可持久化的消息发布订阅与流处理能力，广泛用于实时数据管道和事件驱动架构。",
-      "tags": [
-        "kafka",
-        "streaming",
-        "distributed",
-        "messaging",
-        "java",
-        "event-driven"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-25T05:03:53.554Z",
       "deepwikiAvailable": false
     },
     {
