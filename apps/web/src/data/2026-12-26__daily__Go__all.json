@@ -2,8 +2,8 @@
   "date": "2026-12-26",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-26T05:01:15.482Z",
-  "enrichedAt": "2026-12-26T05:01:54.215Z",
+  "fetchedAt": "2026-12-26T15:34:13.091Z",
+  "enrichedAt": "2026-12-26T15:34:42.451Z",
   "repos": [
     {
       "name": "open-code-review",
@@ -12,9 +12,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61341,
-      "forks": 4745,
-      "starsToday": 469,
+      "stars": 61654,
+      "forks": 4772,
+      "starsToday": 437,
       "topics": [],
       "author": {
         "name": "alibaba",
@@ -35,15 +35,102 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "magpie",
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52513,
+      "forks": 5017,
+      "starsToday": 344,
+      "topics": [],
+      "author": {
+        "name": "yetone",
+        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
+        "url": "https://github.com/yetone"
+      },
+      "summary": "把 Claude、ChatGPT、Copilot、GLM 等订阅额度汇成统一池，供 Claude Code、Codex 等任意 agent 调用，用尽自动切换下一个。",
+      "tags": [
+        "ai",
+        "llm",
+        "proxy",
+        "go",
+        "agents",
+        "cli"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T05:01:52.764Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 61860,
+      "forks": 8131,
+      "starsToday": 140,
+      "topics": [],
+      "author": {
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
+      },
+      "summary": "面向编码智能体的团队协作工作台，把 Claude Code、Codex、Antigravity 等接入同一共享看板，支持自托管。",
+      "tags": [
+        "ai-agents",
+        "coding-agent",
+        "workspace",
+        "self-hosted",
+        "go",
+        "collaboration"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T05:01:50.097Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "deja-vu",
+      "fullName": "vshulcz/deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2006,
+      "forks": 315,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "vshulcz",
+        "avatar": "https://avatars.githubusercontent.com/u/99616188?s=40&amp;v=4",
+        "url": "https://github.com/vshulcz"
+      },
+      "summary": "本地零云端记忆层，为 Claude Code、Cursor 等 50+ AI 编程工具索引磁盘会话日志，提供本地 MCP 服务与亚毫秒级检索。",
+      "tags": [
+        "mcp",
+        "memory",
+        "search",
+        "local-first",
+        "ai-coding",
+        "go"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T15:34:41.314Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "arman-vpn-client",
       "fullName": "armanlife/arman-vpn-client",
       "url": "https://github.com/armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2572,
-      "forks": 164,
-      "starsToday": 340,
+      "stars": 2740,
+      "forks": 167,
+      "starsToday": 549,
       "topics": [],
       "author": {
         "name": "armanlife",
@@ -63,32 +150,286 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "multica",
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "name": "distrobox",
+      "fullName": "89luca89/distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61820,
-      "forks": 8126,
-      "starsToday": 140,
+      "stars": 13294,
+      "forks": 574,
+      "starsToday": 64,
       "topics": [],
       "author": {
-        "name": "multica-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
-        "url": "https://github.com/multica-ai"
+        "name": "89luca89",
+        "avatar": "https://avatars.githubusercontent.com/u/598882?s=40&amp;v=4",
+        "url": "https://github.com/89luca89"
       },
-      "summary": "面向编码智能体的团队协作工作台，把 Claude Code、Codex、Antigravity 等接入同一共享看板，支持自托管。",
+      "summary": "在终端中运行任意 Linux 发行版的容器工具，实现软件前后向兼容，让你自由选择习惯的发行版环境。",
       "tags": [
-        "ai-agents",
-        "coding-agent",
-        "workspace",
-        "self-hosted",
+        "linux",
+        "containers",
+        "terminal",
+        "distrobox",
+        "compatibility"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-26T15:34:41.413Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "freehire",
+      "fullName": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4188,
+      "forks": 449,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "strelov1",
+        "avatar": "https://avatars.githubusercontent.com/u/10761735?s=40&amp;v=4",
+        "url": "https://github.com/strelov1"
+      },
+      "summary": "开源技术职位搜索引擎，抓取各公司招聘页，提供爬虫、API、MCP服务、网页端与浏览器扩展。",
+      "tags": [
+        "job-search",
+        "crawler",
         "go",
-        "collaboration"
+        "mcp",
+        "search-engine"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-26T05:01:51.880Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "mygo",
+      "fullName": "egoist/mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8931,
+      "forks": 660,
+      "starsToday": 65,
+      "topics": [],
+      "author": {
+        "name": "egoist",
+        "avatar": "https://avatars.githubusercontent.com/u/8784712?s=40&amp;v=4",
+        "url": "https://github.com/egoist"
+      },
+      "summary": "用 Go 开发桌面应用的框架，支持原生 UI 或 Web 前端，简化跨平台桌面端构建。",
+      "tags": [
+        "go",
+        "desktop",
+        "gui",
+        "cross-platform",
+        "framework"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T15:34:41.392Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "v2",
+      "fullName": "miniflux/v2",
+      "url": "https://github.com/miniflux/v2",
+      "description": "Minimalist and opinionated feed reader",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10079,
+      "forks": 1014,
+      "starsToday": 10,
+      "topics": [],
+      "author": {
+        "name": "miniflux",
+        "avatar": "https://avatars.githubusercontent.com/u/323546?s=40&amp;v=4",
+        "url": "https://github.com/miniflux"
+      },
+      "summary": "极简且自托管优先的 RSS 阅读器，Go 编写，支持全文抓取、规则过滤与多客户端 API，适合低资源部署。",
+      "tags": [
+        "rss",
+        "feed-reader",
+        "go",
+        "self-hosted",
+        "minimalist"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-26T05:01:52.729Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "xiaohongshu-mcp",
+      "fullName": "xpzouying/xiaohongshu-mcp",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "description": "MCP for xiaohongshu.com",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 17982,
+      "forks": 2632,
+      "starsToday": 46,
+      "topics": [],
+      "author": {
+        "name": "xpzouying",
+        "avatar": "https://avatars.githubusercontent.com/u/3946563?s=40&amp;v=4",
+        "url": "https://github.com/xpzouying"
+      },
+      "summary": "基于Go的小红书MCP服务，让AI助手直接操作小红书完成搜索、发布笔记与互动，实现内容自动化运营。",
+      "tags": [
+        "mcp",
+        "xiaohongshu",
+        "go",
+        "ai",
+        "automation"
       ],
       "category": "AI",
-      "enrichedAt": "2026-12-26T05:01:50.097Z",
+      "enrichedAt": "2026-12-26T15:34:41.444Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dex",
+      "fullName": "dexidp/dex",
+      "url": "https://github.com/dexidp/dex",
+      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11343,
+      "forks": 2077,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "dexidp",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/dexidp"
+      },
+      "summary": "Go 编写的 OpenID Connect 与 OAuth 2.0 身份认证提供者，支持可插拔连接器对接多种上游身份源，适合自建统一登录与单点认证。",
+      "tags": [
+        "oidc",
+        "oauth2",
+        "authentication",
+        "go",
+        "identity"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-26T15:34:42.264Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2392,
+      "forks": 576,
+      "starsToday": 85,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板与配置热更新。",
+      "tags": [
+        "gateway",
+        "openai-api",
+        "go",
+        "proxy",
+        "automation"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-26T15:34:42.168Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 53435,
+      "forks": 19207,
+      "starsToday": 1191,
+      "topics": [],
+      "author": {
+        "name": "BaaRai",
+        "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4",
+        "url": "https://github.com/BaaRai"
+      },
+      "summary": "ARTEX 是自托管、模型无关的 AI 自主渗透测试系统，输出可溯源证据的漏洞发现，Go 编写，AGPL-3.0 社区续作。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai",
+        "go",
+        "self-hosted",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T15:34:42.451Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "3x-ui",
+      "fullName": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52255,
+      "forks": 13183,
+      "starsToday": 50,
+      "topics": [],
+      "author": {
+        "name": "MHSanaei",
+        "avatar": "https://avatars.githubusercontent.com/u/33454419?s=40&amp;v=4",
+        "url": "https://github.com/MHSanaei"
+      },
+      "summary": "基于 Go 的多协议多用户代理面板，支持 Vless、Vmess、Trojan、Shadowsocks、Wireguard 等，提供 Web 管理界面与流量统计。",
+      "tags": [
+        "proxy",
+        "vpn",
+        "xray",
+        "golang",
+        "panel",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-26T15:34:42.273Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WeKnora",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40064,
+      "forks": 5765,
+      "starsToday": 48,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "腾讯开源LLM知识平台，将原始文档转为可查询的RAG、自主推理Agent与自维护Wiki，一站式文档理解与检索。",
+      "tags": [
+        "rag",
+        "llm",
+        "knowledge-base",
+        "agent",
+        "go",
+        "wiki"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T05:01:52.184Z",
       "deepwikiAvailable": false
     },
     {
@@ -204,34 +545,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "freehire",
-      "fullName": "strelov1/freehire",
-      "url": "https://github.com/strelov1/freehire",
-      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4180,
-      "forks": 448,
-      "starsToday": 23,
-      "topics": [],
-      "author": {
-        "name": "strelov1",
-        "avatar": "https://avatars.githubusercontent.com/u/10761735?s=40&amp;v=4",
-        "url": "https://github.com/strelov1"
-      },
-      "summary": "开源技术职位搜索引擎，抓取各公司招聘页，提供爬虫、API、MCP服务、网页端与浏览器扩展。",
-      "tags": [
-        "job-search",
-        "crawler",
-        "go",
-        "mcp",
-        "search-engine"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-26T05:01:51.880Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "LoopForge",
       "fullName": "Tencent/LoopForge",
       "url": "https://github.com/Tencent/LoopForge",
@@ -261,35 +574,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "WeKnora",
-      "fullName": "Tencent/WeKnora",
-      "url": "https://github.com/Tencent/WeKnora",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40046,
-      "forks": 5764,
-      "starsToday": 48,
-      "topics": [],
-      "author": {
-        "name": "Tencent",
-        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
-        "url": "https://github.com/Tencent"
-      },
-      "summary": "腾讯开源LLM知识平台，将原始文档转为可查询的RAG、自主推理Agent与自维护Wiki，一站式文档理解与检索。",
-      "tags": [
-        "rag",
-        "llm",
-        "knowledge-base",
-        "agent",
-        "go",
-        "wiki"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-26T05:01:52.184Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "bex",
       "fullName": "bex-co/bex",
       "url": "https://github.com/bex-co/bex",
@@ -316,63 +600,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-26T05:01:52.755Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "v2",
-      "fullName": "miniflux/v2",
-      "url": "https://github.com/miniflux/v2",
-      "description": "Minimalist and opinionated feed reader",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10075,
-      "forks": 1015,
-      "starsToday": 10,
-      "topics": [],
-      "author": {
-        "name": "miniflux",
-        "avatar": "https://avatars.githubusercontent.com/u/323546?s=40&amp;v=4",
-        "url": "https://github.com/miniflux"
-      },
-      "summary": "极简且自托管优先的 RSS 阅读器，Go 编写，支持全文抓取、规则过滤与多客户端 API，适合低资源部署。",
-      "tags": [
-        "rss",
-        "feed-reader",
-        "go",
-        "self-hosted",
-        "minimalist"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-26T05:01:52.729Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "magpie",
-      "fullName": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 52351,
-      "forks": 5002,
-      "starsToday": 344,
-      "topics": [],
-      "author": {
-        "name": "yetone",
-        "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
-        "url": "https://github.com/yetone"
-      },
-      "summary": "把 Claude、ChatGPT、Copilot、GLM 等订阅额度汇成统一池，供 Claude Code、Codex 等任意 agent 调用，用尽自动切换下一个。",
-      "tags": [
-        "ai",
-        "llm",
-        "proxy",
-        "go",
-        "agents",
-        "cli"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-26T05:01:52.764Z",
       "deepwikiAvailable": false
     },
     {

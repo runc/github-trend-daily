@@ -2,8 +2,8 @@
   "date": "2026-12-26",
   "since": "weekly",
   "language": "JavaScript",
-  "fetchedAt": "2026-12-26T05:01:15.482Z",
-  "enrichedAt": "2026-12-26T05:02:13.382Z",
+  "fetchedAt": "2026-12-26T15:34:13.091Z",
+  "enrichedAt": "2026-12-26T15:34:49.587Z",
   "repos": [
     {
       "name": "three.js",
@@ -12,8 +12,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 122710,
-      "forks": 37510,
+      "stars": 122757,
+      "forks": 37525,
       "starsToday": 1100,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 90394,
-      "forks": 5448,
+      "stars": 90423,
+      "forks": 5452,
       "starsToday": 367,
       "topics": [],
       "author": {
@@ -69,8 +69,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 99578,
-      "forks": 32453,
+      "stars": 99583,
+      "forks": 32455,
       "starsToday": 93,
       "topics": [],
       "author": {
@@ -91,32 +91,59 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "plugins",
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
+      "name": "webpack",
+      "fullName": "webpack/webpack",
+      "url": "https://github.com/webpack/webpack",
+      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 13196,
-      "forks": 1532,
-      "starsToday": 1245,
+      "stars": 66024,
+      "forks": 9501,
+      "starsToday": 48,
       "topics": [],
       "author": {
-        "name": "openai",
-        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4",
-        "url": "https://github.com/openai"
+        "name": "webpack",
+        "avatar": "https://avatars.githubusercontent.com/u/1365881?s=40&amp;v=4",
+        "url": "https://github.com/webpack"
       },
-      "summary": "OpenAI 官方插件仓库，提供插件规范与示例代码，帮助开发者为 ChatGPT 等产品扩展工具能力。",
+      "summary": "JavaScript 模块打包器，将多模块合并为少量产物，支持代码分割按需加载与 loader 扩展各类资源。",
       "tags": [
-        "openai",
-        "plugins",
+        "webpack",
+        "bundler",
         "javascript",
-        "chatgpt",
-        "ai",
-        "sdk"
+        "build-tool",
+        "modules"
       ],
-      "category": "AI",
-      "enrichedAt": "2026-12-26T05:02:09.015Z",
+      "category": "DevTool",
+      "enrichedAt": "2026-12-26T05:02:10.078Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Chart.js",
+      "fullName": "chartjs/Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "description": "Simple HTML5 Charts using the <canvas> tag",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 67914,
+      "forks": 12053,
+      "starsToday": 62,
+      "topics": [],
+      "author": {
+        "name": "chartjs",
+        "avatar": "https://avatars.githubusercontent.com/u/6757853?s=40&amp;v=4",
+        "url": "https://github.com/chartjs"
+      },
+      "summary": "基于canvas的HTML5图表库，提供简单易用的API绘制各类响应式图表，是前端可视化的事实标准之一。",
+      "tags": [
+        "javascript",
+        "charts",
+        "canvas",
+        "visualization",
+        "html5"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T05:02:09.989Z",
       "deepwikiAvailable": false
     },
     {
@@ -126,8 +153,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 1415,
-      "forks": 423,
+      "stars": 1418,
+      "forks": 441,
       "starsToday": 1184,
       "topics": [],
       "author": {
@@ -149,125 +176,13 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "node",
-      "fullName": "nodejs/node",
-      "url": "https://github.com/nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 122644,
-      "forks": 37564,
-      "starsToday": 288,
-      "topics": [],
-      "author": {
-        "name": "nodejs",
-        "avatar": "https://avatars.githubusercontent.com/u/718899?s=40&amp;v=4",
-        "url": "https://github.com/nodejs"
-      },
-      "summary": "Node.js 官方 JavaScript 运行时，基于 V8 引擎提供事件驱动、非阻塞 I/O，广泛用于服务端与命令行开发。",
-      "tags": [
-        "nodejs",
-        "javascript",
-        "runtime",
-        "v8",
-        "server"
-      ],
-      "category": "Runtime",
-      "enrichedAt": "2026-12-26T05:02:09.978Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Chart.js",
-      "fullName": "chartjs/Chart.js",
-      "url": "https://github.com/chartjs/Chart.js",
-      "description": "Simple HTML5 Charts using the <canvas> tag",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 67913,
-      "forks": 12044,
-      "starsToday": 62,
-      "topics": [],
-      "author": {
-        "name": "chartjs",
-        "avatar": "https://avatars.githubusercontent.com/u/6757853?s=40&amp;v=4",
-        "url": "https://github.com/chartjs"
-      },
-      "summary": "基于canvas的HTML5图表库，提供简单易用的API绘制各类响应式图表，是前端可视化的事实标准之一。",
-      "tags": [
-        "javascript",
-        "charts",
-        "canvas",
-        "visualization",
-        "html5"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-26T05:02:09.989Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "webpack",
-      "fullName": "webpack/webpack",
-      "url": "https://github.com/webpack/webpack",
-      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 66025,
-      "forks": 9499,
-      "starsToday": 48,
-      "topics": [],
-      "author": {
-        "name": "webpack",
-        "avatar": "https://avatars.githubusercontent.com/u/1365881?s=40&amp;v=4",
-        "url": "https://github.com/webpack"
-      },
-      "summary": "JavaScript 模块打包器，将多模块合并为少量产物，支持代码分割按需加载与 loader 扩展各类资源。",
-      "tags": [
-        "webpack",
-        "bundler",
-        "javascript",
-        "build-tool",
-        "modules"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-26T05:02:10.078Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "GSAP",
-      "fullName": "greensock/GSAP",
-      "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 33049,
-      "forks": 2687,
-      "starsToday": 539,
-      "topics": [],
-      "author": {
-        "name": "greensock",
-        "avatar": "https://avatars.githubusercontent.com/u/2389714?s=40&amp;v=4",
-        "url": "https://github.com/greensock"
-      },
-      "summary": "GSAP是高性能JavaScript动画库，可驱动任何JS能触及的动画，现全部插件完全免费。",
-      "tags": [
-        "animation",
-        "javascript",
-        "gsap",
-        "frontend",
-        "ui"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-26T05:02:10.975Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "bootstrap",
       "fullName": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 175673,
+      "stars": 175681,
       "forks": 78572,
       "starsToday": 535,
       "topics": [],
@@ -296,8 +211,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 7875,
-      "forks": 679,
+      "stars": 7925,
+      "forks": 681,
       "starsToday": 1138,
       "topics": [],
       "author": {
@@ -319,14 +234,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "GSAP",
+      "fullName": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 33070,
+      "forks": 2690,
+      "starsToday": 539,
+      "topics": [],
+      "author": {
+        "name": "greensock",
+        "avatar": "https://avatars.githubusercontent.com/u/2389714?s=40&amp;v=4",
+        "url": "https://github.com/greensock"
+      },
+      "summary": "GSAP是高性能JavaScript动画库，可驱动任何JS能触及的动画，现全部插件完全免费。",
+      "tags": [
+        "animation",
+        "javascript",
+        "gsap",
+        "frontend",
+        "ui"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T05:02:10.975Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "github-chinese",
       "fullName": "maboloshi/github-chinese",
       "url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 42442,
-      "forks": 2304,
+      "stars": 42556,
+      "forks": 2308,
       "starsToday": 1072,
       "topics": [],
       "author": {
@@ -344,6 +287,175 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-26T05:02:11.040Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "plugins",
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 13230,
+      "forks": 1537,
+      "starsToday": 1245,
+      "topics": [],
+      "author": {
+        "name": "openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4",
+        "url": "https://github.com/openai"
+      },
+      "summary": "OpenAI 官方插件仓库，提供插件规范与示例代码，帮助开发者为 ChatGPT 等产品扩展工具能力。",
+      "tags": [
+        "openai",
+        "plugins",
+        "javascript",
+        "chatgpt",
+        "ai",
+        "sdk"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-26T05:02:09.015Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "eslint",
+      "fullName": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 27816,
+      "forks": 5248,
+      "starsToday": 121,
+      "topics": [],
+      "author": {
+        "name": "eslint",
+        "avatar": "https://avatars.githubusercontent.com/u/38546?s=40&amp;v=4",
+        "url": "https://github.com/eslint"
+      },
+      "summary": "JavaScript 静态代码分析工具，通过可插拔规则自动发现并修复代码问题，是前端工程化的标准 lint 基础设施。",
+      "tags": [
+        "javascript",
+        "linter",
+        "static-analysis",
+        "code-quality",
+        "devtool"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-26T15:34:49.587Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "node",
+      "fullName": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 122663,
+      "forks": 37567,
+      "starsToday": 288,
+      "topics": [],
+      "author": {
+        "name": "nodejs",
+        "avatar": "https://avatars.githubusercontent.com/u/718899?s=40&amp;v=4",
+        "url": "https://github.com/nodejs"
+      },
+      "summary": "Node.js 官方 JavaScript 运行时，基于 V8 引擎提供事件驱动、非阻塞 I/O，广泛用于服务端与命令行开发。",
+      "tags": [
+        "nodejs",
+        "javascript",
+        "runtime",
+        "v8",
+        "server"
+      ],
+      "category": "Runtime",
+      "enrichedAt": "2026-12-26T05:02:09.978Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "react",
+      "fullName": "react/react",
+      "url": "https://github.com/react/react",
+      "description": "The library for web and native user interfaces.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 251634,
+      "forks": 51932,
+      "starsToday": 410,
+      "topics": [],
+      "author": {
+        "name": "react",
+        "avatar": "https://avatars.githubusercontent.com/u/63648?s=40&amp;v=4",
+        "url": "https://github.com/react"
+      },
+      "summary": "React 官方核心库，用组件化声明式方式构建 Web 与原生用户界面，是前端生态的事实标准。",
+      "tags": [
+        "react",
+        "javascript",
+        "ui",
+        "frontend",
+        "framework"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T15:34:49.495Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "axios",
+      "fullName": "axios/axios",
+      "url": "https://github.com/axios/axios",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 109598,
+      "forks": 12146,
+      "starsToday": 169,
+      "topics": [],
+      "author": {
+        "name": "axios",
+        "avatar": "https://avatars.githubusercontent.com/u/4814473?s=40&amp;v=4",
+        "url": "https://github.com/axios"
+      },
+      "summary": "基于 Promise 的 HTTP 客户端，统一浏览器与 Node.js 请求 API，拦截器与自动转换等特性使其成为前端最主流请求库。",
+      "tags": [
+        "http",
+        "javascript",
+        "promise",
+        "client",
+        "nodejs"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T15:34:49.335Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "lodash",
+      "fullName": "lodash/lodash",
+      "url": "https://github.com/lodash/lodash",
+      "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 61510,
+      "forks": 7265,
+      "starsToday": 163,
+      "topics": [],
+      "author": {
+        "name": "lodash",
+        "avatar": "https://avatars.githubusercontent.com/u/4303?s=40&amp;v=4",
+        "url": "https://github.com/lodash"
+      },
+      "summary": "现代JavaScript工具库，提供模块化、高性能的数组、对象与函数处理工具方法，生态广泛使用。",
+      "tags": [
+        "javascript",
+        "utility",
+        "library",
+        "functional",
+        "npm"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-26T15:34:49.078Z",
       "deepwikiAvailable": false
     },
     {
