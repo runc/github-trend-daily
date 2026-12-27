@@ -2,35 +2,65 @@
   "date": "2026-12-27",
   "since": "daily",
   "language": "TypeScript",
-  "fetchedAt": "2026-12-27T04:50:42.526Z",
-  "enrichedAt": "2026-12-27T04:51:06.946Z",
+  "fetchedAt": "2026-12-27T15:56:06.958Z",
+  "enrichedAt": "2026-12-27T15:56:31.382Z",
   "repos": [
     {
-      "name": "claude-code-action",
-      "fullName": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": "",
+      "name": "lusor",
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 11058,
-      "forks": 2422,
-      "starsToday": 253,
+      "stars": 1458,
+      "forks": 229,
+      "starsToday": 46,
       "topics": [],
       "author": {
-        "name": "anthropics",
-        "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4",
-        "url": "https://github.com/anthropics"
+        "name": "lusor-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/52013198?s=40&amp;v=4",
+        "url": "https://github.com/lusor-ai"
       },
-      "summary": "在 GitHub Actions 中集成 Claude 的官方 Action，可在 PR 与 Issue 中自动审查代码、回答提问并执行开发任务。",
+      "summary": "云端规模化部署真实 iPhone 与 Android 设备，让 AI 智能体在移动端运行与操控，解决真机测试与自动化难题。",
+      "tags": [
+        "mobile",
+        "agents",
+        "cloud",
+        "device-farm",
+        "automation",
+        "typescript"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:29.641Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ai-pose-gallery-zh",
+      "fullName": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 11844,
+      "forks": 3037,
+      "starsToday": 456,
+      "topics": [],
+      "author": {
+        "name": "anhao",
+        "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4",
+        "url": "https://github.com/anhao"
+      },
+      "summary": "开源AI角色参考工作台与ComfyUI插件，内置千张原创角色设定图，支持三视图、姿态深度、服装与肖像生成，兼容GPT Image、Gemini、Qwen等多家模型，多语言界面。",
       "tags": [
         "ai",
-        "github-actions",
-        "claude",
-        "ci",
-        "automation"
+        "comfyui",
+        "image-generation",
+        "character-design",
+        "typescript",
+        "gallery"
       ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-27T04:51:02.801Z",
+      "category": "AI",
+      "enrichedAt": "2026-12-27T15:56:29.723Z",
       "deepwikiAvailable": false
     },
     {
@@ -40,9 +70,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 26927,
-      "forks": 1755,
-      "starsToday": 938,
+      "stars": 27233,
+      "forks": 1771,
+      "starsToday": 791,
       "topics": [],
       "author": {
         "name": "thesysdev",
@@ -62,15 +92,215 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "OmniRoute",
+      "fullName": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 96917,
+      "forks": 15541,
+      "starsToday": 321,
+      "topics": [],
+      "author": {
+        "name": "cheaper-inference",
+        "avatar": "https://avatars.githubusercontent.com/u/8016841?s=40&amp;v=4",
+        "url": "https://github.com/cheaper-inference"
+      },
+      "summary": "统一OpenAI兼容端点聚合541家模型提供商与311个免费模型，提供智能路由、配额感知回退、缓存与token压缩，月省约118亿免费token，兼容Claude Code、Cursor等工具。",
+      "tags": [
+        "llm",
+        "routing",
+        "openai-api",
+        "proxy",
+        "free-tier",
+        "typescript"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-27T04:51:05.698Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Baileys",
+      "fullName": "WhiskeySockets/Baileys",
+      "url": "https://github.com/WhiskeySockets/Baileys",
+      "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 12127,
+      "forks": 3640,
+      "starsToday": 40,
+      "topics": [],
+      "author": {
+        "name": "WhiskeySockets",
+        "avatar": "https://avatars.githubusercontent.com/u/52720753?s=40&amp;v=4",
+        "url": "https://github.com/WhiskeySockets"
+      },
+      "summary": "基于Socket的TypeScript/JavaScript库，封装WhatsApp Web协议，让开发者无需浏览器即可构建聊天机器人与消息自动化应用。",
+      "tags": [
+        "whatsapp",
+        "typescript",
+        "javascript",
+        "api",
+        "bot",
+        "socket"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:29.614Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 114820,
+      "forks": 10991,
+      "starsToday": 590,
+      "topics": [],
+      "author": {
+        "name": "heygen-com",
+        "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4",
+        "url": "https://github.com/heygen-com"
+      },
+      "summary": "开源AI视频编辑器：用Claude Code、Codex或Studio应用剪辑与重制视频，写HTML即可渲染MP4。",
+      "tags": [
+        "video",
+        "ai",
+        "editor",
+        "typescript",
+        "html",
+        "render"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-27T15:56:29.553Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "playwright",
+      "fullName": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 103593,
+      "forks": 7333,
+      "starsToday": 99,
+      "topics": [],
+      "author": {
+        "name": "microsoft",
+        "avatar": "https://avatars.githubusercontent.com/u/883973?s=40&amp;v=4",
+        "url": "https://github.com/microsoft"
+      },
+      "summary": "跨浏览器端到端测试与自动化框架，用一套 API 驱动 Chromium、Firefox 和 WebKit，支持录制、并行与多语言绑定。",
+      "tags": [
+        "testing",
+        "automation",
+        "browser",
+        "e2e",
+        "typescript"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T15:56:30.468Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dsh-TUI",
+      "fullName": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 9817,
+      "forks": 482,
+      "starsToday": 38,
+      "topics": [],
+      "author": {
+        "name": "ccch1mneyyy",
+        "avatar": "https://avatars.githubusercontent.com/u/268149062?s=40&amp;v=4",
+        "url": "https://github.com/ccch1mneyyy"
+      },
+      "summary": "DSH 官方首推的终端 UI 插件，高性能低占用，带像素鲸鱼与流畅鼠标交互，npm 一键安装。",
+      "tags": [
+        "tui",
+        "typescript",
+        "plugin",
+        "terminal",
+        "cli"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-27T04:51:03.662Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "query",
+      "fullName": "TanStack/query",
+      "url": "https://github.com/TanStack/query",
+      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 50891,
+      "forks": 4230,
+      "starsToday": 28,
+      "topics": [],
+      "author": {
+        "name": "TanStack",
+        "avatar": "https://avatars.githubusercontent.com/u/66409882?s=40&amp;v=4",
+        "url": "https://github.com/TanStack"
+      },
+      "summary": "TanStack Query 是面向 Web 的异步状态管理与数据获取库，支持 React、Vue、Solid、Svelte，提供缓存、重试与后台刷新等能力。",
+      "tags": [
+        "typescript",
+        "react",
+        "data-fetching",
+        "state-management",
+        "caching",
+        "async"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:30.513Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "paperclip",
+      "fullName": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 124723,
+      "forks": 20816,
+      "starsToday": 206,
+      "topics": [],
+      "author": {
+        "name": "paperclipai",
+        "avatar": "https://avatars.githubusercontent.com/u/34892728?s=40&amp;v=4",
+        "url": "https://github.com/paperclipai"
+      },
+      "summary": "开源的工作场景 AI 智能体管理应用，用于统一编排、监控和协作调度多个 agent，让团队像管理同事一样管理智能体。",
+      "tags": [
+        "ai",
+        "agents",
+        "typescript",
+        "open-source",
+        "orchestration"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-27T15:56:30.673Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "astryx",
       "fullName": "meta/astryx",
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 37889,
-      "forks": 2875,
-      "starsToday": 183,
+      "stars": 38029,
+      "forks": 2886,
+      "starsToday": 397,
       "topics": [],
       "author": {
         "name": "meta",
@@ -88,6 +318,205 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-27T04:51:02.943Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Lody",
+      "fullName": "LodyAI/Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 2225,
+      "forks": 254,
+      "starsToday": 19,
+      "topics": [],
+      "author": {
+        "name": "LodyAI",
+        "avatar": "https://avatars.githubusercontent.com/u/18425020?s=40&amp;v=4",
+        "url": "https://github.com/LodyAI"
+      },
+      "summary": "开源多编码代理工作台，支持Claude Code、Codex等，提供并行Git worktree、本地优先同步与团队会话共享，覆盖桌面与移动端。",
+      "tags": [
+        "ai-agents",
+        "coding-agent",
+        "git-worktree",
+        "typescript",
+        "sync",
+        "desktop"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T04:51:06.946Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "claude-code-action",
+      "fullName": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 11159,
+      "forks": 2433,
+      "starsToday": 308,
+      "topics": [],
+      "author": {
+        "name": "anthropics",
+        "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4",
+        "url": "https://github.com/anthropics"
+      },
+      "summary": "在 GitHub Actions 中集成 Claude 的官方 Action，可在 PR 与 Issue 中自动审查代码、回答提问并执行开发任务。",
+      "tags": [
+        "ai",
+        "github-actions",
+        "claude",
+        "ci",
+        "automation"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T04:51:02.801Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 512400,
+      "forks": 121605,
+      "starsToday": 1013,
+      "topics": [],
+      "author": {
+        "name": "morluto",
+        "avatar": "https://avatars.githubusercontent.com/u/76467478?s=40&amp;v=4",
+        "url": "https://github.com/morluto"
+      },
+      "summary": "TypeScript 编写的逆向工程工具集，可从应用行为一路分析到原生二进制，帮助安全研究与软件分析。",
+      "tags": [
+        "reverse-engineering",
+        "typescript",
+        "binary-analysis",
+        "security",
+        "tooling"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T15:56:30.594Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gbrain",
+      "fullName": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 34859,
+      "forks": 5148,
+      "starsToday": 163,
+      "topics": [],
+      "author": {
+        "name": "garrytan",
+        "avatar": "https://avatars.githubusercontent.com/u/19957?s=40&amp;v=4",
+        "url": "https://github.com/garrytan"
+      },
+      "summary": "Garry Tan 开源的 OpenClaw/Hermes 智能体\"大脑\"配置与提示词方案，TypeScript 实现，提供带观点的 Agent 记忆与工作流模板。",
+      "tags": [
+        "ai",
+        "agent",
+        "llm",
+        "typescript",
+        "prompt",
+        "memory"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-27T15:56:31.335Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "typeorm",
+      "fullName": "typeorm/typeorm",
+      "url": "https://github.com/typeorm/typeorm",
+      "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 36734,
+      "forks": 6753,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "typeorm",
+        "avatar": "https://avatars.githubusercontent.com/u/1753397?s=40&amp;v=4",
+        "url": "https://github.com/typeorm"
+      },
+      "summary": "TypeScript/JavaScript 的 Node.js ORM，支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、Oracle 等多种数据库，提供实体映射与迁移能力。",
+      "tags": [
+        "orm",
+        "typescript",
+        "nodejs",
+        "database",
+        "sql"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:31.287Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "seerr",
+      "fullName": "seerr-team/seerr",
+      "url": "https://github.com/seerr-team/seerr",
+      "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 13643,
+      "forks": 1204,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "seerr-team",
+        "avatar": "https://avatars.githubusercontent.com/u/234213?s=40&amp;v=4",
+        "url": "https://github.com/seerr-team"
+      },
+      "summary": "开源媒体请求与发现管理工具，统一对接Jellyfin、Plex和Emby，让用户自助提交影视请求并自动入库。",
+      "tags": [
+        "media",
+        "jellyfin",
+        "plex",
+        "emby",
+        "selfhosted",
+        "typescript"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-27T15:56:31.381Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ant-design",
+      "fullName": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
+      "description": "An enterprise-class UI design language and React UI library",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 100798,
+      "forks": 54641,
+      "starsToday": 29,
+      "topics": [],
+      "author": {
+        "name": "ant-design",
+        "avatar": "https://avatars.githubusercontent.com/u/507615?s=40&amp;v=4",
+        "url": "https://github.com/ant-design"
+      },
+      "summary": "企业级 React UI 组件库与设计语言，提供完整组件体系与主题定制，广泛用于中后台产品开发。",
+      "tags": [
+        "react",
+        "ui",
+        "components",
+        "typescript",
+        "design-system"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:31.379Z",
       "deepwikiAvailable": false
     },
     {
@@ -144,34 +573,6 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-27T04:51:03.604Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "dsh-TUI",
-      "fullName": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 9799,
-      "forks": 482,
-      "starsToday": 235,
-      "topics": [],
-      "author": {
-        "name": "ccch1mneyyy",
-        "avatar": "https://avatars.githubusercontent.com/u/268149062?s=40&amp;v=4",
-        "url": "https://github.com/ccch1mneyyy"
-      },
-      "summary": "DSH 官方首推的终端 UI 插件，高性能低占用，带像素鲸鱼与流畅鼠标交互，npm 一键安装。",
-      "tags": [
-        "tui",
-        "typescript",
-        "plugin",
-        "terminal",
-        "cli"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2026-12-27T04:51:03.662Z",
       "deepwikiAvailable": false
     },
     {
@@ -345,35 +746,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "OmniRoute",
-      "fullName": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 96787,
-      "forks": 15505,
-      "starsToday": 332,
-      "topics": [],
-      "author": {
-        "name": "cheaper-inference",
-        "avatar": "https://avatars.githubusercontent.com/u/8016841?s=40&amp;v=4",
-        "url": "https://github.com/cheaper-inference"
-      },
-      "summary": "统一OpenAI兼容端点聚合541家模型提供商与311个免费模型，提供智能路由、配额感知回退、缓存与token压缩，月省约118亿免费token，兼容Claude Code、Cursor等工具。",
-      "tags": [
-        "llm",
-        "routing",
-        "openai-api",
-        "proxy",
-        "free-tier",
-        "typescript"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-27T04:51:05.698Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "promptfoo",
       "fullName": "promptfoo/promptfoo",
       "url": "https://github.com/promptfoo/promptfoo",
@@ -486,35 +858,6 @@
       ],
       "category": "Web",
       "enrichedAt": "2026-12-27T04:51:06.740Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Lody",
-      "fullName": "LodyAI/Lody",
-      "url": "https://github.com/LodyAI/Lody",
-      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 2212,
-      "forks": 251,
-      "starsToday": 73,
-      "topics": [],
-      "author": {
-        "name": "LodyAI",
-        "avatar": "https://avatars.githubusercontent.com/u/18425020?s=40&amp;v=4",
-        "url": "https://github.com/LodyAI"
-      },
-      "summary": "开源多编码代理工作台，支持Claude Code、Codex等，提供并行Git worktree、本地优先同步与团队会话共享，覆盖桌面与移动端。",
-      "tags": [
-        "ai-agents",
-        "coding-agent",
-        "git-worktree",
-        "typescript",
-        "sync",
-        "desktop"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-27T04:51:06.946Z",
       "deepwikiAvailable": false
     },
     {

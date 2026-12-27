@@ -2,8 +2,8 @@
   "date": "2026-12-27",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2026-12-27T04:50:42.526Z",
-  "enrichedAt": "2026-12-27T04:51:18.839Z",
+  "fetchedAt": "2026-12-27T15:56:06.958Z",
+  "enrichedAt": "2026-12-27T15:56:39.685Z",
   "repos": [
     {
       "name": "open-code-review",
@@ -12,9 +12,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61965,
-      "forks": 4802,
-      "starsToday": 433,
+      "stars": 62114,
+      "forks": 4815,
+      "starsToday": 624,
       "topics": [],
       "author": {
         "name": "alibaba",
@@ -31,6 +31,548 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-27T04:51:15.667Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gin",
+      "fullName": "gin-gonic/gin",
+      "url": "https://github.com/gin-gonic/gin",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 89860,
+      "forks": 8910,
+      "starsToday": 22,
+      "topics": [],
+      "author": {
+        "name": "gin-gonic",
+        "avatar": "https://avatars.githubusercontent.com/u/127379?s=40&amp;v=4",
+        "url": "https://github.com/gin-gonic"
+      },
+      "summary": "Go 语言高性能 HTTP Web 框架，类 Martini 的简洁 API 配合 httprouter 带来数十倍性能提升，适合构建 REST API、Web 应用与微服务。",
+      "tags": [
+        "go",
+        "web-framework",
+        "http",
+        "rest-api",
+        "microservices"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:36.635Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "arman-vpn-client",
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2903,
+      "forks": 172,
+      "starsToday": 468,
+      "topics": [],
+      "author": {
+        "name": "armanlife",
+        "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4",
+        "url": "https://github.com/armanlife"
+      },
+      "summary": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，可直接用 Mozilla 账号登录使用。",
+      "tags": [
+        "vpn",
+        "firefox",
+        "cross-platform",
+        "go",
+        "privacy"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-27T04:51:16.647Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fzf",
+      "fullName": "junegunn/fzf",
+      "url": "https://github.com/junegunn/fzf",
+      "description": "🌸 A command-line fuzzy finder",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 85057,
+      "forks": 3126,
+      "starsToday": 28,
+      "topics": [],
+      "author": {
+        "name": "junegunn",
+        "avatar": "https://avatars.githubusercontent.com/u/700826?s=40&amp;v=4",
+        "url": "https://github.com/junegunn"
+      },
+      "summary": "Go 编写的命令行模糊查找器，可交互式过滤文件、历史记录等任意列表，是终端工作流的高效通用组件。",
+      "tags": [
+        "fzf",
+        "cli",
+        "fuzzy-finder",
+        "go",
+        "terminal"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-27T15:56:36.605Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rancher",
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26498,
+      "forks": 3276,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "rancher",
+        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
+        "url": "https://github.com/rancher"
+      },
+      "summary": "Rancher 是开源容器管理平台，统一管理多集群 Kubernetes，提供部署、权限与运维能力。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "cluster-management",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:36.496Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netbird",
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32235,
+      "forks": 1980,
+      "starsToday": 104,
+      "topics": [],
+      "author": {
+        "name": "netbirdio",
+        "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4",
+        "url": "https://github.com/netbirdio"
+      },
+      "summary": "基于 WireGuard 的点对点零信任网络平台，用统一身份安全连接人员、机器与 AI 代理，无需传统 VPN。",
+      "tags": [
+        "wireguard",
+        "zero-trust",
+        "vpn",
+        "networking",
+        "go",
+        "p2p"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:36.526Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gentle-ai",
+      "fullName": "Gentleman-Programming/gentle-ai",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10119,
+      "forks": 928,
+      "starsToday": 9,
+      "topics": [],
+      "author": {
+        "name": "Gentleman-Programming",
+        "avatar": "https://avatars.githubusercontent.com/u/6935240?s=40&amp;v=4",
+        "url": "https://github.com/Gentleman-Programming"
+      },
+      "summary": "Gentle-AI 用 Go 编写，为 Claude Code、Cursor、Codex 等 AI 编码代理统一配置持久记忆、技能、MCP 服务器与人格，开源且不锁定代理。",
+      "tags": [
+        "ai",
+        "agents",
+        "cli",
+        "mcp",
+        "go",
+        "config"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T15:56:37.394Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "helm",
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30835,
+      "forks": 8026,
+      "starsToday": 10,
+      "topics": [],
+      "author": {
+        "name": "helm",
+        "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&amp;v=4",
+        "url": "https://github.com/helm"
+      },
+      "summary": "Kubernetes 包管理器，用 Chart 打包、版本化管理并部署 K8s 应用，是云原生发布的标准工具。",
+      "tags": [
+        "kubernetes",
+        "package-manager",
+        "go",
+        "devops",
+        "deployment"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T15:56:37.320Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prometheus",
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68478,
+      "forks": 11215,
+      "starsToday": 27,
+      "topics": [],
+      "author": {
+        "name": "prometheus",
+        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
+        "url": "https://github.com/prometheus"
+      },
+      "summary": "Prometheus 监控系统与时序数据库，提供指标采集、存储、PromQL 查询与告警，是云原生可观测性的事实标准。",
+      "tags": [
+        "monitoring",
+        "metrics",
+        "timeseries",
+        "observability",
+        "promql",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:37.409Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "opencost",
+      "fullName": "opencost/opencost",
+      "url": "https://github.com/opencost/opencost",
+      "description": "Cost monitoring for Kubernetes workloads and cloud costs",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6871,
+      "forks": 1007,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "opencost",
+        "avatar": "https://avatars.githubusercontent.com/u/453512?s=40&amp;v=4",
+        "url": "https://github.com/opencost"
+      },
+      "summary": "开源Kubernetes成本监控工具，实时统计工作负载与云资源开销，支持多云成本分摊与告警。",
+      "tags": [
+        "kubernetes",
+        "finops",
+        "cost-monitoring",
+        "cloud",
+        "go",
+        "observability"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:37.398Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Fabric",
+      "fullName": "danielmiessler/Fabric",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 45029,
+      "forks": 4453,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "danielmiessler",
+        "avatar": "https://avatars.githubusercontent.com/u/1226059?s=40&amp;v=4",
+        "url": "https://github.com/danielmiessler"
+      },
+      "summary": "开源AI增强框架，用众包提示词库模块化解决具体问题，可随处调用。",
+      "tags": [
+        "ai",
+        "prompts",
+        "go",
+        "cli",
+        "llm",
+        "framework"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-27T15:56:38.272Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "distrobox",
+      "fullName": "89luca89/distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 13340,
+      "forks": 579,
+      "starsToday": 47,
+      "topics": [],
+      "author": {
+        "name": "89luca89",
+        "avatar": "https://avatars.githubusercontent.com/u/598882?s=40&amp;v=4",
+        "url": "https://github.com/89luca89"
+      },
+      "summary": "在终端中运行任意 Linux 发行版的容器工具，实现软件前后向兼容，自由选择熟悉的发行版环境。",
+      "tags": [
+        "linux",
+        "containers",
+        "terminal",
+        "distro",
+        "podman",
+        "docker"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-27T04:51:16.558Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OpenBar",
+      "fullName": "margbug01/OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1069,
+      "forks": 199,
+      "starsToday": 108,
+      "topics": [],
+      "author": {
+        "name": "margbug01",
+        "avatar": "https://avatars.githubusercontent.com/u/243919927?s=40&amp;v=4",
+        "url": "https://github.com/margbug01"
+      },
+      "summary": "Go 编写的开源原生行情图表软件，作为 TradingView 替代品，支持加密货币、期货、外汇与股票，兼容 Pine Script v5/v6，含 41 种布局、价格提醒与回放，无需登录或 API Key。",
+      "tags": [
+        "go",
+        "trading",
+        "charts",
+        "desktop",
+        "opensource",
+        "finance"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-27T15:56:38.293Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bkn-foundry",
+      "fullName": "openbkn-ai/bkn-foundry",
+      "url": "https://github.com/openbkn-ai/bkn-foundry",
+      "description": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2860,
+      "forks": 256,
+      "starsToday": 76,
+      "topics": [],
+      "author": {
+        "name": "openbkn-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/openbkn-ai"
+      },
+      "summary": "OpenBKN的本体后端底座，将本体驱动的业务语义转化为数据、逻辑、动作、安全治理与可观测性等运行时服务。",
+      "tags": [
+        "ontology",
+        "go",
+        "backend",
+        "knowledge-graph",
+        "governance"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:38.187Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go-git",
+      "fullName": "go-git/go-git",
+      "url": "https://github.com/go-git/go-git",
+      "description": "A highly extensible Git implementation in pure Go.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7884,
+      "forks": 1130,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "go-git",
+        "avatar": "https://avatars.githubusercontent.com/u/5452977?s=40&amp;v=4",
+        "url": "https://github.com/go-git"
+      },
+      "summary": "纯Go实现的Git库，提供高度可扩展的底层API，可在Go程序中读写仓库、提交与分支，无需依赖git命令行。",
+      "tags": [
+        "go",
+        "git",
+        "library",
+        "vcs",
+        "developer-tools"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-27T15:56:38.289Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dagu",
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4957,
+      "forks": 505,
+      "starsToday": 25,
+      "topics": [],
+      "author": {
+        "name": "dagucloud",
+        "avatar": "https://avatars.githubusercontent.com/u/1475839?s=40&amp;v=4",
+        "url": "https://github.com/dagucloud"
+      },
+      "summary": "自托管工作流编排器，用声明式YAML编排脚本、SSH命令与容器，单二进制无数据库，低资源运行，可替代Airflow与Cron。",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "yaml",
+        "go",
+        "self-hosted",
+        "scheduler"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:38.923Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gascity",
+      "fullName": "gastownhall/gascity",
+      "url": "https://github.com/gastownhall/gascity",
+      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1717,
+      "forks": 523,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "gastownhall",
+        "avatar": "https://avatars.githubusercontent.com/u/8082291?s=40&amp;v=4",
+        "url": "https://github.com/gastownhall"
+      },
+      "summary": "Go 编写的多智能体编码工作流编排 SDK，帮助开发者构建和调度协作式 AI 编程代理流水线。",
+      "tags": [
+        "go",
+        "multi-agent",
+        "orchestration",
+        "sdk",
+        "ai",
+        "workflow"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-27T15:56:39.020Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "karmada",
+      "fullName": "karmada-io/karmada",
+      "url": "https://github.com/karmada-io/karmada",
+      "description": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5800,
+      "forks": 1306,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "karmada-io",
+        "avatar": "https://avatars.githubusercontent.com/u/76678816?s=40&amp;v=4",
+        "url": "https://github.com/karmada-io"
+      },
+      "summary": "开源多云多集群Kubernetes编排平台，通过Karmada控制面统一调度跨云集群应用与策略，实现高可用和故障迁移。",
+      "tags": [
+        "kubernetes",
+        "multicloud",
+        "multicluster",
+        "orchestration",
+        "go",
+        "cncf"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:39.194Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sqlc",
+      "fullName": "sqlc-dev/sqlc",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "description": "Generate type-safe code from SQL",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18679,
+      "forks": 1161,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "sqlc-dev",
+        "avatar": "https://avatars.githubusercontent.com/u/34893?s=40&amp;v=4",
+        "url": "https://github.com/sqlc-dev"
+      },
+      "summary": "从SQL查询自动生成类型安全的Go等语言代码，省去手写ORM与样板代码，编译期即可校验SQL正确性。",
+      "tags": [
+        "sql",
+        "codegen",
+        "go",
+        "database",
+        "orm"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-27T15:56:39.001Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "aibrix",
+      "fullName": "vllm-project/aibrix",
+      "url": "https://github.com/vllm-project/aibrix",
+      "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5276,
+      "forks": 841,
+      "starsToday": 2,
+      "topics": [],
+      "author": {
+        "name": "vllm-project",
+        "avatar": "https://avatars.githubusercontent.com/u/4739316?s=40&amp;v=4",
+        "url": "https://github.com/vllm-project"
+      },
+      "summary": "面向GenAI推理的可插拔基础设施组件，提供成本高效的模型部署、路由与资源调度能力。",
+      "tags": [
+        "llm",
+        "inference",
+        "kubernetes",
+        "go",
+        "infra"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-27T15:56:39.684Z",
       "deepwikiAvailable": false
     },
     {
@@ -118,63 +660,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-27T04:51:15.506Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "arman-vpn-client",
-      "fullName": "armanlife/arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2826,
-      "forks": 170,
-      "starsToday": 468,
-      "topics": [],
-      "author": {
-        "name": "armanlife",
-        "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4",
-        "url": "https://github.com/armanlife"
-      },
-      "summary": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，可直接用 Mozilla 账号登录使用。",
-      "tags": [
-        "vpn",
-        "firefox",
-        "cross-platform",
-        "go",
-        "privacy"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-27T04:51:16.647Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "distrobox",
-      "fullName": "89luca89/distrobox",
-      "url": "https://github.com/89luca89/distrobox",
-      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 13319,
-      "forks": 577,
-      "starsToday": 47,
-      "topics": [],
-      "author": {
-        "name": "89luca89",
-        "avatar": "https://avatars.githubusercontent.com/u/598882?s=40&amp;v=4",
-        "url": "https://github.com/89luca89"
-      },
-      "summary": "在终端中运行任意 Linux 发行版的容器工具，实现软件前后向兼容，自由选择熟悉的发行版环境。",
-      "tags": [
-        "linux",
-        "containers",
-        "terminal",
-        "distro",
-        "podman",
-        "docker"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2026-12-27T04:51:16.558Z",
       "deepwikiAvailable": false
     },
     {
