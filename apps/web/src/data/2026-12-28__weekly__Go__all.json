@@ -2,38 +2,9 @@
   "date": "2026-12-28",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-28T05:17:51.574Z",
-  "enrichedAt": "2026-12-28T05:18:59.856Z",
+  "fetchedAt": "2026-12-28T19:51:42.131Z",
+  "enrichedAt": "2026-12-28T19:52:21.287Z",
   "repos": [
-    {
-      "name": "techo5",
-      "fullName": "HuskerMinion/techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2384,
-      "forks": 267,
-      "starsToday": 913,
-      "topics": [],
-      "author": {
-        "name": "HuskerMinion",
-        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
-        "url": "https://github.com/HuskerMinion"
-      },
-      "summary": "为 Amazon Echo Show/Spot 等智能屏提供开源固件，用 Alpine Linux 替代 Fire OS、去除 Alexa，成为本地 Home Assistant 语音终端，支持触屏、本地唤醒词与签名 A/B 更新。",
-      "tags": [
-        "firmware",
-        "home-assistant",
-        "alpine-linux",
-        "smart-display",
-        "voice",
-        "go"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-28T05:18:54.875Z",
-      "deepwikiAvailable": false
-    },
     {
       "name": "kubernetes",
       "fullName": "kubernetes/kubernetes",
@@ -41,8 +12,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 127945,
-      "forks": 44628,
+      "stars": 127981,
+      "forks": 44642,
       "starsToday": 304,
       "topics": [],
       "author": {
@@ -70,7 +41,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 91093,
+      "stars": 91101,
       "forks": 8496,
       "starsToday": 324,
       "topics": [],
@@ -98,8 +69,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62163,
-      "forks": 4817,
+      "stars": 62216,
+      "forks": 4827,
       "starsToday": 2532,
       "topics": [],
       "author": {
@@ -120,14 +91,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2416,
+      "forks": 273,
+      "starsToday": 913,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "为 Amazon Echo Show/Spot 等智能屏提供开源固件，用 Alpine Linux 替代 Fire OS、去除 Alexa，成为本地 Home Assistant 语音终端，支持触屏、本地唤醒词与签名 A/B 更新。",
+      "tags": [
+        "firmware",
+        "home-assistant",
+        "alpine-linux",
+        "smart-display",
+        "voice",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T05:18:54.875Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "gin",
       "fullName": "gin-gonic/gin",
       "url": "https://github.com/gin-gonic/gin",
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 89868,
-      "forks": 8912,
+      "stars": 89879,
+      "forks": 8914,
       "starsToday": 136,
       "topics": [],
       "author": {
@@ -148,43 +148,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "podman",
-      "fullName": "podman-container-tools/podman",
-      "url": "https://github.com/podman-container-tools/podman",
-      "description": "Podman: A tool for managing OCI containers and pods.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 33635,
-      "forks": 3552,
-      "starsToday": 94,
-      "topics": [],
-      "author": {
-        "name": "podman-container-tools",
-        "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&amp;v=4",
-        "url": "https://github.com/podman-container-tools"
-      },
-      "summary": "Podman 是管理 OCI 容器与 Pod 的无守护进程工具，支持 rootless 运行，兼容 Docker 命令行，是容器运行时的开源替代方案。",
-      "tags": [
-        "containers",
-        "oci",
-        "go",
-        "rootless",
-        "devops",
-        "cli"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-28T05:18:55.976Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "OpenBar",
       "fullName": "margbug01/OpenBar",
       "url": "https://github.com/margbug01/OpenBar",
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1115,
-      "forks": 207,
+      "stars": 1171,
+      "forks": 216,
       "starsToday": 539,
       "topics": [],
       "author": {
@@ -206,14 +177,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "podman",
+      "fullName": "podman-container-tools/podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33642,
+      "forks": 3554,
+      "starsToday": 94,
+      "topics": [],
+      "author": {
+        "name": "podman-container-tools",
+        "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&amp;v=4",
+        "url": "https://github.com/podman-container-tools"
+      },
+      "summary": "Podman 是管理 OCI 容器与 Pod 的无守护进程工具，支持 rootless 运行，兼容 Docker 命令行，是容器运行时的开源替代方案。",
+      "tags": [
+        "containers",
+        "oci",
+        "go",
+        "rootless",
+        "devops",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-28T05:18:55.976Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "terraform",
       "fullName": "hashicorp/terraform",
       "url": "https://github.com/hashicorp/terraform",
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 50657,
-      "forks": 10608,
+      "stars": 50667,
+      "forks": 10610,
       "starsToday": 166,
       "topics": [],
       "author": {
@@ -235,88 +235,88 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "jaeger",
-      "fullName": "jaegertracing/jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "name": "tidb",
+      "fullName": "pingcap/tidb",
+      "url": "https://github.com/pingcap/tidb",
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 23595,
-      "forks": 3427,
+      "stars": 40904,
+      "forks": 6377,
+      "starsToday": 67,
+      "topics": [],
+      "author": {
+        "name": "pingcap",
+        "avatar": "https://avatars.githubusercontent.com/u/3427324?s=40&amp;v=4",
+        "url": "https://github.com/pingcap"
+      },
+      "summary": "TiDB 是兼容 MySQL 的分布式 NewSQL 数据库，提供 ACID 事务、实时分析与向量检索，支撑不可预测增长的 Agent 类负载。",
+      "tags": [
+        "database",
+        "newsql",
+        "distributed",
+        "mysql",
+        "vector-search",
+        "go"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-28T05:18:59.323Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cockroach",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32756,
+      "forks": 4212,
       "starsToday": 72,
       "topics": [],
       "author": {
-        "name": "jaegertracing",
-        "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&amp;v=4",
-        "url": "https://github.com/jaegertracing"
+        "name": "cockroachdb",
+        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
+        "url": "https://github.com/cockroachdb"
       },
-      "summary": "CNCF 开源分布式追踪平台，提供链路采集、存储与查询分析，支持 OpenTelemetry，用于微服务性能观测与故障定位。",
+      "summary": "云原生分布式SQL数据库，支持高可用、弹性扩展与数据放置控制，兼容PostgreSQL协议。",
       "tags": [
-        "tracing",
-        "observability",
-        "distributed-systems",
-        "cncf",
+        "database",
+        "sql",
+        "distributed",
         "go",
-        "opentelemetry"
+        "cloud-native"
       ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-28T05:18:56.916Z",
+      "category": "Data",
+      "enrichedAt": "2026-12-28T05:18:57.872Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "workbuddy2api-panel",
-      "fullName": "misakano7545/workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "name": "arman-vpn-client",
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2445,
-      "forks": 591,
-      "starsToday": 318,
+      "stars": 3035,
+      "forks": 175,
+      "starsToday": 1399,
       "topics": [],
       "author": {
-        "name": "misakano7545",
-        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
-        "url": "https://github.com/misakano7545"
+        "name": "armanlife",
+        "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4",
+        "url": "https://github.com/armanlife"
       },
-      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板与配置热更新。",
+      "summary": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，使用 Mozilla 账号即可连接，跨平台替代官方客户端。",
       "tags": [
-        "gateway",
-        "openai-api",
+        "vpn",
+        "firefox",
         "go",
-        "account-pool",
-        "automation"
+        "cross-platform",
+        "privacy"
       ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-28T05:18:56.750Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 191654,
-      "forks": 19945,
-      "starsToday": 910,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen 等大模型的开源工具，提供简单命令行与 API 接口，无需复杂配置即可在本地部署推理。",
-      "tags": [
-        "llm",
-        "go",
-        "local-inference",
-        "ai",
-        "cli"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-28T05:18:57.115Z",
+      "category": "App",
+      "enrichedAt": "2026-12-28T19:52:21.177Z",
       "deepwikiAvailable": false
     },
     {
@@ -326,8 +326,8 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 52892,
-      "forks": 10711,
+      "stars": 52895,
+      "forks": 10714,
       "starsToday": 122,
       "topics": [],
       "author": {
@@ -349,14 +349,99 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2469,
+      "forks": 597,
+      "starsToday": 318,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板与配置热更新。",
+      "tags": [
+        "gateway",
+        "openai-api",
+        "go",
+        "account-pool",
+        "automation"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T05:18:56.750Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "go",
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138703,
+      "forks": 19616,
+      "starsToday": 466,
+      "topics": [],
+      "author": {
+        "name": "golang",
+        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4",
+        "url": "https://github.com/golang"
+      },
+      "summary": "Go 语言官方仓库，包含编译器、运行时与标准库源码，是构建高并发云原生服务的核心语言实现。",
+      "tags": [
+        "go",
+        "programming-language",
+        "compiler",
+        "runtime",
+        "stdlib"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-28T05:18:58.428Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "jaeger",
+      "fullName": "jaegertracing/jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 23596,
+      "forks": 3433,
+      "starsToday": 72,
+      "topics": [],
+      "author": {
+        "name": "jaegertracing",
+        "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&amp;v=4",
+        "url": "https://github.com/jaegertracing"
+      },
+      "summary": "CNCF 开源分布式追踪平台，提供链路采集、存储与查询分析，支持 OpenTelemetry，用于微服务性能观测与故障定位。",
+      "tags": [
+        "tracing",
+        "observability",
+        "distributed-systems",
+        "cncf",
+        "go",
+        "opentelemetry"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T05:18:56.916Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "traefik",
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 66217,
-      "forks": 6443,
+      "stars": 66227,
+      "forks": 6445,
       "starsToday": 180,
       "topics": [],
       "author": {
@@ -378,31 +463,172 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "cockroach",
-      "fullName": "cockroachdb/cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 32756,
-      "forks": 4210,
-      "starsToday": 72,
+      "stars": 191736,
+      "forks": 19963,
+      "starsToday": 910,
       "topics": [],
       "author": {
-        "name": "cockroachdb",
-        "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&amp;v=4",
-        "url": "https://github.com/cockroachdb"
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
       },
-      "summary": "云原生分布式SQL数据库，支持高可用、弹性扩展与数据放置控制，兼容PostgreSQL协议。",
+      "summary": "本地一键运行 Kimi、GLM、DeepSeek、Qwen 等大模型的开源工具，提供简单命令行与 API 接口，无需复杂配置即可在本地部署推理。",
       "tags": [
-        "database",
-        "sql",
-        "distributed",
+        "llm",
         "go",
-        "cloud-native"
+        "local-inference",
+        "ai",
+        "cli"
       ],
-      "category": "Data",
-      "enrichedAt": "2026-12-28T05:18:57.872Z",
+      "category": "AI",
+      "enrichedAt": "2026-12-28T05:18:57.115Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Cybersecurity-Projects",
+      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10560,
+      "forks": 1556,
+      "starsToday": 401,
+      "topics": [],
+      "author": {
+        "name": "CarterPerez-dev",
+        "avatar": "https://avatars.githubusercontent.com/u/188120068?s=40&amp;v=4",
+        "url": "https://github.com/CarterPerez-dev"
+      },
+      "summary": "70个从入门到进阶的网络安全实战项目合集，可直接学习、二次开发或作为参考实现。",
+      "tags": [
+        "security",
+        "cybersecurity",
+        "learning",
+        "go",
+        "projects"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-28T19:52:21.287Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rancher",
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26506,
+      "forks": 3278,
+      "starsToday": 57,
+      "topics": [],
+      "author": {
+        "name": "rancher",
+        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
+        "url": "https://github.com/rancher"
+      },
+      "summary": "Rancher 是开源容器管理平台，统一管理多集群 Kubernetes 的部署、权限与运维，降低企业容器化门槛。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "cluster-management",
+        "devops",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T19:52:21.189Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pulumi",
+      "fullName": "pulumi/pulumi",
+      "url": "https://github.com/pulumi/pulumi",
+      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26066,
+      "forks": 1563,
+      "starsToday": 50,
+      "topics": [],
+      "author": {
+        "name": "pulumi",
+        "avatar": "https://avatars.githubusercontent.com/u/1398274?s=40&amp;v=4",
+        "url": "https://github.com/pulumi"
+      },
+      "summary": "用任意编程语言编写基础设施即代码的引擎，支持Go、Python、TS等，统一多云资源编排。",
+      "tags": [
+        "iac",
+        "infrastructure",
+        "cloud",
+        "devops",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T05:18:59.015Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "containerd",
+      "fullName": "containerd/containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21666,
+      "forks": 4317,
+      "starsToday": 64,
+      "topics": [],
+      "author": {
+        "name": "containerd",
+        "avatar": "https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4",
+        "url": "https://github.com/containerd"
+      },
+      "summary": "开源可靠的容器运行时，为Kubernetes等平台提供标准化容器生命周期管理，是Docker与K8s底层核心组件。",
+      "tags": [
+        "containers",
+        "runtime",
+        "go",
+        "kubernetes",
+        "oci"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-28T05:18:59.631Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rclone",
+      "fullName": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 62012,
+      "forks": 5965,
+      "starsToday": 202,
+      "topics": [],
+      "author": {
+        "name": "rclone",
+        "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&amp;v=4",
+        "url": "https://github.com/rclone"
+      },
+      "summary": "Go 编写的云存储同步命令行工具，支持 Google Drive、S3、Dropbox 等数十种后端，提供 rsync 式加密传输与挂载能力。",
+      "tags": [
+        "rclone",
+        "cloud-storage",
+        "sync",
+        "go",
+        "cli",
+        "backup"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-28T19:52:21.221Z",
       "deepwikiAvailable": false
     },
     {
@@ -432,34 +658,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-28T05:18:57.950Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "go",
-      "fullName": "golang/go",
-      "url": "https://github.com/golang/go",
-      "description": "The Go programming language",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 138670,
-      "forks": 19615,
-      "starsToday": 466,
-      "topics": [],
-      "author": {
-        "name": "golang",
-        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4",
-        "url": "https://github.com/golang"
-      },
-      "summary": "Go 语言官方仓库，包含编译器、运行时与标准库源码，是构建高并发云原生服务的核心语言实现。",
-      "tags": [
-        "go",
-        "programming-language",
-        "compiler",
-        "runtime",
-        "stdlib"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-28T05:18:58.428Z",
       "deepwikiAvailable": false
     },
     {
@@ -516,91 +714,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-28T05:18:58.961Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "pulumi",
-      "fullName": "pulumi/pulumi",
-      "url": "https://github.com/pulumi/pulumi",
-      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26063,
-      "forks": 1560,
-      "starsToday": 50,
-      "topics": [],
-      "author": {
-        "name": "pulumi",
-        "avatar": "https://avatars.githubusercontent.com/u/1398274?s=40&amp;v=4",
-        "url": "https://github.com/pulumi"
-      },
-      "summary": "用任意编程语言编写基础设施即代码的引擎，支持Go、Python、TS等，统一多云资源编排。",
-      "tags": [
-        "iac",
-        "infrastructure",
-        "cloud",
-        "devops",
-        "go"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-28T05:18:59.015Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "tidb",
-      "fullName": "pingcap/tidb",
-      "url": "https://github.com/pingcap/tidb",
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40902,
-      "forks": 6376,
-      "starsToday": 67,
-      "topics": [],
-      "author": {
-        "name": "pingcap",
-        "avatar": "https://avatars.githubusercontent.com/u/3427324?s=40&amp;v=4",
-        "url": "https://github.com/pingcap"
-      },
-      "summary": "TiDB 是兼容 MySQL 的分布式 NewSQL 数据库，提供 ACID 事务、实时分析与向量检索，支撑不可预测增长的 Agent 类负载。",
-      "tags": [
-        "database",
-        "newsql",
-        "distributed",
-        "mysql",
-        "vector-search",
-        "go"
-      ],
-      "category": "Data",
-      "enrichedAt": "2026-12-28T05:18:59.323Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "containerd",
-      "fullName": "containerd/containerd",
-      "url": "https://github.com/containerd/containerd",
-      "description": "An open and reliable container runtime",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 21666,
-      "forks": 4315,
-      "starsToday": 64,
-      "topics": [],
-      "author": {
-        "name": "containerd",
-        "avatar": "https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4",
-        "url": "https://github.com/containerd"
-      },
-      "summary": "开源可靠的容器运行时，为Kubernetes等平台提供标准化容器生命周期管理，是Docker与K8s底层核心组件。",
-      "tags": [
-        "containers",
-        "runtime",
-        "go",
-        "kubernetes",
-        "oci"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-28T05:18:59.631Z",
       "deepwikiAvailable": false
     },
     {
