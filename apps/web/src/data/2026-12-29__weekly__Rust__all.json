@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2026-12-29T06:22:23.535Z",
-  "enrichedAt": "2026-12-29T06:23:29.661Z",
+  "fetchedAt": "2026-12-29T16:59:33.035Z",
+  "enrichedAt": "2026-12-29T17:00:12.654Z",
   "repos": [
     {
       "name": "anarlog",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15212,
-      "forks": 1108,
+      "stars": 15301,
+      "forks": 1110,
       "starsToday": 2923,
       "topics": [],
       "author": {
@@ -35,14 +35,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "monty",
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 10503,
+      "forks": 633,
+      "starsToday": 1132,
+      "topics": [],
+      "author": {
+        "name": "pydantic",
+        "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&amp;v=4",
+        "url": "https://github.com/pydantic"
+      },
+      "summary": "用 Rust 实现的轻量 Python 解释器沙箱，可安全执行 AI 生成的代码，无需完整 CPython 运行时。",
+      "tags": [
+        "python",
+        "sandbox",
+        "rust",
+        "ai",
+        "interpreter"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-29T06:23:27.001Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "Argus",
       "fullName": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 42348,
-      "forks": 1361,
+      "stars": 43326,
+      "forks": 1384,
       "starsToday": 10904,
       "topics": [],
       "author": {
@@ -63,31 +91,340 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "monty",
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "name": "rust",
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 10494,
-      "forks": 631,
-      "starsToday": 1132,
+      "stars": 122445,
+      "forks": 16277,
+      "starsToday": 717,
       "topics": [],
       "author": {
-        "name": "pydantic",
-        "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&amp;v=4",
-        "url": "https://github.com/pydantic"
+        "name": "rust-lang",
+        "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4",
+        "url": "https://github.com/rust-lang"
       },
-      "summary": "用 Rust 实现的轻量 Python 解释器沙箱，可安全执行 AI 生成的代码，无需完整 CPython 运行时。",
+      "summary": "Rust 官方编译器与标准库仓库，提供内存安全、高性能的系统级编程语言工具链，是 Rust 生态的核心基础。",
       "tags": [
-        "python",
-        "sandbox",
         "rust",
-        "ai",
-        "interpreter"
+        "compiler",
+        "programming-language",
+        "systems",
+        "toolchain"
       ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-29T06:23:27.001Z",
+      "category": "DevTool",
+      "enrichedAt": "2026-12-29T06:23:27.760Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nautilus_trader",
+      "fullName": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 32964,
+      "forks": 4600,
+      "starsToday": 426,
+      "topics": [],
+      "author": {
+        "name": "nautechsystems",
+        "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&amp;v=4",
+        "url": "https://github.com/nautechsystems"
+      },
+      "summary": "Rust 原生高性能量化交易引擎，采用确定性事件驱动架构，支持回测与实盘统一，生产级可用。",
+      "tags": [
+        "trading",
+        "rust",
+        "quant",
+        "backtesting",
+        "event-driven"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-29T06:23:27.774Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-wechat",
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5000,
+      "forks": 2082,
+      "starsToday": 2478,
+      "topics": [],
+      "author": {
+        "name": "thisnick",
+        "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4",
+        "url": "https://github.com/thisnick"
+      },
+      "summary": "开源微信桌面客户端替代品，用Rust实现，同时提供CLI、API与AI Agent接口，让程序化收发微信消息成为可能。",
+      "tags": [
+        "wechat",
+        "rust",
+        "cli",
+        "api",
+        "ai-agent",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-29T06:23:28.630Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "czkawka",
+      "fullName": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 36816,
+      "forks": 1343,
+      "starsToday": 367,
+      "topics": [],
+      "author": {
+        "name": "qarmin",
+        "avatar": "https://avatars.githubusercontent.com/u/41945903?s=40&amp;v=4",
+        "url": "https://github.com/qarmin"
+      },
+      "summary": "Rust编写的多功能磁盘清理工具，可查找重复文件、空文件夹、相似图片等，帮助释放存储空间。",
+      "tags": [
+        "rust",
+        "duplicate-finder",
+        "disk-cleanup",
+        "desktop-app",
+        "file-management"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-29T17:00:12.603Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "cuda-rust",
+      "fullName": "NVIDIA/cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 4493,
+      "forks": 436,
+      "starsToday": 152,
+      "topics": [],
+      "author": {
+        "name": "NVIDIA",
+        "avatar": "https://avatars.githubusercontent.com/u/20253082?s=40&amp;v=4",
+        "url": "https://github.com/NVIDIA"
+      },
+      "summary": "NVIDIA官方CUDA的Rust绑定与内核编程模型，含主机运行时、Tile与SIMT内核，让Rust开发者以惯用方式编写GPU代码。",
+      "tags": [
+        "rust",
+        "cuda",
+        "gpu",
+        "nvidia",
+        "kernel"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-29T17:00:12.654Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "RustGIS",
+      "fullName": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3788,
+      "forks": 580,
+      "starsToday": 371,
+      "topics": [],
+      "author": {
+        "name": "opengeos",
+        "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&amp;v=4",
+        "url": "https://github.com/opengeos"
+      },
+      "summary": "纯Rust编写的开源GIS工具，主打高性能与免费，提供地理空间数据处理与可视化能力。",
+      "tags": [
+        "rust",
+        "gis",
+        "geospatial",
+        "open-source",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-29T06:23:29.373Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "pnpm",
+      "fullName": "pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 37396,
+      "forks": 2074,
+      "starsToday": 109,
+      "topics": [],
+      "author": {
+        "name": "pnpm",
+        "avatar": "https://avatars.githubusercontent.com/u/1927579?s=40&amp;v=4",
+        "url": "https://github.com/pnpm"
+      },
+      "summary": "快速且节省磁盘空间的 JavaScript 包管理器，通过内容寻址存储与硬链接复用依赖，显著降低安装体积与耗时。",
+      "tags": [
+        "pnpm",
+        "package-manager",
+        "javascript",
+        "nodejs",
+        "monorepo"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-29T06:23:29.661Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rune",
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15307,
+      "forks": 726,
+      "starsToday": 1708,
+      "topics": [],
+      "author": {
+        "name": "anomalyco",
+        "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4",
+        "url": "https://github.com/anomalyco"
+      },
+      "summary": "Rune 是用 Rust 编写的原生 UI 框架，提供跨平台声明式界面开发能力，让开发者以统一方式构建高性能原生应用。",
+      "tags": [
+        "rust",
+        "ui",
+        "framework",
+        "native",
+        "cross-platform"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-29T06:23:28.649Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "RuView",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 110788,
+      "forks": 14257,
+      "starsToday": 2819,
+      "topics": [],
+      "author": {
+        "name": "ruvnet",
+        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
+        "url": "https://github.com/ruvnet"
+      },
+      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面，Rust编写。",
+      "tags": [
+        "wifi",
+        "sensing",
+        "rust",
+        "privacy",
+        "presence-detection"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-29T06:23:28.713Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bun",
+      "fullName": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 97648,
+      "forks": 5310,
+      "starsToday": 289,
+      "topics": [],
+      "author": {
+        "name": "oven-sh",
+        "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&amp;v=4",
+        "url": "https://github.com/oven-sh"
+      },
+      "summary": "Bun 是集 JavaScript 运行时、打包器、测试运行器与包管理器于一体的高性能工具链，主打极致速度与一体化开发体验。",
+      "tags": [
+        "javascript",
+        "runtime",
+        "bundler",
+        "package-manager",
+        "test-runner"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-29T06:23:27.707Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "influxdb",
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31921,
+      "forks": 3783,
+      "starsToday": 38,
+      "topics": [],
+      "author": {
+        "name": "influxdata",
+        "avatar": "https://avatars.githubusercontent.com/in/29196?s=40&amp;v=4",
+        "url": "https://github.com/influxdata"
+      },
+      "summary": "可扩展的时序数据库，用于存储指标、事件并做实时分析，支持高写入吞吐与查询。",
+      "tags": [
+        "database",
+        "timeseries",
+        "metrics",
+        "rust",
+        "analytics"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-29T17:00:12.586Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "servo",
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 39259,
+      "forks": 4021,
+      "starsToday": 192,
+      "topics": [],
+      "author": {
+        "name": "servo",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/servo"
+      },
+      "summary": "用Rust编写的轻量高性能浏览器引擎，提供可嵌入的Web技术渲染方案，适合在应用中集成网页能力。",
+      "tags": [
+        "rust",
+        "browser-engine",
+        "web",
+        "rendering",
+        "embedding"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-29T17:00:12.578Z",
       "deepwikiAvailable": false
     },
     {
@@ -120,34 +457,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "rust",
-      "fullName": "rust-lang/rust",
-      "url": "https://github.com/rust-lang/rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 122412,
-      "forks": 16273,
-      "starsToday": 717,
-      "topics": [],
-      "author": {
-        "name": "rust-lang",
-        "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4",
-        "url": "https://github.com/rust-lang"
-      },
-      "summary": "Rust 官方编译器与标准库仓库，提供内存安全、高性能的系统级编程语言工具链，是 Rust 生态的核心基础。",
-      "tags": [
-        "rust",
-        "compiler",
-        "programming-language",
-        "systems",
-        "toolchain"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-29T06:23:27.760Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "jcode",
       "fullName": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
@@ -176,90 +485,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "bun",
-      "fullName": "oven-sh/bun",
-      "url": "https://github.com/oven-sh/bun",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 97637,
-      "forks": 5307,
-      "starsToday": 289,
-      "topics": [],
-      "author": {
-        "name": "oven-sh",
-        "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&amp;v=4",
-        "url": "https://github.com/oven-sh"
-      },
-      "summary": "Bun 是集 JavaScript 运行时、打包器、测试运行器与包管理器于一体的高性能工具链，主打极致速度与一体化开发体验。",
-      "tags": [
-        "javascript",
-        "runtime",
-        "bundler",
-        "package-manager",
-        "test-runner"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-29T06:23:27.707Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nautilus_trader",
-      "fullName": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 32947,
-      "forks": 4599,
-      "starsToday": 426,
-      "topics": [],
-      "author": {
-        "name": "nautechsystems",
-        "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&amp;v=4",
-        "url": "https://github.com/nautechsystems"
-      },
-      "summary": "Rust 原生高性能量化交易引擎，采用确定性事件驱动架构，支持回测与实盘统一，生产级可用。",
-      "tags": [
-        "trading",
-        "rust",
-        "quant",
-        "backtesting",
-        "event-driven"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-29T06:23:27.774Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "rune",
-      "fullName": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15254,
-      "forks": 719,
-      "starsToday": 1708,
-      "topics": [],
-      "author": {
-        "name": "anomalyco",
-        "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4",
-        "url": "https://github.com/anomalyco"
-      },
-      "summary": "Rune 是用 Rust 编写的原生 UI 框架，提供跨平台声明式界面开发能力，让开发者以统一方式构建高性能原生应用。",
-      "tags": [
-        "rust",
-        "ui",
-        "framework",
-        "native",
-        "cross-platform"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-29T06:23:28.649Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "open-ontologies",
       "fullName": "fabio-rovai/open-ontologies",
       "url": "https://github.com/fabio-rovai/open-ontologies",
@@ -285,119 +510,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-29T06:23:28.861Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "agent-wechat",
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 4208,
-      "forks": 1812,
-      "starsToday": 2478,
-      "topics": [],
-      "author": {
-        "name": "thisnick",
-        "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4",
-        "url": "https://github.com/thisnick"
-      },
-      "summary": "开源微信桌面客户端替代品，用Rust实现，同时提供CLI、API与AI Agent接口，让程序化收发微信消息成为可能。",
-      "tags": [
-        "wechat",
-        "rust",
-        "cli",
-        "api",
-        "ai-agent",
-        "desktop"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-29T06:23:28.630Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "RuView",
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 110743,
-      "forks": 14252,
-      "starsToday": 2819,
-      "topics": [],
-      "author": {
-        "name": "ruvnet",
-        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4",
-        "url": "https://github.com/ruvnet"
-      },
-      "summary": "用普通WiFi信号实现实时空间感知、生命体征监测与存在检测，无需任何摄像头画面，Rust编写。",
-      "tags": [
-        "wifi",
-        "sensing",
-        "rust",
-        "privacy",
-        "presence-detection"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-29T06:23:28.713Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "RustGIS",
-      "fullName": "opengeos/RustGIS",
-      "url": "https://github.com/opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3771,
-      "forks": 580,
-      "starsToday": 371,
-      "topics": [],
-      "author": {
-        "name": "opengeos",
-        "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&amp;v=4",
-        "url": "https://github.com/opengeos"
-      },
-      "summary": "纯Rust编写的开源GIS工具，主打高性能与免费，提供地理空间数据处理与可视化能力。",
-      "tags": [
-        "rust",
-        "gis",
-        "geospatial",
-        "open-source",
-        "desktop"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-29T06:23:29.373Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "pnpm",
-      "fullName": "pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 37399,
-      "forks": 2072,
-      "starsToday": 109,
-      "topics": [],
-      "author": {
-        "name": "pnpm",
-        "avatar": "https://avatars.githubusercontent.com/u/1927579?s=40&amp;v=4",
-        "url": "https://github.com/pnpm"
-      },
-      "summary": "快速且节省磁盘空间的 JavaScript 包管理器，通过内容寻址存储与硬链接复用依赖，显著降低安装体积与耗时。",
-      "tags": [
-        "pnpm",
-        "package-manager",
-        "javascript",
-        "nodejs",
-        "monorepo"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-29T06:23:29.661Z",
       "deepwikiAvailable": false
     }
   ]
