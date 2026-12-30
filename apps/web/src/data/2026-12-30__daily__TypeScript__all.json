@@ -2,9 +2,125 @@
   "date": "2026-12-30",
   "since": "daily",
   "language": "TypeScript",
-  "fetchedAt": "2026-12-30T05:29:40.035Z",
-  "enrichedAt": "2026-12-30T05:30:07.222Z",
+  "fetchedAt": "2026-12-30T16:51:58.991Z",
+  "enrichedAt": "2026-12-30T16:52:23.453Z",
   "repos": [
+    {
+      "name": "plugins",
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 32211,
+      "forks": 3409,
+      "starsToday": 2631,
+      "topics": [],
+      "author": {
+        "name": "cursor",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4",
+        "url": "https://github.com/cursor"
+      },
+      "summary": "Cursor 官方插件规范与插件集合，提供 TypeScript 插件开发标准与示例，方便为 AI 编辑器扩展能力。",
+      "tags": [
+        "cursor",
+        "plugins",
+        "typescript",
+        "ai",
+        "editor",
+        "spec"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T16:52:21.379Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "firecrawl",
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 226074,
+      "forks": 11789,
+      "starsToday": 504,
+      "topics": [],
+      "author": {
+        "name": "firecrawl",
+        "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&amp;v=4",
+        "url": "https://github.com/firecrawl"
+      },
+      "summary": "面向AI智能体的网页抓取与知识基础设施，将任意网站转为LLM可用的结构化数据，支持搜索、爬取与内容提取。",
+      "tags": [
+        "crawler",
+        "scraping",
+        "llm",
+        "agents",
+        "api",
+        "typescript"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-30T16:52:21.282Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OpenBot",
+      "fullName": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 17155,
+      "forks": 2201,
+      "starsToday": 179,
+      "topics": [],
+      "author": {
+        "name": "CopilotKit",
+        "avatar": "https://avatars.githubusercontent.com/u/1574202?s=40&amp;v=4",
+        "url": "https://github.com/CopilotKit"
+      },
+      "summary": "开源可自托管的AI机器人替代方案，支持任意智能体、模型与工具，可深度定制并接入各类技术栈。",
+      "tags": [
+        "ai",
+        "agent",
+        "self-hosted",
+        "typescript",
+        "chatbot",
+        "open-source"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-30T16:52:21.515Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "antumi",
+      "fullName": "flyhero/antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 1639,
+      "forks": 234,
+      "starsToday": 66,
+      "topics": [],
+      "author": {
+        "name": "flyhero",
+        "avatar": "https://avatars.githubusercontent.com/u/18030804?s=40&amp;v=4",
+        "url": "https://github.com/flyhero"
+      },
+      "summary": "多Agent工作台：可视化额度用量、额度耗尽可切换续跑，支持多Agent协作委派与多任务并行开发，兼容Claude Code、Codex、Cursor等。",
+      "tags": [
+        "ai",
+        "agents",
+        "workbench",
+        "claude-code",
+        "parallel",
+        "typescript"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T16:52:21.227Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "raea",
       "fullName": "shinyobjectz/raea",
@@ -12,9 +128,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 8161,
-      "forks": 614,
-      "starsToday": 295,
+      "stars": 8703,
+      "forks": 640,
+      "starsToday": 1575,
       "topics": [],
       "author": {
         "name": "shinyobjectz",
@@ -32,6 +148,349 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-30T05:30:03.627Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 516837,
+      "forks": 122207,
+      "starsToday": 1615,
+      "topics": [],
+      "author": {
+        "name": "morluto",
+        "avatar": "https://avatars.githubusercontent.com/u/76467478?s=40&amp;v=4",
+        "url": "https://github.com/morluto"
+      },
+      "summary": "TypeScript 逆向工程工具集，可从应用行为一路分析到原生二进制，帮助研究程序实现细节。",
+      "tags": [
+        "reverse-engineering",
+        "typescript",
+        "binary-analysis",
+        "tooling",
+        "security"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T16:52:22.012Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "skills",
+      "fullName": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "The open agent skills tool - npx skills",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 45780,
+      "forks": 4220,
+      "starsToday": 141,
+      "topics": [],
+      "author": {
+        "name": "vercel-labs",
+        "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&amp;v=4",
+        "url": "https://github.com/vercel-labs"
+      },
+      "summary": "Vercel 开源的 agent skills 命令行工具，通过 npx skills 一键安装和管理 AI 智能体技能包，让 Claude、Cursor 等代理复用可共享的技能定义。",
+      "tags": [
+        "ai",
+        "agents",
+        "cli",
+        "skills",
+        "typescript",
+        "npx"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-30T16:52:22.502Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "motion",
+      "fullName": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "description": "A modern animation library for React and JavaScript",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 37889,
+      "forks": 1862,
+      "starsToday": 210,
+      "topics": [],
+      "author": {
+        "name": "motiondivision",
+        "avatar": "https://avatars.githubusercontent.com/u/7850794?s=40&amp;v=4",
+        "url": "https://github.com/motiondivision"
+      },
+      "summary": "面向 React 与 JavaScript 的现代动画库，提供声明式、高性能的动效与手势交互能力，简化复杂动画开发。",
+      "tags": [
+        "animation",
+        "react",
+        "typescript",
+        "ui",
+        "frontend"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-30T16:52:22.192Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 116877,
+      "forks": 11355,
+      "starsToday": 722,
+      "topics": [],
+      "author": {
+        "name": "heygen-com",
+        "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4",
+        "url": "https://github.com/heygen-com"
+      },
+      "summary": "开源AI视频编辑器，用HTML写视频、渲染成MP4，支持Claude Code、Codex等AI代理与Studio应用剪辑创作。",
+      "tags": [
+        "video",
+        "ai",
+        "editor",
+        "typescript",
+        "html",
+        "open-source"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-30T05:30:04.514Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "FounderOS",
+      "fullName": "Bennettxai/FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 3007,
+      "forks": 691,
+      "starsToday": 179,
+      "topics": [],
+      "author": {
+        "name": "Bennettxai",
+        "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&amp;v=4",
+        "url": "https://github.com/Bennettxai"
+      },
+      "summary": "开源单人公司经营指挥中心：用AI助手分部门管理沟通、漏斗、社交、财务与知识图谱，一个实时仪表盘统管全局。",
+      "tags": [
+        "ai",
+        "dashboard",
+        "automation",
+        "knowledge-graph",
+        "typescript",
+        "productivity"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T05:30:04.498Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OmniRoute",
+      "fullName": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 97992,
+      "forks": 15747,
+      "starsToday": 372,
+      "topics": [],
+      "author": {
+        "name": "cheaper-inference",
+        "avatar": "https://avatars.githubusercontent.com/u/8016841?s=40&amp;v=4",
+        "url": "https://github.com/cheaper-inference"
+      },
+      "summary": "统一OpenAI兼容端点的LLM路由网关，聚合541家提供商与311个免费模型，支持智能路由、配额感知回退、缓存与密钥加密，月省约11.8B免费token。",
+      "tags": [
+        "llm",
+        "gateway",
+        "routing",
+        "openai-api",
+        "free-tier",
+        "typescript"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-30T16:52:22.504Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 118069,
+      "forks": 19219,
+      "starsToday": 1526,
+      "topics": [],
+      "author": {
+        "name": "pingdotgg",
+        "avatar": "https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4",
+        "url": "https://github.com/pingdotgg"
+      },
+      "summary": "跨设备远程控制 Claude Code、Codex 等 AI 编码代理的 TypeScript 工具，让你在任意电脑或手机上驱动本地智能体任务。",
+      "tags": [
+        "ai",
+        "coding-agent",
+        "remote",
+        "claude-code",
+        "typescript"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T05:30:07.221Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "compound-engineering-plugin",
+      "fullName": "EveryInc/compound-engineering-plugin",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 26586,
+      "forks": 2029,
+      "starsToday": 6,
+      "topics": [],
+      "author": {
+        "name": "EveryInc",
+        "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4",
+        "url": "https://github.com/EveryInc"
+      },
+      "summary": "Compound Engineering 官方插件，为 Claude Code、Codex、Cursor 等 AI 编码工具提供统一工作流与工程化能力。",
+      "tags": [
+        "ai",
+        "plugin",
+        "claude-code",
+        "cursor",
+        "codex",
+        "workflow"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T16:52:22.798Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ai-pose-gallery-zh",
+      "fullName": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 13319,
+      "forks": 3389,
+      "starsToday": 377,
+      "topics": [],
+      "author": {
+        "name": "anhao",
+        "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4",
+        "url": "https://github.com/anhao"
+      },
+      "summary": "开源AI角色参考工作台与ComfyUI插件，内置1000张原创角色设定图，集成三视图、姿势深度、服装与肖像生成，支持GPT Image、Gemini、Qwen等多模型。",
+      "tags": [
+        "ai",
+        "comfyui",
+        "image-generation",
+        "character-design",
+        "typescript",
+        "gallery"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-30T05:30:03.711Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "liquid-glass-react",
+      "fullName": "rdev/liquid-glass-react",
+      "url": "https://github.com/rdev/liquid-glass-react",
+      "description": "Apple's Liquid Glass effect for React",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 7256,
+      "forks": 483,
+      "starsToday": 132,
+      "topics": [],
+      "author": {
+        "name": "rdev",
+        "avatar": "https://avatars.githubusercontent.com/u/8418866?s=40&amp;v=4",
+        "url": "https://github.com/rdev"
+      },
+      "summary": "为React提供苹果Liquid Glass液态玻璃视觉效果的组件库，开箱即用实现折射模糊质感。",
+      "tags": [
+        "react",
+        "typescript",
+        "ui",
+        "glassmorphism",
+        "components"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-30T16:52:23.051Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "openidea",
+      "fullName": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 18120,
+      "forks": 1824,
+      "starsToday": 258,
+      "topics": [],
+      "author": {
+        "name": "l0ng-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/24760907?s=40&amp;v=4",
+        "url": "https://github.com/l0ng-ai"
+      },
+      "summary": "开源IDE，支持并行运行多个编码智能体，内置代码智能、调试器、Git、数据库与HTTP客户端，覆盖60多种语言，Rust构建跨平台。",
+      "tags": [
+        "ide",
+        "coding-agent",
+        "rust",
+        "developer-tools",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T16:52:23.453Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "worldmonitor",
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 96545,
+      "forks": 14788,
+      "starsToday": 118,
+      "topics": [],
+      "author": {
+        "name": "koala73",
+        "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&amp;v=4",
+        "url": "https://github.com/koala73"
+      },
+      "summary": "开源实时全球情报仪表盘，提供REST API与MCP服务器，聚合地缘政治、冲突、航运咽喉、市场与国家风险数据。",
+      "tags": [
+        "geopolitics",
+        "dashboard",
+        "mcp",
+        "realtime",
+        "osint",
+        "typescript"
+      ],
+      "category": "Data",
+      "enrichedAt": "2026-12-30T16:52:23.301Z",
       "deepwikiAvailable": false
     },
     {
@@ -60,35 +519,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2026-12-30T05:30:03.958Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ai-pose-gallery-zh",
-      "fullName": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 13125,
-      "forks": 3356,
-      "starsToday": 377,
-      "topics": [],
-      "author": {
-        "name": "anhao",
-        "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4",
-        "url": "https://github.com/anhao"
-      },
-      "summary": "开源AI角色参考工作台与ComfyUI插件，内置1000张原创角色设定图，集成三视图、姿势深度、服装与肖像生成，支持GPT Image、Gemini、Qwen等多模型。",
-      "tags": [
-        "ai",
-        "comfyui",
-        "image-generation",
-        "character-design",
-        "typescript",
-        "gallery"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-30T05:30:03.711Z",
       "deepwikiAvailable": false
     },
     {
@@ -146,64 +576,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-30T05:30:04.576Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "FounderOS",
-      "fullName": "Bennettxai/FounderOS",
-      "url": "https://github.com/Bennettxai/FounderOS",
-      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 2935,
-      "forks": 674,
-      "starsToday": 179,
-      "topics": [],
-      "author": {
-        "name": "Bennettxai",
-        "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&amp;v=4",
-        "url": "https://github.com/Bennettxai"
-      },
-      "summary": "开源单人公司经营指挥中心：用AI助手分部门管理沟通、漏斗、社交、财务与知识图谱，一个实时仪表盘统管全局。",
-      "tags": [
-        "ai",
-        "dashboard",
-        "automation",
-        "knowledge-graph",
-        "typescript",
-        "productivity"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-30T05:30:04.498Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "hyperframes",
-      "fullName": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 116490,
-      "forks": 11294,
-      "starsToday": 722,
-      "topics": [],
-      "author": {
-        "name": "heygen-com",
-        "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4",
-        "url": "https://github.com/heygen-com"
-      },
-      "summary": "开源AI视频编辑器，用HTML写视频、渲染成MP4，支持Claude Code、Codex等AI代理与Studio应用剪辑创作。",
-      "tags": [
-        "video",
-        "ai",
-        "editor",
-        "typescript",
-        "html",
-        "open-source"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-30T05:30:04.514Z",
       "deepwikiAvailable": false
     },
     {
@@ -461,34 +833,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-30T05:30:06.546Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 117385,
-      "forks": 19147,
-      "starsToday": 1526,
-      "topics": [],
-      "author": {
-        "name": "pingdotgg",
-        "avatar": "https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4",
-        "url": "https://github.com/pingdotgg"
-      },
-      "summary": "跨设备远程控制 Claude Code、Codex 等 AI 编码代理的 TypeScript 工具，让你在任意电脑或手机上驱动本地智能体任务。",
-      "tags": [
-        "ai",
-        "coding-agent",
-        "remote",
-        "claude-code",
-        "typescript"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-30T05:30:07.221Z",
       "deepwikiAvailable": false
     }
   ]

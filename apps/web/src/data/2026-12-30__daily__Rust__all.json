@@ -2,19 +2,48 @@
   "date": "2026-12-30",
   "since": "daily",
   "language": "Rust",
-  "fetchedAt": "2026-12-30T05:29:40.035Z",
-  "enrichedAt": "2026-12-30T05:30:19.542Z",
+  "fetchedAt": "2026-12-30T16:51:58.991Z",
+  "enrichedAt": "2026-12-30T16:52:33.044Z",
   "repos": [
+    {
+      "name": "impeccable",
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 133746,
+      "forks": 8185,
+      "starsToday": 1077,
+      "topics": [],
+      "author": {
+        "name": "pbakaus",
+        "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4",
+        "url": "https://github.com/pbakaus"
+      },
+      "summary": "为编码智能体提供设计词汇与评审命令，用 polish、bolder、critique、audit 等指令打磨界面并拦截 AI 生成的劣质设计。",
+      "tags": [
+        "ai",
+        "design",
+        "agent",
+        "cli",
+        "rust",
+        "ui"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T05:30:18.078Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "agent-wechat",
       "fullName": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5392,
-      "forks": 2207,
-      "starsToday": 1877,
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 5754,
+      "forks": 2321,
+      "starsToday": 978,
       "topics": [],
       "author": {
         "name": "thisnick",
@@ -35,32 +64,345 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "impeccable",
-      "fullName": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "name": "nv-uefi-unlocker",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 133216,
-      "forks": 8159,
-      "starsToday": 561,
+      "stars": 5486,
+      "forks": 434,
+      "starsToday": 1217,
       "topics": [],
       "author": {
-        "name": "pbakaus",
-        "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4",
-        "url": "https://github.com/pbakaus"
+        "name": "physicsdolphin",
+        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
+        "url": "https://github.com/physicsdolphin"
       },
-      "summary": "为编码智能体提供设计词汇与评审命令，用 polish、bolder、critique、audit 等指令打磨界面并拦截 AI 生成的劣质设计。",
+      "summary": "Rust 编写的 UEFI 驱动前阶段 NVIDIA 显卡解锁工具，支持 SS、ReBAR、TPC 等特性，适用于 Windows/Linux/黑苹果等 EFI 启动系统。",
       "tags": [
-        "ai",
-        "design",
-        "agent",
-        "cli",
+        "uefi",
+        "nvidia",
+        "gpu",
         "rust",
-        "ui"
+        "firmware",
+        "efi"
       ],
       "category": "DevTool",
-      "enrichedAt": "2026-12-30T05:30:18.078Z",
+      "enrichedAt": "2026-12-30T05:30:18.201Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fframes",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8413,
+      "forks": 352,
+      "starsToday": 246,
+      "topics": [],
+      "author": {
+        "name": "dmtrKovalenko",
+        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
+        "url": "https://github.com/dmtrKovalenko"
+      },
+      "summary": "Rust 编写的程序化视频渲染框架，主打高性能，用代码生成视频画面，速度快于传统方案。",
+      "tags": [
+        "rust",
+        "video",
+        "rendering",
+        "framework",
+        "animation"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-30T16:52:31.422Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "FluxDown",
+      "fullName": "zerx-lab/FluxDown",
+      "url": "https://github.com/zerx-lab/FluxDown",
+      "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7185,
+      "forks": 388,
+      "starsToday": 139,
+      "topics": [],
+      "author": {
+        "name": "zerx-lab",
+        "avatar": "https://avatars.githubusercontent.com/u/161401688?s=40&amp;v=4",
+        "url": "https://github.com/zerx-lab"
+      },
+      "summary": "Rust 编写的多协议下载管理器，支持 HTTP/FTP/BT 磁力与 HLS/DASH 流媒体，多线程加速并集成浏览器，界面精美且免费无广告。",
+      "tags": [
+        "rust",
+        "download-manager",
+        "bittorrent",
+        "hls",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:31.431Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dynamo",
+      "fullName": "ai-dynamo/dynamo",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "description": "A Datacenter Scale Distributed Inference Serving Framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8796,
+      "forks": 2099,
+      "starsToday": 8,
+      "topics": [],
+      "author": {
+        "name": "ai-dynamo",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/ai-dynamo"
+      },
+      "summary": "数据中心级分布式推理服务框架，用Rust实现，支持多节点扩展部署大模型推理，解耦调度与计算以提升吞吐。",
+      "tags": [
+        "inference",
+        "distributed",
+        "rust",
+        "llm",
+        "serving"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-30T16:52:31.334Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "mail",
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6088,
+      "forks": 392,
+      "starsToday": 137,
+      "topics": [],
+      "author": {
+        "name": "flectar",
+        "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4",
+        "url": "https://github.com/flectar"
+      },
+      "summary": "Rust 编写的原生邮件客户端，主打极速启动与约 20MB 空闲内存占用，性能优先。",
+      "tags": [
+        "rust",
+        "email",
+        "desktop",
+        "performance",
+        "client"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T05:30:19.042Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Concat",
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 30680,
+      "forks": 3739,
+      "starsToday": 302,
+      "topics": [],
+      "author": {
+        "name": "jub0t",
+        "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&amp;v=4",
+        "url": "https://github.com/jub0t"
+      },
+      "summary": "开源版 CapCut 视频剪辑替代品，Rust 编写，内置 MCP 支持，可让 AI 代理直接驱动剪辑流程。",
+      "tags": [
+        "video-editor",
+        "rust",
+        "mcp",
+        "open-source",
+        "ai"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:31.392Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sniffnet",
+      "fullName": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 44443,
+      "forks": 2014,
+      "starsToday": 70,
+      "topics": [],
+      "author": {
+        "name": "GyulyVGC",
+        "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&amp;v=4",
+        "url": "https://github.com/GyulyVGC"
+      },
+      "summary": "跨平台网络流量监控工具，用Rust编写，实时可视化查看应用连接与带宽使用，界面友好易用。",
+      "tags": [
+        "rust",
+        "network",
+        "monitoring",
+        "gui",
+        "privacy"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:32.287Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "dbx",
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 35277,
+      "forks": 3161,
+      "starsToday": 249,
+      "topics": [],
+      "author": {
+        "name": "t8y2",
+        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
+        "url": "https://github.com/t8y2"
+      },
+      "summary": "轻量跨平台数据库客户端，支持100+数据库，内置AI助手、MCP服务、CLI与Docker部署",
+      "tags": [
+        "database",
+        "rust",
+        "ai",
+        "mcp",
+        "cli",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-30T05:30:18.717Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nectarlink",
+      "fullName": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 11425,
+      "forks": 884,
+      "starsToday": 137,
+      "topics": [],
+      "author": {
+        "name": "thtbee",
+        "avatar": "https://avatars.githubusercontent.com/u/302257494?s=40&amp;v=4",
+        "url": "https://github.com/thtbee"
+      },
+      "summary": "Rust 编写的跨平台工具，让安卓手机与 Windows/Mac/Linux 电脑协同工作，本地优先、端到端加密且无需账号。",
+      "tags": [
+        "rust",
+        "android",
+        "cross-platform",
+        "e2ee",
+        "local-first",
+        "sync"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:32.212Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "PecoFence",
+      "fullName": "DayuanJiang/PecoFence",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 2608,
+      "forks": 156,
+      "starsToday": 122,
+      "topics": [],
+      "author": {
+        "name": "DayuanJiang",
+        "avatar": "https://avatars.githubusercontent.com/u/34411969?s=40&amp;v=4",
+        "url": "https://github.com/DayuanJiang"
+      },
+      "summary": "Windows 桌面图标分区工具，Stardock Fences 免费开源替代品，支持毛玻璃分区、实时文件夹、标签页与 Peek 预览，Rust 编写，常驻内存仅数 MB，便携且支持 11 种语言。",
+      "tags": [
+        "windows",
+        "rust",
+        "desktop",
+        "open-source",
+        "productivity",
+        "portable"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:32.482Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nsh",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6046,
+      "forks": 530,
+      "starsToday": 140,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、macOS、Windows、Linux 与 Web，实现真正的原生渲染。",
+      "tags": [
+        "rust",
+        "ui-framework",
+        "cross-platform",
+        "native",
+        "mobile",
+        "web"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-30T16:52:32.185Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WindInput",
+      "fullName": "huanfeng/WindInput",
+      "url": "https://github.com/huanfeng/WindInput",
+      "description": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 2247,
+      "forks": 149,
+      "starsToday": 86,
+      "topics": [],
+      "author": {
+        "name": "huanfeng",
+        "avatar": "https://avatars.githubusercontent.com/u/1629375?s=40&amp;v=4",
+        "url": "https://github.com/huanfeng"
+      },
+      "summary": "清风输入法：Rust 编写的轻量快速可定制开源中文输入法，主打五笔与码表方案，兼容全拼双拼，跨 Windows/macOS/Linux。",
+      "tags": [
+        "input-method",
+        "rust",
+        "chinese",
+        "wubi",
+        "cross-platform",
+        "ime"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-30T16:52:33.044Z",
       "deepwikiAvailable": false
     },
     {
@@ -89,92 +431,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-30T05:30:17.962Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nv-uefi-unlocker",
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 4708,
-      "forks": 390,
-      "starsToday": 541,
-      "topics": [],
-      "author": {
-        "name": "physicsdolphin",
-        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
-        "url": "https://github.com/physicsdolphin"
-      },
-      "summary": "Rust 编写的 UEFI 驱动前阶段 NVIDIA 显卡解锁工具，支持 SS、ReBAR、TPC 等特性，适用于 Windows/Linux/黑苹果等 EFI 启动系统。",
-      "tags": [
-        "uefi",
-        "nvidia",
-        "gpu",
-        "rust",
-        "firmware",
-        "efi"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-30T05:30:18.201Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "dbx",
-      "fullName": "t8y2/dbx",
-      "url": "https://github.com/t8y2/dbx",
-      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 35080,
-      "forks": 3152,
-      "starsToday": 186,
-      "topics": [],
-      "author": {
-        "name": "t8y2",
-        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
-        "url": "https://github.com/t8y2"
-      },
-      "summary": "轻量跨平台数据库客户端，支持100+数据库，内置AI助手、MCP服务、CLI与Docker部署",
-      "tags": [
-        "database",
-        "rust",
-        "ai",
-        "mcp",
-        "cli",
-        "cross-platform"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-30T05:30:18.717Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "mail",
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 6023,
-      "forks": 385,
-      "starsToday": 187,
-      "topics": [],
-      "author": {
-        "name": "flectar",
-        "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4",
-        "url": "https://github.com/flectar"
-      },
-      "summary": "Rust 编写的原生邮件客户端，主打极速启动与约 20MB 空闲内存占用，性能优先。",
-      "tags": [
-        "rust",
-        "email",
-        "desktop",
-        "performance",
-        "client"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-30T05:30:19.042Z",
       "deepwikiAvailable": false
     },
     {
