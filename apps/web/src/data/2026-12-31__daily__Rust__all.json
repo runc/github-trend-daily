@@ -2,9 +2,66 @@
   "date": "2026-12-31",
   "since": "daily",
   "language": "Rust",
-  "fetchedAt": "2026-12-31T05:30:21.083Z",
-  "enrichedAt": "2026-12-31T05:31:02.432Z",
+  "fetchedAt": "2026-12-31T17:00:31.160Z",
+  "enrichedAt": "2026-12-31T17:01:04.696Z",
   "repos": [
+    {
+      "name": "nv-uefi-unlocker",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 7372,
+      "forks": 522,
+      "starsToday": 1777,
+      "topics": [],
+      "author": {
+        "name": "physicsdolphin",
+        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
+        "url": "https://github.com/physicsdolphin"
+      },
+      "summary": "Rust 编写的 UEFI 预驱动阶段 NVIDIA 显卡解锁工具，可开启 Resizable BAR、GPC/TPC 等，支持 Windows/Linux/Hackintosh 等 EFI 系统。",
+      "tags": [
+        "uefi",
+        "nvidia",
+        "gpu",
+        "rust",
+        "rebar",
+        "hackintosh"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-31T05:30:59.943Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ladybird",
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 73300,
+      "forks": 3545,
+      "starsToday": 265,
+      "topics": [],
+      "author": {
+        "name": "LadybirdBrowser",
+        "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4",
+        "url": "https://github.com/LadybirdBrowser"
+      },
+      "summary": "独立自研的网页浏览器项目，拥有自建引擎与渲染栈，不依赖主流浏览器内核，主打真正独立的浏览器实现。",
+      "tags": [
+        "browser",
+        "rust",
+        "web-engine",
+        "open-source",
+        "rendering"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-31T17:01:04.520Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "impeccable",
       "fullName": "pbakaus/impeccable",
@@ -12,9 +69,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 134205,
-      "forks": 8208,
-      "starsToday": 1065,
+      "stars": 134554,
+      "forks": 8240,
+      "starsToday": 980,
       "topics": [],
       "author": {
         "name": "pbakaus",
@@ -32,6 +89,177 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2026-12-31T05:30:59.247Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nsh",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6147,
+      "forks": 540,
+      "starsToday": 96,
+      "topics": [],
+      "author": {
+        "name": "longbridge",
+        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
+        "url": "https://github.com/longbridge"
+      },
+      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、macOS、Windows、Linux 与 Web，实现真正原生渲染。",
+      "tags": [
+        "rust",
+        "ui-framework",
+        "cross-platform",
+        "native",
+        "mobile",
+        "web"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-31T05:31:01.742Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Concat",
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31075,
+      "forks": 3788,
+      "starsToday": 425,
+      "topics": [],
+      "author": {
+        "name": "jub0t",
+        "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&amp;v=4",
+        "url": "https://github.com/jub0t"
+      },
+      "summary": "开源版 CapCut 视频剪辑工具，用 Rust 编写，内置 MCP 接口，可让 AI 代理直接驱动剪辑流程。",
+      "tags": [
+        "video-editor",
+        "rust",
+        "mcp",
+        "open-source",
+        "ai"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-31T05:31:00.792Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nectarlink",
+      "fullName": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 11552,
+      "forks": 888,
+      "starsToday": 128,
+      "topics": [],
+      "author": {
+        "name": "thtbee",
+        "avatar": "https://avatars.githubusercontent.com/u/302257494?s=40&amp;v=4",
+        "url": "https://github.com/thtbee"
+      },
+      "summary": "让安卓手机与Windows/Mac/Linux电脑协同工作的本地优先工具，端到端加密且无需账号，Rust实现。",
+      "tags": [
+        "rust",
+        "android",
+        "cross-platform",
+        "e2ee",
+        "local-first",
+        "sync"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-31T05:31:01.737Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fframes",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8639,
+      "forks": 361,
+      "starsToday": 220,
+      "topics": [],
+      "author": {
+        "name": "dmtrKovalenko",
+        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
+        "url": "https://github.com/dmtrKovalenko"
+      },
+      "summary": "用代码编程生成视频的渲染框架，主打高性能与快速渲染，基于 Rust 实现。",
+      "tags": [
+        "rust",
+        "video",
+        "rendering",
+        "framework",
+        "media"
+      ],
+      "category": "Library",
+      "enrichedAt": "2026-12-31T05:30:59.867Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "MangoDisk",
+      "fullName": "harry0703/MangoDisk",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8300,
+      "forks": 547,
+      "starsToday": 163,
+      "topics": [],
+      "author": {
+        "name": "harry0703",
+        "avatar": "https://avatars.githubusercontent.com/u/4928832?s=40&amp;v=4",
+        "url": "https://github.com/harry0703"
+      },
+      "summary": "跨平台安全优先的磁盘清理与空间分析工具，支持重复文件清理、应用卸载、启动项管理与系统优化维护。",
+      "tags": [
+        "rust",
+        "disk-cleaner",
+        "cross-platform",
+        "system-utility",
+        "macos",
+        "windows"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-31T17:01:04.489Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gridcraft",
+      "fullName": "storytold/gridcraft",
+      "url": "https://github.com/storytold/gridcraft",
+      "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8525,
+      "forks": 3900,
+      "starsToday": 34,
+      "topics": [],
+      "author": {
+        "name": "storytold",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/storytold"
+      },
+      "summary": "纯 Rust 编写的开源洁净室电子表格，提供无历史包袱的表格计算与编辑能力。",
+      "tags": [
+        "rust",
+        "spreadsheet",
+        "open-source",
+        "desktop",
+        "productivity"
+      ],
+      "category": "App",
+      "enrichedAt": "2026-12-31T17:01:04.696Z",
       "deepwikiAvailable": false
     },
     {
@@ -60,63 +288,6 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-31T05:30:59.305Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nv-uefi-unlocker",
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 6300,
-      "forks": 475,
-      "starsToday": 1170,
-      "topics": [],
-      "author": {
-        "name": "physicsdolphin",
-        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
-        "url": "https://github.com/physicsdolphin"
-      },
-      "summary": "Rust 编写的 UEFI 预驱动阶段 NVIDIA 显卡解锁工具，可开启 Resizable BAR、GPC/TPC 等，支持 Windows/Linux/Hackintosh 等 EFI 系统。",
-      "tags": [
-        "uefi",
-        "nvidia",
-        "gpu",
-        "rust",
-        "rebar",
-        "hackintosh"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-31T05:30:59.943Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "fframes",
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8592,
-      "forks": 359,
-      "starsToday": 248,
-      "topics": [],
-      "author": {
-        "name": "dmtrKovalenko",
-        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
-        "url": "https://github.com/dmtrKovalenko"
-      },
-      "summary": "用代码编程生成视频的渲染框架，主打高性能与快速渲染，基于 Rust 实现。",
-      "tags": [
-        "rust",
-        "video",
-        "rendering",
-        "framework",
-        "media"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-31T05:30:59.867Z",
       "deepwikiAvailable": false
     },
     {
@@ -204,34 +375,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "Concat",
-      "fullName": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 30897,
-      "forks": 3772,
-      "starsToday": 308,
-      "topics": [],
-      "author": {
-        "name": "jub0t",
-        "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&amp;v=4",
-        "url": "https://github.com/jub0t"
-      },
-      "summary": "开源版 CapCut 视频剪辑工具，用 Rust 编写，内置 MCP 接口，可让 AI 代理直接驱动剪辑流程。",
-      "tags": [
-        "video-editor",
-        "rust",
-        "mcp",
-        "open-source",
-        "ai"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-31T05:31:00.792Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "sniffnet",
       "fullName": "GyulyVGC/sniffnet",
       "url": "https://github.com/GyulyVGC/sniffnet",
@@ -290,35 +433,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "nectarlink",
-      "fullName": "thtbee/nectarlink",
-      "url": "https://github.com/thtbee/nectarlink",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 11474,
-      "forks": 886,
-      "starsToday": 144,
-      "topics": [],
-      "author": {
-        "name": "thtbee",
-        "avatar": "https://avatars.githubusercontent.com/u/302257494?s=40&amp;v=4",
-        "url": "https://github.com/thtbee"
-      },
-      "summary": "让安卓手机与Windows/Mac/Linux电脑协同工作的本地优先工具，端到端加密且无需账号，Rust实现。",
-      "tags": [
-        "rust",
-        "android",
-        "cross-platform",
-        "e2ee",
-        "local-first",
-        "sync"
-      ],
-      "category": "App",
-      "enrichedAt": "2026-12-31T05:31:01.737Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "PecoFence",
       "fullName": "DayuanJiang/PecoFence",
       "url": "https://github.com/DayuanJiang/PecoFence",
@@ -345,35 +459,6 @@
       ],
       "category": "App",
       "enrichedAt": "2026-12-31T05:31:01.670Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nsh",
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 6087,
-      "forks": 536,
-      "starsToday": 131,
-      "topics": [],
-      "author": {
-        "name": "longbridge",
-        "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4",
-        "url": "https://github.com/longbridge"
-      },
-      "summary": "用 Rust 编写的跨平台原生 UI 框架，一套代码覆盖 iOS、Android、macOS、Windows、Linux 与 Web，实现真正原生渲染。",
-      "tags": [
-        "rust",
-        "ui-framework",
-        "cross-platform",
-        "native",
-        "mobile",
-        "web"
-      ],
-      "category": "Library",
-      "enrichedAt": "2026-12-31T05:31:01.742Z",
       "deepwikiAvailable": false
     },
     {

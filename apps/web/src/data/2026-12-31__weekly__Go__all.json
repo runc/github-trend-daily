@@ -2,8 +2,8 @@
   "date": "2026-12-31",
   "since": "weekly",
   "language": "Go",
-  "fetchedAt": "2026-12-31T05:30:21.083Z",
-  "enrichedAt": "2026-12-31T05:31:24.887Z",
+  "fetchedAt": "2026-12-31T17:00:31.160Z",
+  "enrichedAt": "2026-12-31T17:01:13.703Z",
   "repos": [
     {
       "name": "open-code-review",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62407,
-      "forks": 4858,
+      "stars": 62433,
+      "forks": 4865,
       "starsToday": 2204,
       "topics": [],
       "author": {
@@ -40,8 +40,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2531,
-      "forks": 299,
+      "stars": 2553,
+      "forks": 304,
       "starsToday": 574,
       "topics": [],
       "author": {
@@ -69,8 +69,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3203,
-      "forks": 184,
+      "stars": 3253,
+      "forks": 185,
       "starsToday": 1496,
       "topics": [],
       "author": {
@@ -91,14 +91,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "ragflow",
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 97449,
+      "forks": 11952,
+      "starsToday": 1363,
+      "topics": [],
+      "author": {
+        "name": "infiniflow",
+        "avatar": "https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4",
+        "url": "https://github.com/infiniflow"
+      },
+      "summary": "开源RAG引擎，提供深度文档理解与检索增强生成，为AI应用构建上下文基础设施。",
+      "tags": [
+        "rag",
+        "llm",
+        "vector-database",
+        "document-parsing",
+        "ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-31T05:31:21.776Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "OpenBar",
       "fullName": "margbug01/OpenBar",
       "url": "https://github.com/margbug01/OpenBar",
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1291,
-      "forks": 243,
+      "stars": 1334,
+      "forks": 257,
       "starsToday": 646,
       "topics": [],
       "author": {
@@ -120,98 +148,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "ragflow",
-      "fullName": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 97325,
-      "forks": 11924,
-      "starsToday": 1363,
-      "topics": [],
-      "author": {
-        "name": "infiniflow",
-        "avatar": "https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4",
-        "url": "https://github.com/infiniflow"
-      },
-      "summary": "开源RAG引擎，提供深度文档理解与检索增强生成，为AI应用构建上下文基础设施。",
-      "tags": [
-        "rag",
-        "llm",
-        "vector-database",
-        "document-parsing",
-        "ai"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-31T05:31:21.776Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "workbuddy2api-panel",
-      "fullName": "misakano7545/workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2546,
-      "forks": 616,
-      "starsToday": 315,
-      "topics": [],
-      "author": {
-        "name": "misakano7545",
-        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
-        "url": "https://github.com/misakano7545"
-      },
-      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板实现账号池可视化与配置热更新。",
-      "tags": [
-        "go",
-        "openai-api",
-        "gateway",
-        "proxy",
-        "web-panel"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2026-12-31T05:31:21.825Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "go-ethereum",
-      "fullName": "ethereum/go-ethereum",
-      "url": "https://github.com/ethereum/go-ethereum",
-      "description": "Go implementation of the Ethereum protocol",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51527,
-      "forks": 22103,
-      "starsToday": 34,
-      "topics": [],
-      "author": {
-        "name": "ethereum",
-        "avatar": "https://avatars.githubusercontent.com/u/6264126?s=40&amp;v=4",
-        "url": "https://github.com/ethereum"
-      },
-      "summary": "以太坊协议的官方Go实现，提供全节点、共识、EVM与开发工具链，是运行以太坊网络的核心客户端。",
-      "tags": [
-        "ethereum",
-        "go",
-        "blockchain",
-        "evm",
-        "node"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-31T05:31:21.923Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "ntfy",
       "fullName": "binwiederhier/ntfy",
       "url": "https://github.com/binwiederhier/ntfy",
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 36475,
-      "forks": 1861,
+      "stars": 36491,
+      "forks": 1863,
       "starsToday": 174,
       "topics": [],
       "author": {
@@ -233,13 +177,184 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "workbuddy2api-panel",
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2566,
+      "forks": 624,
+      "starsToday": 315,
+      "topics": [],
+      "author": {
+        "name": "misakano7545",
+        "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4",
+        "url": "https://github.com/misakano7545"
+      },
+      "summary": "将腾讯WorkBuddy账号转为OpenAI兼容API的多账号网关，自动完成积分任务，附Web管理面板实现账号池可视化与配置热更新。",
+      "tags": [
+        "go",
+        "openai-api",
+        "gateway",
+        "proxy",
+        "web-panel"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-31T05:31:21.825Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 60715,
+      "forks": 21917,
+      "starsToday": 8999,
+      "topics": [],
+      "author": {
+        "name": "BaaRai",
+        "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4",
+        "url": "https://github.com/BaaRai"
+      },
+      "summary": "ARTEX 是自托管、模型无关的 AI 自主渗透测试系统，输出带证据链的漏洞发现，Go 编写，AGPL-3.0 社区续作。",
+      "tags": [
+        "security",
+        "pentest",
+        "ai",
+        "go",
+        "self-hosted"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-31T05:31:23.828Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12822,
+      "forks": 4742,
+      "starsToday": 164,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "云原生服务网格管理平台，统一管理 Istio、Linkerd 等多种网格与 Kubernetes 基础设施，提供可视化配置、性能测试与策略治理。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-31T05:31:22.836Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "semantic-router",
+      "fullName": "vllm-project/semantic-router",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7071,
+      "forks": 1311,
+      "starsToday": 183,
+      "topics": [],
+      "author": {
+        "name": "vllm-project",
+        "avatar": "https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4",
+        "url": "https://github.com/vllm-project"
+      },
+      "summary": "面向模型与算力的可编程决策路由层，用Go实现，按语义自动选择模型与推理后端，降低调用成本并提升调度效率。",
+      "tags": [
+        "llm",
+        "router",
+        "inference",
+        "go",
+        "vllm",
+        "serving"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-31T17:01:13.117Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "distrobox",
+      "fullName": "89luca89/distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 13403,
+      "forks": 585,
+      "starsToday": 214,
+      "topics": [],
+      "author": {
+        "name": "89luca89",
+        "avatar": "https://avatars.githubusercontent.com/u/598882?s=40&amp;v=4",
+        "url": "https://github.com/89luca89"
+      },
+      "summary": "在终端内运行任意 Linux 发行版容器的工具，实现软件前后向兼容，自由选择熟悉的发行版环境。",
+      "tags": [
+        "linux",
+        "containers",
+        "terminal",
+        "distro",
+        "podman",
+        "docker"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2026-12-31T17:01:12.835Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netbird",
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32460,
+      "forks": 2003,
+      "starsToday": 372,
+      "topics": [],
+      "author": {
+        "name": "netbirdio",
+        "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4",
+        "url": "https://github.com/netbirdio"
+      },
+      "summary": "基于身份与 WireGuard 点对点隧道的零信任网络平台，安全连接人、机器与 AI 代理，替代传统 VPN。",
+      "tags": [
+        "vpn",
+        "wireguard",
+        "zero-trust",
+        "networking",
+        "go",
+        "p2p"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-31T05:31:22.811Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "crowdsec",
       "fullName": "crowdsecurity/crowdsec",
       "url": "https://github.com/crowdsecurity/crowdsec",
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 16452,
+      "stars": 16467,
       "forks": 833,
       "starsToday": 156,
       "topics": [],
@@ -262,60 +377,60 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "meshery",
-      "fullName": "meshery/meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "name": "go-ethereum",
+      "fullName": "ethereum/go-ethereum",
+      "url": "https://github.com/ethereum/go-ethereum",
+      "description": "Go implementation of the Ethereum protocol",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12810,
-      "forks": 4739,
-      "starsToday": 164,
+      "stars": 51526,
+      "forks": 22103,
+      "starsToday": 34,
       "topics": [],
       "author": {
-        "name": "meshery",
-        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
-        "url": "https://github.com/meshery"
+        "name": "ethereum",
+        "avatar": "https://avatars.githubusercontent.com/u/6264126?s=40&amp;v=4",
+        "url": "https://github.com/ethereum"
       },
-      "summary": "云原生服务网格管理平台，统一管理 Istio、Linkerd 等多种网格与 Kubernetes 基础设施，提供可视化配置、性能测试与策略治理。",
+      "summary": "以太坊协议的官方Go实现，提供全节点、共识、EVM与开发工具链，是运行以太坊网络的核心客户端。",
       "tags": [
-        "kubernetes",
-        "service-mesh",
-        "cloud-native",
+        "ethereum",
         "go",
-        "devops"
+        "blockchain",
+        "evm",
+        "node"
       ],
       "category": "Infra",
-      "enrichedAt": "2026-12-31T05:31:22.836Z",
+      "enrichedAt": "2026-12-31T05:31:21.923Z",
       "deepwikiAvailable": false
     },
     {
-      "name": "netbird",
-      "fullName": "netbirdio/netbird",
-      "url": "https://github.com/netbirdio/netbird",
-      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "name": "silo-server",
+      "fullName": "Silo-Server/silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 32430,
-      "forks": 1999,
-      "starsToday": 372,
+      "stars": 1653,
+      "forks": 167,
+      "starsToday": 112,
       "topics": [],
       "author": {
-        "name": "netbirdio",
-        "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4",
-        "url": "https://github.com/netbirdio"
+        "name": "Silo-Server",
+        "avatar": "https://avatars.githubusercontent.com/u/31828688?s=40&amp;v=4",
+        "url": "https://github.com/Silo-Server"
       },
-      "summary": "基于身份与 WireGuard 点对点隧道的零信任网络平台，安全连接人、机器与 AI 代理，替代传统 VPN。",
+      "summary": "Go 后端加 React 前端的自托管媒体流服务器，支持 Docker 部署、转码和 Jellyfin 兼容 API。",
       "tags": [
-        "vpn",
-        "wireguard",
-        "zero-trust",
-        "networking",
+        "media-server",
+        "self-hosted",
         "go",
-        "p2p"
+        "jellyfin",
+        "streaming",
+        "docker"
       ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-31T05:31:22.811Z",
+      "category": "App",
+      "enrichedAt": "2026-12-31T17:01:12.833Z",
       "deepwikiAvailable": false
     },
     {
@@ -325,8 +440,8 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 45048,
-      "forks": 4477,
+      "stars": 45050,
+      "forks": 4478,
       "starsToday": 70,
       "topics": [],
       "author": {
@@ -344,6 +459,120 @@
       ],
       "category": "AI",
       "enrichedAt": "2026-12-31T05:31:22.812Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "wails",
+      "fullName": "wailsapp/wails",
+      "url": "https://github.com/wailsapp/wails",
+      "description": "Create beautiful applications using Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 37477,
+      "forks": 2008,
+      "starsToday": 91,
+      "topics": [],
+      "author": {
+        "name": "wailsapp",
+        "avatar": "https://avatars.githubusercontent.com/u/1943904?s=40&amp;v=4",
+        "url": "https://github.com/wailsapp"
+      },
+      "summary": "用 Go 构建跨平台桌面应用的框架，结合 Go 后端与系统原生 WebView 前端，支持打包分发。",
+      "tags": [
+        "go",
+        "desktop",
+        "webview",
+        "cross-platform",
+        "gui"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2026-12-31T17:01:13.038Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gascity",
+      "fullName": "gastownhall/gascity",
+      "url": "https://github.com/gastownhall/gascity",
+      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1750,
+      "forks": 530,
+      "starsToday": 47,
+      "topics": [],
+      "author": {
+        "name": "gastownhall",
+        "avatar": "https://avatars.githubusercontent.com/u/8082291?s=40&amp;v=4",
+        "url": "https://github.com/gastownhall"
+      },
+      "summary": "Go 编写的多智能体编码工作流编排 SDK，帮助开发者构建和调度多个 AI 编码代理协同完成任务。",
+      "tags": [
+        "go",
+        "multi-agent",
+        "orchestration",
+        "sdk",
+        "ai",
+        "workflow"
+      ],
+      "category": "AI",
+      "enrichedAt": "2026-12-31T05:31:24.711Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bex",
+      "fullName": "bex-co/bex",
+      "url": "https://github.com/bex-co/bex",
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3065,
+      "forks": 223,
+      "starsToday": 918,
+      "topics": [],
+      "author": {
+        "name": "bex-co",
+        "avatar": "https://avatars.githubusercontent.com/u/1387285?s=40&amp;v=4",
+        "url": "https://github.com/bex-co"
+      },
+      "summary": "开源版 Render 替代品：git push 触发构建部署到自有基础设施，AI 智能体作为一等用户。",
+      "tags": [
+        "paas",
+        "deploy",
+        "ai-agents",
+        "self-hosted",
+        "golang"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-31T17:01:13.703Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "kubernetes",
+      "fullName": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 128064,
+      "forks": 44660,
+      "starsToday": 329,
+      "topics": [],
+      "author": {
+        "name": "kubernetes",
+        "avatar": "https://avatars.githubusercontent.com/u/20407524?s=40&amp;v=4",
+        "url": "https://github.com/kubernetes"
+      },
+      "summary": "Kubernetes 是生产级容器编排与调度平台，提供自动部署、扩缩容、自愈与服务发现能力，是云原生基础设施的事实标准。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "orchestration",
+        "go",
+        "cloud-native",
+        "devops"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2026-12-31T05:31:23.976Z",
       "deepwikiAvailable": false
     },
     {
@@ -375,34 +604,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 60075,
-      "forks": 21623,
-      "starsToday": 8999,
-      "topics": [],
-      "author": {
-        "name": "BaaRai",
-        "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4",
-        "url": "https://github.com/BaaRai"
-      },
-      "summary": "ARTEX 是自托管、模型无关的 AI 自主渗透测试系统，输出带证据链的漏洞发现，Go 编写，AGPL-3.0 社区续作。",
-      "tags": [
-        "security",
-        "pentest",
-        "ai",
-        "go",
-        "self-hosted"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-31T05:31:23.828Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "Cybersecurity-Projects",
       "fullName": "CarterPerez-dev/Cybersecurity-Projects",
       "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
@@ -428,35 +629,6 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-31T05:31:23.629Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "kubernetes",
-      "fullName": "kubernetes/kubernetes",
-      "url": "https://github.com/kubernetes/kubernetes",
-      "description": "Production-Grade Container Scheduling and Management",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 128059,
-      "forks": 44659,
-      "starsToday": 329,
-      "topics": [],
-      "author": {
-        "name": "kubernetes",
-        "avatar": "https://avatars.githubusercontent.com/u/20407524?s=40&amp;v=4",
-        "url": "https://github.com/kubernetes"
-      },
-      "summary": "Kubernetes 是生产级容器编排与调度平台，提供自动部署、扩缩容、自愈与服务发现能力，是云原生基础设施的事实标准。",
-      "tags": [
-        "kubernetes",
-        "containers",
-        "orchestration",
-        "go",
-        "cloud-native",
-        "devops"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2026-12-31T05:31:23.976Z",
       "deepwikiAvailable": false
     },
     {
@@ -513,35 +685,6 @@
       ],
       "category": "Library",
       "enrichedAt": "2026-12-31T05:31:24.468Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gascity",
-      "fullName": "gastownhall/gascity",
-      "url": "https://github.com/gastownhall/gascity",
-      "description": "Orchestration-builder SDK for multi-agent coding workflows",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1749,
-      "forks": 529,
-      "starsToday": 47,
-      "topics": [],
-      "author": {
-        "name": "gastownhall",
-        "avatar": "https://avatars.githubusercontent.com/u/8082291?s=40&amp;v=4",
-        "url": "https://github.com/gastownhall"
-      },
-      "summary": "Go 编写的多智能体编码工作流编排 SDK，帮助开发者构建和调度多个 AI 编码代理协同完成任务。",
-      "tags": [
-        "go",
-        "multi-agent",
-        "orchestration",
-        "sdk",
-        "ai",
-        "workflow"
-      ],
-      "category": "AI",
-      "enrichedAt": "2026-12-31T05:31:24.711Z",
       "deepwikiAvailable": false
     },
     {
