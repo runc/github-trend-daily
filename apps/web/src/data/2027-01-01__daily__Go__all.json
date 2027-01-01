@@ -2,9 +2,66 @@
   "date": "2027-01-01",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2027-01-01T05:51:36.249Z",
-  "enrichedAt": "2027-01-01T05:52:09.315Z",
+  "fetchedAt": "2027-01-01T17:10:10.432Z",
+  "enrichedAt": "2027-01-01T17:10:43.013Z",
   "repos": [
+    {
+      "name": "motty",
+      "fullName": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6767,
+      "forks": 617,
+      "starsToday": 160,
+      "topics": [],
+      "author": {
+        "name": "t8y2",
+        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
+        "url": "https://github.com/t8y2"
+      },
+      "summary": "Go 原生桌面应用，把 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 集成在一个窗口，无需 webview，也可用 Docker 在浏览器运行。",
+      "tags": [
+        "ssh",
+        "sftp",
+        "vnc",
+        "rdp",
+        "mcp",
+        "go"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:06.927Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "osv-scanner",
+      "fullName": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12485,
+      "forks": 972,
+      "starsToday": 160,
+      "topics": [],
+      "author": {
+        "name": "google",
+        "avatar": "https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4",
+        "url": "https://github.com/google"
+      },
+      "summary": "用Go编写的开源漏洞扫描器，基于osv.dev数据检测依赖与代码中的已知安全漏洞，支持多语言生态与CI集成。",
+      "tags": [
+        "security",
+        "vulnerability-scanner",
+        "go",
+        "osv",
+        "dependencies"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T05:52:06.283Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "hatchet",
       "fullName": "hatchet-dev/hatchet",
@@ -12,9 +69,9 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8832,
-      "forks": 601,
-      "starsToday": 35,
+      "stars": 9017,
+      "forks": 614,
+      "starsToday": 313,
       "topics": [],
       "author": {
         "name": "hatchet-dev",
@@ -38,12 +95,12 @@
       "name": "ARTEX",
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61154,
-      "forks": 22067,
-      "starsToday": 1420,
+      "stars": 61601,
+      "forks": 22253,
+      "starsToday": 897,
       "topics": [],
       "author": {
         "name": "BaaRai",
@@ -61,6 +118,461 @@
       ],
       "category": "AI",
       "enrichedAt": "2027-01-01T05:52:05.484Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "grafana",
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78715,
+      "forks": 15157,
+      "starsToday": 54,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "开源可组合的观测与数据可视化平台，统一展示 Prometheus、Loki、Elasticsearch 等多源指标、日志与链路数据。",
+      "tags": [
+        "observability",
+        "monitoring",
+        "visualization",
+        "dashboards",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:39.997Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gemini-api-cli",
+      "fullName": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6416,
+      "forks": 480,
+      "starsToday": 158,
+      "topics": [],
+      "author": {
+        "name": "google-gemini",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
+        "url": "https://github.com/google-gemini"
+      },
+      "summary": "谷歌官方实验性Gemini API命令行工具，用Go编写，可在终端直接调用Gemini模型完成对话、生成等任务，便于脚本化集成。",
+      "tags": [
+        "gemini",
+        "cli",
+        "go",
+        "llm",
+        "api"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2027-01-01T05:52:06.311Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "superplane",
+      "fullName": "superplanehq/superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building your software factory.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11357,
+      "forks": 805,
+      "starsToday": 112,
+      "topics": [],
+      "author": {
+        "name": "superplanehq",
+        "avatar": "https://avatars.githubusercontent.com/u/60622592?s=40&amp;v=4",
+        "url": "https://github.com/superplanehq"
+      },
+      "summary": "开源工作流引擎，用于编排和自动化软件开发流程，构建自己的软件工厂。",
+      "tags": [
+        "workflow",
+        "automation",
+        "go",
+        "devops",
+        "orchestration"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:39.975Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Agents",
+      "fullName": "GetStream/Agents",
+      "url": "https://github.com/GetStream/Agents",
+      "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8316,
+      "forks": 722,
+      "starsToday": 20,
+      "topics": [],
+      "author": {
+        "name": "GetStream",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/GetStream"
+      },
+      "summary": "Go 编写的 AI Agent 后端，快速构建文本、语音、视频智能体，内置搜索、知识库、记忆、电话与沙箱等默认能力，并提供多语言 SDK。",
+      "tags": [
+        "ai",
+        "agents",
+        "go",
+        "voice",
+        "sdk",
+        "backend"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T17:10:40.531Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "sing-box",
+      "fullName": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41549,
+      "forks": 5168,
+      "starsToday": 44,
+      "topics": [],
+      "author": {
+        "name": "SagerNet",
+        "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&amp;v=4",
+        "url": "https://github.com/SagerNet"
+      },
+      "summary": "Go编写的通用代理平台，支持多种代理协议与路由规则，可自建代理服务并灵活分流。",
+      "tags": [
+        "proxy",
+        "golang",
+        "networking",
+        "vpn",
+        "self-hosted"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:39.723Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WeKnora",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40681,
+      "forks": 5880,
+      "starsToday": 272,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "开源LLM知识平台，将原始文档转为可查询的RAG、自主推理Agent与自维护Wiki，Go语言实现。",
+      "tags": [
+        "rag",
+        "llm",
+        "knowledge-base",
+        "agent",
+        "go",
+        "wiki"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T17:10:40.623Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "anubis",
+      "fullName": "TecharoHQ/anubis",
+      "url": "https://github.com/TecharoHQ/anubis",
+      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 25438,
+      "forks": 885,
+      "starsToday": 40,
+      "topics": [],
+      "author": {
+        "name": "TecharoHQ",
+        "avatar": "https://avatars.githubusercontent.com/u/529003?s=40&amp;v=4",
+        "url": "https://github.com/TecharoHQ"
+      },
+      "summary": "用工作量证明挑战拦截AI爬虫的HTTP反向代理，保护站点免受抓取与流量滥用。",
+      "tags": [
+        "go",
+        "anti-bot",
+        "proof-of-work",
+        "proxy",
+        "crawler"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:40.965Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "evcc",
+      "fullName": "evcc-io/evcc",
+      "url": "https://github.com/evcc-io/evcc",
+      "description": "smart charging ☀️🚘",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7806,
+      "forks": 1711,
+      "starsToday": 7,
+      "topics": [],
+      "author": {
+        "name": "evcc-io",
+        "avatar": "https://avatars.githubusercontent.com/u/184815?s=40&amp;v=4",
+        "url": "https://github.com/evcc-io"
+      },
+      "summary": "开源智能充电控制软件，用Go编写，可联动光伏、储能与电价自动调节电动车充电功率，实现太阳能优先充电。",
+      "tags": [
+        "ev",
+        "charging",
+        "solar",
+        "energy",
+        "go",
+        "home-automation"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T17:10:41.042Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "skillshare",
+      "fullName": "runkids/skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3962,
+      "forks": 306,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "runkids",
+        "avatar": "https://avatars.githubusercontent.com/u/15520254?s=40&amp;v=4",
+        "url": "https://github.com/runkids"
+      },
+      "summary": "Go 编写的命令行工具，一条命令将 skills、agents、MCP 与插件同步到所有 AI CLI 工具，简化团队共享配置。",
+      "tags": [
+        "cli",
+        "ai",
+        "sync",
+        "mcp",
+        "go",
+        "config"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2027-01-01T05:52:06.209Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fscan",
+      "fullName": "shadow1ng/fscan",
+      "url": "https://github.com/shadow1ng/fscan",
+      "description": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14995,
+      "forks": 1990,
+      "starsToday": 20,
+      "topics": [],
+      "author": {
+        "name": "shadow1ng",
+        "avatar": "https://avatars.githubusercontent.com/u/48591714?s=40&amp;v=4",
+        "url": "https://github.com/shadow1ng"
+      },
+      "summary": "Go 编写的内网综合扫描工具，一键自动化完成主机存活、端口、服务识别与漏洞扫描，适合内网资产梳理与渗透测试。",
+      "tags": [
+        "security",
+        "scanner",
+        "pentest",
+        "golang",
+        "intranet"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:41.744Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Xray-core",
+      "fullName": "XTLS/Xray-core",
+      "url": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 43838,
+      "forks": 6355,
+      "starsToday": 16,
+      "topics": [],
+      "author": {
+        "name": "XTLS",
+        "avatar": "https://avatars.githubusercontent.com/u/63339210?s=40&amp;v=4",
+        "url": "https://github.com/XTLS"
+      },
+      "summary": "Go 编写的网络代理核心平台，支持多种协议与传输方式，是 v2ray-core 的增强分支，用于科学上网与流量转发。",
+      "tags": [
+        "proxy",
+        "networking",
+        "go",
+        "v2ray",
+        "vpn"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:41.592Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prometheus",
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68630,
+      "forks": 11258,
+      "starsToday": 66,
+      "topics": [],
+      "author": {
+        "name": "prometheus",
+        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
+        "url": "https://github.com/prometheus"
+      },
+      "summary": "Prometheus 监控系统与时序数据库，提供指标采集、存储、查询与告警，是云原生可观测性的事实标准。",
+      "tags": [
+        "monitoring",
+        "metrics",
+        "timeseries",
+        "observability",
+        "go",
+        "promql"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:41.799Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "mcp-toolbox",
+      "fullName": "googleapis/mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 17409,
+      "forks": 1885,
+      "starsToday": 11,
+      "topics": [],
+      "author": {
+        "name": "googleapis",
+        "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&amp;v=4",
+        "url": "https://github.com/googleapis"
+      },
+      "summary": "开源MCP服务器，为数据库提供统一工具接口，让AI代理安全访问多种数据库。",
+      "tags": [
+        "mcp",
+        "database",
+        "go",
+        "ai",
+        "server"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T17:10:41.898Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Pulse",
+      "fullName": "rcourtman/Pulse",
+      "url": "https://github.com/rcourtman/Pulse",
+      "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7436,
+      "forks": 306,
+      "starsToday": 4,
+      "topics": [],
+      "author": {
+        "name": "rcourtman",
+        "avatar": "https://avatars.githubusercontent.com/u/8825017?s=40&amp;v=4",
+        "url": "https://github.com/rcourtman"
+      },
+      "summary": "自托管实时监控面板，统一监控Proxmox、Docker、K8s、TrueNAS等，支持备份失败、磁盘满、容器异常与节点离线告警。",
+      "tags": [
+        "monitoring",
+        "dashboard",
+        "proxmox",
+        "kubernetes",
+        "self-hosted",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:10:43.013Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "mygo",
+      "fullName": "egoist/mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9198,
+      "forks": 707,
+      "starsToday": 23,
+      "topics": [],
+      "author": {
+        "name": "egoist",
+        "avatar": "https://avatars.githubusercontent.com/u/8784712?s=40&amp;v=4",
+        "url": "https://github.com/egoist"
+      },
+      "summary": "用 Go 开发桌面应用的框架，支持原生 UI 或 Web 前端，简化跨平台桌面端构建。",
+      "tags": [
+        "go",
+        "desktop",
+        "gui",
+        "framework",
+        "cross-platform"
+      ],
+      "category": "Library",
+      "enrichedAt": "2027-01-01T17:10:42.679Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ntfy",
+      "fullName": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36731,
+      "forks": 1880,
+      "starsToday": 209,
+      "topics": [],
+      "author": {
+        "name": "binwiederhier",
+        "avatar": "https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4",
+        "url": "https://github.com/binwiederhier"
+      },
+      "summary": "基于HTTP的推送通知服务，用PUT/POST即可向手机或桌面发送消息，支持自托管、订阅与Webhook集成。",
+      "tags": [
+        "notifications",
+        "push",
+        "go",
+        "self-hosted",
+        "http",
+        "cli"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:07.371Z",
       "deepwikiAvailable": false
     },
     {
@@ -122,63 +634,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "skillshare",
-      "fullName": "runkids/skillshare",
-      "url": "https://github.com/runkids/skillshare",
-      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3954,
-      "forks": 303,
-      "starsToday": 25,
-      "topics": [],
-      "author": {
-        "name": "runkids",
-        "avatar": "https://avatars.githubusercontent.com/u/15520254?s=40&amp;v=4",
-        "url": "https://github.com/runkids"
-      },
-      "summary": "Go 编写的命令行工具，一条命令将 skills、agents、MCP 与插件同步到所有 AI CLI 工具，简化团队共享配置。",
-      "tags": [
-        "cli",
-        "ai",
-        "sync",
-        "mcp",
-        "go",
-        "config"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2027-01-01T05:52:06.209Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gemini-api-cli",
-      "fullName": "google-gemini/gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6341,
-      "forks": 470,
-      "starsToday": 228,
-      "topics": [],
-      "author": {
-        "name": "google-gemini",
-        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
-        "url": "https://github.com/google-gemini"
-      },
-      "summary": "谷歌官方实验性Gemini API命令行工具，用Go编写，可在终端直接调用Gemini模型完成对话、生成等任务，便于脚本化集成。",
-      "tags": [
-        "gemini",
-        "cli",
-        "go",
-        "llm",
-        "api"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2027-01-01T05:52:06.311Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "ragflow",
       "fullName": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
@@ -208,63 +663,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "osv-scanner",
-      "fullName": "google/osv-scanner",
-      "url": "https://github.com/google/osv-scanner",
-      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12344,
-      "forks": 965,
-      "starsToday": 358,
-      "topics": [],
-      "author": {
-        "name": "google",
-        "avatar": "https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4",
-        "url": "https://github.com/google"
-      },
-      "summary": "用Go编写的开源漏洞扫描器，基于osv.dev数据检测依赖与代码中的已知安全漏洞，支持多语言生态与CI集成。",
-      "tags": [
-        "security",
-        "vulnerability-scanner",
-        "go",
-        "osv",
-        "dependencies"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2027-01-01T05:52:06.283Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "motty",
-      "fullName": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6521,
-      "forks": 602,
-      "starsToday": 271,
-      "topics": [],
-      "author": {
-        "name": "t8y2",
-        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
-        "url": "https://github.com/t8y2"
-      },
-      "summary": "Go 原生桌面应用，把 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 集成在一个窗口，无需 webview，也可用 Docker 在浏览器运行。",
-      "tags": [
-        "ssh",
-        "sftp",
-        "vnc",
-        "rdp",
-        "mcp",
-        "go"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:06.927Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "tidb",
       "fullName": "pingcap/tidb",
       "url": "https://github.com/pingcap/tidb",
@@ -291,35 +689,6 @@
       ],
       "category": "Data",
       "enrichedAt": "2027-01-01T05:52:07.080Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ntfy",
-      "fullName": "binwiederhier/ntfy",
-      "url": "https://github.com/binwiederhier/ntfy",
-      "description": "Send push notifications to your phone or desktop using PUT/POST",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 36606,
-      "forks": 1871,
-      "starsToday": 42,
-      "topics": [],
-      "author": {
-        "name": "binwiederhier",
-        "avatar": "https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4",
-        "url": "https://github.com/binwiederhier"
-      },
-      "summary": "基于HTTP的推送通知服务，用PUT/POST即可向手机或桌面发送消息，支持自托管、订阅与Webhook集成。",
-      "tags": [
-        "notifications",
-        "push",
-        "go",
-        "self-hosted",
-        "http",
-        "cli"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:07.371Z",
       "deepwikiAvailable": false
     },
     {

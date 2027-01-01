@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "since": "daily",
   "language": "Rust",
-  "fetchedAt": "2027-01-01T05:51:36.249Z",
-  "enrichedAt": "2027-01-01T05:52:11.520Z",
+  "fetchedAt": "2027-01-01T17:10:10.432Z",
+  "enrichedAt": "2027-01-01T17:10:46.156Z",
   "repos": [
     {
       "name": "nv-uefi-unlocker",
@@ -12,9 +12,9 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8037,
-      "forks": 565,
-      "starsToday": 1774,
+      "stars": 9034,
+      "forks": 612,
+      "starsToday": 1568,
       "topics": [],
       "author": {
         "name": "physicsdolphin",
@@ -35,15 +35,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "llmfit",
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 42353,
+      "forks": 2807,
+      "starsToday": 37,
+      "topics": [],
+      "author": {
+        "name": "AlexsJones",
+        "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4",
+        "url": "https://github.com/AlexsJones"
+      },
+      "summary": "一条命令检测本地硬件，从数百个模型与提供商中筛选出可运行的LLM，省去手动比对显存与参数的麻烦。",
+      "tags": [
+        "llm",
+        "rust",
+        "cli",
+        "hardware",
+        "local-inference"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2027-01-01T17:10:43.910Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "ladybird",
       "fullName": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 73358,
-      "forks": 3548,
-      "starsToday": 303,
+      "stars": 73494,
+      "forks": 3558,
+      "starsToday": 168,
       "topics": [],
       "author": {
         "name": "LadybirdBrowser",
@@ -63,15 +91,301 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "dbx",
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 35659,
+      "forks": 3200,
+      "starsToday": 108,
+      "topics": [],
+      "author": {
+        "name": "t8y2",
+        "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
+        "url": "https://github.com/t8y2"
+      },
+      "summary": "Rust 编写的轻量跨平台数据库客户端，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，内置 AI 助手、MCP Server、CLI、桌面端与 Docker 部署。",
+      "tags": [
+        "database",
+        "rust",
+        "sql",
+        "mcp",
+        "ai",
+        "cross-platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:43.928Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "quiet-md",
+      "fullName": "s1dashu/quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5405,
+      "forks": 450,
+      "starsToday": 190,
+      "topics": [],
+      "author": {
+        "name": "s1dashu",
+        "avatar": "https://avatars.githubusercontent.com/u/129982137?s=40&amp;v=4",
+        "url": "https://github.com/s1dashu"
+      },
+      "summary": "Rust 编写的轻量高性能本地笔记应用，基于 GPUI 跨平台，笔记为纯文本文件，支持可选自托管同步，面向人与 AI 代理协作。",
+      "tags": [
+        "rust",
+        "notes",
+        "gpui",
+        "local-first",
+        "markdown",
+        "sync"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T17:10:44.494Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "fframes",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8867,
+      "forks": 366,
+      "starsToday": 210,
+      "topics": [],
+      "author": {
+        "name": "dmtrKovalenko",
+        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
+        "url": "https://github.com/dmtrKovalenko"
+      },
+      "summary": "Rust 编写的程序化视频渲染框架，主打高性能渲染，用代码生成视频帧与动画。",
+      "tags": [
+        "rust",
+        "video",
+        "rendering",
+        "animation",
+        "framework"
+      ],
+      "category": "Library",
+      "enrichedAt": "2027-01-01T05:52:11.329Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "agent-hud-open",
+      "fullName": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 2650,
+      "forks": 256,
+      "starsToday": 179,
+      "topics": [],
+      "author": {
+        "name": "jazzenchen",
+        "avatar": "https://avatars.githubusercontent.com/u/138549279?s=40&amp;v=4",
+        "url": "https://github.com/jazzenchen"
+      },
+      "summary": "跨平台编码Agent状态面板，实时查看Claude Code、Codex等26款Agent的额度、token与会话，一键响应请求并恢复工作。",
+      "tags": [
+        "rust",
+        "ai",
+        "cli",
+        "dashboard",
+        "cross-platform",
+        "monitoring"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:44.086Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "prism-download-manager",
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 8747,
+      "forks": 458,
+      "starsToday": 225,
+      "topics": [],
+      "author": {
+        "name": "FortoGraphy",
+        "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&amp;v=4",
+        "url": "https://github.com/FortoGraphy"
+      },
+      "summary": "开源跨平台下载管理器，IDM 免费替代品，支持32线程、浏览器集成、视频与MP3下载、种子及崩溃安全续传。",
+      "tags": [
+        "download-manager",
+        "rust",
+        "cross-platform",
+        "torrent",
+        "open-source"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T17:10:44.656Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bombadil",
+      "fullName": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "description": "Property-based testing for web and terminal UIs",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 4778,
+      "forks": 166,
+      "starsToday": 62,
+      "topics": [],
+      "author": {
+        "name": "antithesishq",
+        "avatar": "https://avatars.githubusercontent.com/u/1464328?s=40&amp;v=4",
+        "url": "https://github.com/antithesishq"
+      },
+      "summary": "基于属性的测试工具，用Rust编写，可自动生成并验证Web与终端UI的交互行为，帮助发现界面边界缺陷。",
+      "tags": [
+        "testing",
+        "property-based-testing",
+        "rust",
+        "ui",
+        "terminal",
+        "web"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:45.219Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Concat",
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31341,
+      "forks": 3814,
+      "starsToday": 264,
+      "topics": [],
+      "author": {
+        "name": "jub0t",
+        "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&amp;v=4",
+        "url": "https://github.com/jub0t"
+      },
+      "summary": "开源版 CapCut 视频剪辑工具，Rust 编写，内置 MCP 支持，可本地运行并接入 AI 工作流。",
+      "tags": [
+        "video-editor",
+        "rust",
+        "mcp",
+        "open-source",
+        "ai"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:10.805Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ffmpeg-skill",
+      "fullName": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 20025,
+      "forks": 1617,
+      "starsToday": 429,
+      "topics": [],
+      "author": {
+        "name": "kajisho5",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/kajisho5"
+      },
+      "summary": "面向AI编程助手的本地视频编辑技能：用自然语言描述改动，一次调用由FFmpeg完成并校验文件，支持字幕、竖屏、去停顿、响度调整，无需云端与API密钥。",
+      "tags": [
+        "ffmpeg",
+        "video",
+        "ai-agent",
+        "rust",
+        "cli",
+        "local"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:45.263Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OpenResearch",
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9913,
+      "forks": 730,
+      "starsToday": 113,
+      "topics": [],
+      "author": {
+        "name": "alphaXiv",
+        "avatar": "https://avatars.githubusercontent.com/u/79390398?s=40&amp;v=4",
+        "url": "https://github.com/alphaXiv"
+      },
+      "summary": "用Rust打造的开源工具，把编码智能体改造成研究智能体，支持自动化文献检索与科研工作流。",
+      "tags": [
+        "ai",
+        "agents",
+        "research",
+        "rust",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T17:10:45.285Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "codex",
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 140964,
+      "forks": 22350,
+      "starsToday": 144,
+      "topics": [],
+      "author": {
+        "name": "openai",
+        "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&amp;v=4",
+        "url": "https://github.com/openai"
+      },
+      "summary": "OpenAI 开源的终端编码智能体，用 Rust 编写，可在命令行中直接读写代码、执行任务，把 AI 编程能力带入本地工作流。",
+      "tags": [
+        "ai",
+        "coding-agent",
+        "cli",
+        "rust",
+        "terminal",
+        "openai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T17:10:45.590Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "impeccable",
       "fullName": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 134754,
-      "forks": 8259,
-      "starsToday": 937,
+      "stars": 135003,
+      "forks": 8280,
+      "starsToday": 444,
       "topics": [],
       "author": {
         "name": "pbakaus",
@@ -88,6 +402,35 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2027-01-01T05:52:10.215Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OpenLogi",
+      "fullName": "AprilNEA/OpenLogi",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 28253,
+      "forks": 1178,
+      "starsToday": 78,
+      "topics": [],
+      "author": {
+        "name": "AprilNEA",
+        "avatar": "https://avatars.githubusercontent.com/u/37977109?s=40&amp;v=4",
+        "url": "https://github.com/AprilNEA"
+      },
+      "summary": "Rust编写的本地优先罗技鼠标配置工具，通过HID++重映射按键、DPI与SmartShift，无需账号和遥测。",
+      "tags": [
+        "rust",
+        "logitech",
+        "hid",
+        "mouse",
+        "desktop",
+        "privacy"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T17:10:46.155Z",
       "deepwikiAvailable": false
     },
     {
@@ -120,34 +463,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "Concat",
-      "fullName": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 31198,
-      "forks": 3799,
-      "starsToday": 427,
-      "topics": [],
-      "author": {
-        "name": "jub0t",
-        "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&amp;v=4",
-        "url": "https://github.com/jub0t"
-      },
-      "summary": "开源版 CapCut 视频剪辑工具，Rust 编写，内置 MCP 支持，可本地运行并接入 AI 工作流。",
-      "tags": [
-        "video-editor",
-        "rust",
-        "mcp",
-        "open-source",
-        "ai"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:10.805Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "nectarlink",
       "fullName": "thtbee/nectarlink",
       "url": "https://github.com/thtbee/nectarlink",
@@ -174,34 +489,6 @@
       ],
       "category": "App",
       "enrichedAt": "2027-01-01T05:52:10.820Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "fframes",
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8810,
-      "forks": 366,
-      "starsToday": 220,
-      "topics": [],
-      "author": {
-        "name": "dmtrKovalenko",
-        "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4",
-        "url": "https://github.com/dmtrKovalenko"
-      },
-      "summary": "Rust 编写的程序化视频渲染框架，主打高性能渲染，用代码生成视频帧与动画。",
-      "tags": [
-        "rust",
-        "video",
-        "rendering",
-        "animation",
-        "framework"
-      ],
-      "category": "Library",
-      "enrichedAt": "2027-01-01T05:52:11.329Z",
       "deepwikiAvailable": false
     },
     {

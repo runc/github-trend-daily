@@ -2,9 +2,235 @@
   "date": "2027-01-01",
   "since": "weekly",
   "language": "Rust",
-  "fetchedAt": "2027-01-01T05:51:36.249Z",
-  "enrichedAt": "2027-01-01T05:52:32.474Z",
+  "fetchedAt": "2027-01-01T17:10:10.432Z",
+  "enrichedAt": "2027-01-01T17:10:57.027Z",
   "repos": [
+    {
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 47327,
+      "forks": 1508,
+      "starsToday": 10673,
+      "topics": [],
+      "author": {
+        "name": "Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
+        "url": "https://github.com/Ray-lea"
+      },
+      "summary": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，界面美观、性能轻量，可替代系统自带任务管理器。",
+      "tags": [
+        "rust",
+        "windows",
+        "gpui",
+        "task-manager",
+        "desktop"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:31.730Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nv-uefi-unlocker",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9034,
+      "forks": 612,
+      "starsToday": 3749,
+      "topics": [],
+      "author": {
+        "name": "physicsdolphin",
+        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
+        "url": "https://github.com/physicsdolphin"
+      },
+      "summary": "Rust 编写的 UEFI 预驱动 NVIDIA 显卡解锁工具，通过 SEC2 清理与签名 Booter 实现 SS、ReBAR、GPC/TPC 等解锁，支持 Windows/Linux/Hackintosh 等 EFI 系统。",
+      "tags": [
+        "uefi",
+        "nvidia",
+        "gpu",
+        "rust",
+        "unlocker",
+        "efi"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T05:52:32.445Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "servo",
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 39340,
+      "forks": 4033,
+      "starsToday": 192,
+      "topics": [],
+      "author": {
+        "name": "servo",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/servo"
+      },
+      "summary": "用Rust编写的并行浏览器引擎，提供轻量高性能的网页技术嵌入方案，适合在应用中内嵌渲染能力。",
+      "tags": [
+        "rust",
+        "browser",
+        "web-engine",
+        "rendering",
+        "embedding"
+      ],
+      "category": "Library",
+      "enrichedAt": "2027-01-01T17:10:57.027Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "czkawka",
+      "fullName": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 36984,
+      "forks": 1351,
+      "starsToday": 419,
+      "topics": [],
+      "author": {
+        "name": "qarmin",
+        "avatar": "https://avatars.githubusercontent.com/u/41945903?s=40&amp;v=4",
+        "url": "https://github.com/qarmin"
+      },
+      "summary": "Rust 编写的跨平台清理工具，可查找重复文件、空文件夹、相似图片等，帮助释放磁盘空间。",
+      "tags": [
+        "rust",
+        "duplicate-finder",
+        "cleanup",
+        "desktop",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:31.617Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "impeccable",
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 135003,
+      "forks": 8280,
+      "starsToday": 4241,
+      "topics": [],
+      "author": {
+        "name": "pbakaus",
+        "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4",
+        "url": "https://github.com/pbakaus"
+      },
+      "summary": "为编码智能体提供设计词汇表的工具，用 polish、bolder、critique、audit 等指令引导 AI 打磨界面并在上线前拦截 AI 味设计。",
+      "tags": [
+        "ai",
+        "design",
+        "agent",
+        "rust",
+        "cli"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T17:10:56.897Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "OpenResearch",
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9913,
+      "forks": 730,
+      "starsToday": 807,
+      "topics": [],
+      "author": {
+        "name": "alphaXiv",
+        "avatar": "https://avatars.githubusercontent.com/u/79390398?s=40&amp;v=4",
+        "url": "https://github.com/alphaXiv"
+      },
+      "summary": "用 Rust 编写的开源项目，将编码智能体改造为研究智能体，支持自动化文献检索与科研工作流。",
+      "tags": [
+        "ai",
+        "agents",
+        "research",
+        "rust",
+        "llm"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T05:52:32.365Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Seelen-UI",
+      "fullName": "eythaann/Seelen-UI",
+      "url": "https://github.com/eythaann/Seelen-UI",
+      "description": "The Fully Customizable Desktop Environment for Windows 10/11.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 19421,
+      "forks": 752,
+      "starsToday": 259,
+      "topics": [],
+      "author": {
+        "name": "eythaann",
+        "avatar": "https://avatars.githubusercontent.com/u/76607907?s=40&amp;v=4",
+        "url": "https://github.com/eythaann"
+      },
+      "summary": "面向 Windows 10/11 的完全可定制桌面环境，用 Rust 打造任务栏、小部件与窗口管理，替代默认外壳。",
+      "tags": [
+        "windows",
+        "desktop",
+        "rust",
+        "customization",
+        "shell"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T17:10:56.575Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rapier",
+      "fullName": "dimforge/rapier",
+      "url": "https://github.com/dimforge/rapier",
+      "description": "2D and 3D physics engines focused on performance.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6718,
+      "forks": 534,
+      "starsToday": 204,
+      "topics": [],
+      "author": {
+        "name": "dimforge",
+        "avatar": "https://avatars.githubusercontent.com/u/1734958?s=40&amp;v=4",
+        "url": "https://github.com/dimforge"
+      },
+      "summary": "Rust 编写的高性能 2D/3D 物理引擎，支持刚体、碰撞检测与关节约束，可编译为 WASM 供游戏与仿真使用。",
+      "tags": [
+        "rust",
+        "physics",
+        "game-dev",
+        "simulation",
+        "wasm",
+        "3d"
+      ],
+      "category": "Library",
+      "enrichedAt": "2027-01-01T17:10:56.604Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "anarlog",
       "fullName": "fastrepl/anarlog",
@@ -63,91 +289,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 46759,
-      "forks": 1489,
-      "starsToday": 10673,
-      "topics": [],
-      "author": {
-        "name": "Ray-lea",
-        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4",
-        "url": "https://github.com/Ray-lea"
-      },
-      "summary": "用 Rust 与 GPUI Kit 打造的现代 Windows 任务管理器，界面美观、性能轻量，可替代系统自带任务管理器。",
-      "tags": [
-        "rust",
-        "windows",
-        "gpui",
-        "task-manager",
-        "desktop"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:31.730Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "czkawka",
-      "fullName": "qarmin/czkawka",
-      "url": "https://github.com/qarmin/czkawka",
-      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 36956,
-      "forks": 1350,
-      "starsToday": 419,
-      "topics": [],
-      "author": {
-        "name": "qarmin",
-        "avatar": "https://avatars.githubusercontent.com/u/41945903?s=40&amp;v=4",
-        "url": "https://github.com/qarmin"
-      },
-      "summary": "Rust 编写的跨平台清理工具，可查找重复文件、空文件夹、相似图片等，帮助释放磁盘空间。",
-      "tags": [
-        "rust",
-        "duplicate-finder",
-        "cleanup",
-        "desktop",
-        "cross-platform"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:31.617Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "nv-uefi-unlocker",
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8037,
-      "forks": 565,
-      "starsToday": 3749,
-      "topics": [],
-      "author": {
-        "name": "physicsdolphin",
-        "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
-        "url": "https://github.com/physicsdolphin"
-      },
-      "summary": "Rust 编写的 UEFI 预驱动 NVIDIA 显卡解锁工具，通过 SEC2 清理与签名 Booter 实现 SS、ReBAR、GPC/TPC 等解锁，支持 Windows/Linux/Hackintosh 等 EFI 系统。",
-      "tags": [
-        "uefi",
-        "nvidia",
-        "gpu",
-        "rust",
-        "unlocker",
-        "efi"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2027-01-01T05:52:32.445Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "kraken-cli",
       "fullName": "krakenfx/kraken-cli",
       "url": "https://github.com/krakenfx/kraken-cli",
@@ -174,34 +315,6 @@
       ],
       "category": "CLI",
       "enrichedAt": "2027-01-01T05:52:32.407Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "OpenResearch",
-      "fullName": "alphaXiv/OpenResearch",
-      "url": "https://github.com/alphaXiv/OpenResearch",
-      "description": "Turn your coding agents into research agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 9886,
-      "forks": 729,
-      "starsToday": 807,
-      "topics": [],
-      "author": {
-        "name": "alphaXiv",
-        "avatar": "https://avatars.githubusercontent.com/u/79390398?s=40&amp;v=4",
-        "url": "https://github.com/alphaXiv"
-      },
-      "summary": "用 Rust 编写的开源项目，将编码智能体改造为研究智能体，支持自动化文献检索与科研工作流。",
-      "tags": [
-        "ai",
-        "agents",
-        "research",
-        "rust",
-        "llm"
-      ],
-      "category": "AI",
-      "enrichedAt": "2027-01-01T05:52:32.365Z",
       "deepwikiAvailable": false
     },
     {

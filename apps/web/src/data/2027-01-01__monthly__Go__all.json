@@ -2,18 +2,18 @@
   "date": "2027-01-01",
   "since": "monthly",
   "language": "Go",
-  "fetchedAt": "2027-01-01T05:51:36.249Z",
-  "enrichedAt": "2027-01-01T05:52:53.792Z",
+  "fetchedAt": "2027-01-01T17:10:10.432Z",
+  "enrichedAt": "2027-01-01T17:11:03.238Z",
   "repos": [
     {
       "name": "ARTEX",
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61154,
-      "forks": 22067,
+      "stars": 61603,
+      "forks": 22253,
       "starsToday": 34539,
       "topics": [],
       "author": {
@@ -35,43 +35,14 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "traefik",
-      "fullName": "traefik/traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 66296,
-      "forks": 6447,
-      "starsToday": 752,
-      "topics": [],
-      "author": {
-        "name": "traefik",
-        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
-        "url": "https://github.com/traefik"
-      },
-      "summary": "云原生应用代理与反向代理，自动发现容器服务并动态配置路由、负载均衡与TLS，是K8s入口网关的常用方案。",
-      "tags": [
-        "proxy",
-        "kubernetes",
-        "golang",
-        "reverse-proxy",
-        "cloud-native",
-        "networking"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:49.886Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "ragflow",
       "fullName": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 97483,
-      "forks": 11957,
+      "stars": 97519,
+      "forks": 11967,
       "starsToday": 2731,
       "topics": [],
       "author": {
@@ -99,8 +70,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 203247,
-      "forks": 13927,
+      "stars": 203349,
+      "forks": 13929,
       "starsToday": 6883,
       "topics": [],
       "author": {
@@ -121,14 +92,43 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "traefik",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66307,
+      "forks": 6453,
+      "starsToday": 752,
+      "topics": [],
+      "author": {
+        "name": "traefik",
+        "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4",
+        "url": "https://github.com/traefik"
+      },
+      "summary": "云原生应用代理与反向代理，自动发现容器服务并动态配置路由、负载均衡与TLS，是K8s入口网关的常用方案。",
+      "tags": [
+        "proxy",
+        "kubernetes",
+        "golang",
+        "reverse-proxy",
+        "cloud-native",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:49.886Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "fiber",
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41259,
-      "forks": 2235,
+      "stars": 41264,
+      "forks": 2237,
       "starsToday": 1097,
       "topics": [],
       "author": {
@@ -149,14 +149,70 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "techo5",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2595,
+      "forks": 308,
+      "starsToday": 1625,
+      "topics": [],
+      "author": {
+        "name": "HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
+        "url": "https://github.com/HuskerMinion"
+      },
+      "summary": "为Echo Show/Spot等智能屏提供开源固件，用Alpine Linux替代Fire OS，去掉Alexa，成为本地Home Assistant语音终端，支持本地唤醒词与签名A/B更新。",
+      "tags": [
+        "firmware",
+        "smart-display",
+        "home-assistant",
+        "alpine-linux",
+        "voice"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:50.720Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "meshery",
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12844,
+      "forks": 4760,
+      "starsToday": 495,
+      "topics": [],
+      "author": {
+        "name": "meshery",
+        "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4",
+        "url": "https://github.com/meshery"
+      },
+      "summary": "Meshery 是云原生服务网格与 Kubernetes 管理平台，可视化设计、部署并管理多网格环境，支持性能测试与配置校验。",
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "cloud-native",
+        "go",
+        "platform"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:11:03.031Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "tailscale",
       "fullName": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 42174,
-      "forks": 3815,
+      "stars": 42212,
+      "forks": 3819,
       "starsToday": 2547,
       "topics": [],
       "author": {
@@ -178,31 +234,60 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "techo5",
-      "fullName": "HuskerMinion/techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "name": "gopeed",
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2580,
-      "forks": 306,
-      "starsToday": 1625,
+      "stars": 30798,
+      "forks": 2025,
+      "starsToday": 2614,
       "topics": [],
       "author": {
-        "name": "HuskerMinion",
-        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4",
-        "url": "https://github.com/HuskerMinion"
+        "name": "GopeedLab",
+        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
+        "url": "https://github.com/GopeedLab"
       },
-      "summary": "为Echo Show/Spot等智能屏提供开源固件，用Alpine Linux替代Fire OS，去掉Alexa，成为本地Home Assistant语音终端，支持本地唤醒词与签名A/B更新。",
+      "summary": "基于 Go 与 Flutter 的跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力链、HLS、FTP 和 ed2k 协议，界面现代。",
       "tags": [
-        "firmware",
-        "smart-display",
-        "home-assistant",
-        "alpine-linux",
-        "voice"
+        "download-manager",
+        "golang",
+        "flutter",
+        "bittorrent",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:53.649Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "grafana",
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78715,
+      "forks": 15157,
+      "starsToday": 808,
+      "topics": [],
+      "author": {
+        "name": "grafana",
+        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
+        "url": "https://github.com/grafana"
+      },
+      "summary": "开源可组合的观测与数据可视化平台，统一展示来自Prometheus、Loki、Elasticsearch等多数据源的指标、日志与链路追踪。",
+      "tags": [
+        "observability",
+        "monitoring",
+        "visualization",
+        "dashboards",
+        "metrics",
+        "go"
       ],
       "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:50.720Z",
+      "enrichedAt": "2027-01-01T05:52:51.442Z",
       "deepwikiAvailable": false
     },
     {
@@ -212,8 +297,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 92410,
-      "forks": 5736,
+      "stars": 92427,
+      "forks": 5733,
       "starsToday": 1718,
       "topics": [],
       "author": {
@@ -234,13 +319,42 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "prometheus",
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68630,
+      "forks": 11258,
+      "starsToday": 1078,
+      "topics": [],
+      "author": {
+        "name": "prometheus",
+        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
+        "url": "https://github.com/prometheus"
+      },
+      "summary": "Prometheus 监控系统与时序数据库，提供指标采集、存储、PromQL 查询与告警，是云原生可观测性的事实标准。",
+      "tags": [
+        "monitoring",
+        "metrics",
+        "time-series",
+        "observability",
+        "go",
+        "promql"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:53.792Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "k3s",
       "fullName": "k3s-io/k3s",
       "url": "https://github.com/k3s-io/k3s",
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 34873,
+      "stars": 34874,
       "forks": 2853,
       "starsToday": 445,
       "topics": [],
@@ -262,32 +376,231 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "grafana",
-      "fullName": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "name": "trivy",
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78704,
-      "forks": 15155,
-      "starsToday": 808,
+      "stars": 41545,
+      "forks": 1160,
+      "starsToday": 1707,
       "topics": [],
       "author": {
-        "name": "grafana",
-        "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&amp;v=4",
-        "url": "https://github.com/grafana"
+        "name": "aquasecurity",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
+        "url": "https://github.com/aquasecurity"
       },
-      "summary": "开源可组合的观测与数据可视化平台，统一展示来自Prometheus、Loki、Elasticsearch等多数据源的指标、日志与链路追踪。",
+      "summary": "Trivy 是 Go 编写的开源安全扫描器，可检测容器、Kubernetes、代码仓库与云环境中的漏洞、错误配置和密钥，并生成 SBOM，适合集成到 CI/CD 流水线。",
       "tags": [
-        "observability",
-        "monitoring",
-        "visualization",
-        "dashboards",
-        "metrics",
+        "security",
+        "vulnerability-scanner",
+        "sbom",
+        "kubernetes",
+        "containers",
         "go"
       ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-01T05:52:52.253Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "rancher",
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26505,
+      "forks": 3272,
+      "starsToday": 478,
+      "topics": [],
+      "author": {
+        "name": "rancher",
+        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
+        "url": "https://github.com/rancher"
+      },
+      "summary": "Rancher 是开源容器管理平台，统一管理多集群 Kubernetes，提供部署、权限与运维治理能力。",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "devops",
+        "go",
+        "cluster-management"
+      ],
       "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:51.442Z",
+      "enrichedAt": "2027-01-01T05:52:52.381Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 192122,
+      "forks": 20062,
+      "starsToday": 4227,
+      "topics": [],
+      "author": {
+        "name": "ollama",
+        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
+        "url": "https://github.com/ollama"
+      },
+      "summary": "本地一键运行大模型的工具，支持 Kimi、GLM、DeepSeek、Qwen、Gemma 等主流开源模型，提供简洁命令行与 API 接口。",
+      "tags": [
+        "llm",
+        "local-inference",
+        "go",
+        "cli",
+        "ai"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T05:52:52.182Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "multica",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 62647,
+      "forks": 8215,
+      "starsToday": 4345,
+      "topics": [],
+      "author": {
+        "name": "multica-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
+        "url": "https://github.com/multica-ai"
+      },
+      "summary": "面向编码智能体的团队协作工作台，把 Claude Code、Codex 等接入同一共享看板，支持自托管。",
+      "tags": [
+        "ai",
+        "agents",
+        "coding",
+        "self-hosted",
+        "go",
+        "collaboration"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-01T05:52:51.731Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "etcd",
+      "fullName": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52938,
+      "forks": 10727,
+      "starsToday": 336,
+      "topics": [],
+      "author": {
+        "name": "etcd-io",
+        "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4",
+        "url": "https://github.com/etcd-io"
+      },
+      "summary": "Go编写的分布式可靠键值存储，基于Raft实现强一致，为Kubernetes等系统提供配置与服务发现的核心数据底座。",
+      "tags": [
+        "etcd",
+        "distributed",
+        "kv-store",
+        "raft",
+        "go",
+        "consensus"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:53.216Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "ARTEX",
+      "fullName": "RuoJi6/ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4716,
+      "forks": 2721,
+      "starsToday": 1928,
+      "topics": [],
+      "author": {
+        "name": "RuoJi6",
+        "avatar": "https://avatars.githubusercontent.com/u/79234113?s=40&amp;v=4",
+        "url": "https://github.com/RuoJi6"
+      },
+      "summary": "Go 编写的开源项目 ARTEX 社区维护版，由原作者持续维护，热度高、社区活跃。",
+      "tags": [
+        "go",
+        "open-source",
+        "community",
+        "fork",
+        "maintenance"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-01T05:52:52.429Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "semantic-router",
+      "fullName": "vllm-project/semantic-router",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7096,
+      "forks": 1313,
+      "starsToday": 505,
+      "topics": [],
+      "author": {
+        "name": "vllm-project",
+        "avatar": "https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4",
+        "url": "https://github.com/vllm-project"
+      },
+      "summary": "开源可编程的模型与算力决策路由层，按语义自动选择模型与计算资源，降低推理成本。",
+      "tags": [
+        "llm",
+        "router",
+        "go",
+        "inference",
+        "serving"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T17:11:03.238Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "istio",
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38646,
+      "forks": 8534,
+      "starsToday": 162,
+      "topics": [],
+      "author": {
+        "name": "istio",
+        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
+        "url": "https://github.com/istio"
+      },
+      "summary": "Istio 是开源服务网格平台，为微服务提供流量管理、安全认证、策略控制与可观测性，无需改动业务代码即可统一治理服务间通信。",
+      "tags": [
+        "service-mesh",
+        "kubernetes",
+        "microservices",
+        "envoy",
+        "go",
+        "networking"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-01T05:52:53.077Z",
       "deepwikiAvailable": false
     },
     {
@@ -316,148 +629,6 @@
       ],
       "category": "CLI",
       "enrichedAt": "2027-01-01T05:52:51.528Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "multica",
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 62623,
-      "forks": 8213,
-      "starsToday": 4345,
-      "topics": [],
-      "author": {
-        "name": "multica-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4",
-        "url": "https://github.com/multica-ai"
-      },
-      "summary": "面向编码智能体的团队协作工作台，把 Claude Code、Codex 等接入同一共享看板，支持自托管。",
-      "tags": [
-        "ai",
-        "agents",
-        "coding",
-        "self-hosted",
-        "go",
-        "collaboration"
-      ],
-      "category": "AI",
-      "enrichedAt": "2027-01-01T05:52:51.731Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "trivy",
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41536,
-      "forks": 1159,
-      "starsToday": 1707,
-      "topics": [],
-      "author": {
-        "name": "aquasecurity",
-        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4",
-        "url": "https://github.com/aquasecurity"
-      },
-      "summary": "Trivy 是 Go 编写的开源安全扫描器，可检测容器、Kubernetes、代码仓库与云环境中的漏洞、错误配置和密钥，并生成 SBOM，适合集成到 CI/CD 流水线。",
-      "tags": [
-        "security",
-        "vulnerability-scanner",
-        "sbom",
-        "kubernetes",
-        "containers",
-        "go"
-      ],
-      "category": "DevTool",
-      "enrichedAt": "2027-01-01T05:52:52.253Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ollama",
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 192079,
-      "forks": 20047,
-      "starsToday": 4227,
-      "topics": [],
-      "author": {
-        "name": "ollama",
-        "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4",
-        "url": "https://github.com/ollama"
-      },
-      "summary": "本地一键运行大模型的工具，支持 Kimi、GLM、DeepSeek、Qwen、Gemma 等主流开源模型，提供简洁命令行与 API 接口。",
-      "tags": [
-        "llm",
-        "local-inference",
-        "go",
-        "cli",
-        "ai"
-      ],
-      "category": "AI",
-      "enrichedAt": "2027-01-01T05:52:52.182Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "rancher",
-      "fullName": "rancher/rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26503,
-      "forks": 3271,
-      "starsToday": 478,
-      "topics": [],
-      "author": {
-        "name": "rancher",
-        "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&amp;v=4",
-        "url": "https://github.com/rancher"
-      },
-      "summary": "Rancher 是开源容器管理平台，统一管理多集群 Kubernetes，提供部署、权限与运维治理能力。",
-      "tags": [
-        "kubernetes",
-        "containers",
-        "devops",
-        "go",
-        "cluster-management"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:52.381Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ARTEX",
-      "fullName": "RuoJi6/ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4703,
-      "forks": 2708,
-      "starsToday": 1928,
-      "topics": [],
-      "author": {
-        "name": "RuoJi6",
-        "avatar": "https://avatars.githubusercontent.com/u/79234113?s=40&amp;v=4",
-        "url": "https://github.com/RuoJi6"
-      },
-      "summary": "Go 编写的开源项目 ARTEX 社区维护版，由原作者持续维护，热度高、社区活跃。",
-      "tags": [
-        "go",
-        "open-source",
-        "community",
-        "fork",
-        "maintenance"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:52.429Z",
       "deepwikiAvailable": false
     },
     {
@@ -490,64 +661,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "istio",
-      "fullName": "istio/istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 38645,
-      "forks": 8532,
-      "starsToday": 162,
-      "topics": [],
-      "author": {
-        "name": "istio",
-        "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&amp;v=4",
-        "url": "https://github.com/istio"
-      },
-      "summary": "Istio 是开源服务网格平台，为微服务提供流量管理、安全认证、策略控制与可观测性，无需改动业务代码即可统一治理服务间通信。",
-      "tags": [
-        "service-mesh",
-        "kubernetes",
-        "microservices",
-        "envoy",
-        "go",
-        "networking"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:53.077Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "etcd",
-      "fullName": "etcd-io/etcd",
-      "url": "https://github.com/etcd-io/etcd",
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 52933,
-      "forks": 10725,
-      "starsToday": 336,
-      "topics": [],
-      "author": {
-        "name": "etcd-io",
-        "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4",
-        "url": "https://github.com/etcd-io"
-      },
-      "summary": "Go编写的分布式可靠键值存储，基于Raft实现强一致，为Kubernetes等系统提供配置与服务发现的核心数据底座。",
-      "tags": [
-        "etcd",
-        "distributed",
-        "kv-store",
-        "raft",
-        "go",
-        "consensus"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:53.216Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "rclone",
       "fullName": "rclone/rclone",
       "url": "https://github.com/rclone/rclone",
@@ -574,63 +687,6 @@
       ],
       "category": "CLI",
       "enrichedAt": "2027-01-01T05:52:53.576Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "gopeed",
-      "fullName": "GopeedLab/gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30761,
-      "forks": 2019,
-      "starsToday": 2614,
-      "topics": [],
-      "author": {
-        "name": "GopeedLab",
-        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
-        "url": "https://github.com/GopeedLab"
-      },
-      "summary": "基于 Go 与 Flutter 的跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力链、HLS、FTP 和 ed2k 协议，界面现代。",
-      "tags": [
-        "download-manager",
-        "golang",
-        "flutter",
-        "bittorrent",
-        "cross-platform"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-01T05:52:53.649Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "prometheus",
-      "fullName": "prometheus/prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 68621,
-      "forks": 11254,
-      "starsToday": 1078,
-      "topics": [],
-      "author": {
-        "name": "prometheus",
-        "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4",
-        "url": "https://github.com/prometheus"
-      },
-      "summary": "Prometheus 监控系统与时序数据库，提供指标采集、存储、PromQL 查询与告警，是云原生可观测性的事实标准。",
-      "tags": [
-        "monitoring",
-        "metrics",
-        "time-series",
-        "observability",
-        "go",
-        "promql"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-01T05:52:53.792Z",
       "deepwikiAvailable": false
     }
   ]
