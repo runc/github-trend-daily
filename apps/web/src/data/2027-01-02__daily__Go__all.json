@@ -2,9 +2,37 @@
   "date": "2027-01-02",
   "since": "daily",
   "language": "Go",
-  "fetchedAt": "2027-01-02T05:19:09.480Z",
-  "enrichedAt": "2027-01-02T05:19:44.957Z",
+  "fetchedAt": "2027-01-02T16:00:08.706Z",
+  "enrichedAt": "2027-01-02T16:00:43.764Z",
   "repos": [
+    {
+      "name": "hatchet",
+      "fullName": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9356,
+      "forks": 632,
+      "starsToday": 403,
+      "topics": [],
+      "author": {
+        "name": "hatchet-dev",
+        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
+        "url": "https://github.com/hatchet-dev"
+      },
+      "summary": "Go 编写的任务编排引擎，支持后台任务、AI Agent 与持久化工作流，提供队列、重试与分布式调度能力。",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "go",
+        "queue",
+        "ai-agents"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-02T05:19:41.240Z",
+      "deepwikiAvailable": false
+    },
     {
       "name": "motty",
       "fullName": "t8y2/motty",
@@ -12,9 +40,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 7045,
-      "forks": 638,
-      "starsToday": 124,
+      "stars": 7338,
+      "forks": 662,
+      "starsToday": 644,
       "topics": [],
       "author": {
         "name": "t8y2",
@@ -35,15 +63,44 @@
       "deepwikiAvailable": false
     },
     {
+      "name": "ntfy",
+      "fullName": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36886,
+      "forks": 1893,
+      "starsToday": 191,
+      "topics": [],
+      "author": {
+        "name": "binwiederhier",
+        "avatar": "https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4",
+        "url": "https://github.com/binwiederhier"
+      },
+      "summary": "基于HTTP PUT/POST的轻量推送通知服务，可自托管向手机或桌面实时发送消息，支持订阅、优先级与附件。",
+      "tags": [
+        "notifications",
+        "push",
+        "go",
+        "self-hosted",
+        "http",
+        "cli"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-02T05:19:44.957Z",
+      "deepwikiAvailable": false
+    },
+    {
       "name": "osv-scanner",
       "fullName": "google/osv-scanner",
       "url": "https://github.com/google/osv-scanner",
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12715,
-      "forks": 983,
-      "starsToday": 144,
+      "stars": 12817,
+      "forks": 990,
+      "starsToday": 430,
       "topics": [],
       "author": {
         "name": "google",
@@ -63,31 +120,457 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "hatchet",
-      "fullName": "hatchet-dev/hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "name": "gopeed",
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 9203,
-      "forks": 625,
-      "starsToday": 309,
+      "stars": 30850,
+      "forks": 2027,
+      "starsToday": 79,
       "topics": [],
       "author": {
-        "name": "hatchet-dev",
-        "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
-        "url": "https://github.com/hatchet-dev"
+        "name": "GopeedLab",
+        "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&amp;v=4",
+        "url": "https://github.com/GopeedLab"
       },
-      "summary": "Go 编写的任务编排引擎，支持后台任务、AI Agent 与持久化工作流，提供队列、重试与分布式调度能力。",
+      "summary": "基于 Go 与 Flutter 的跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力链、HLS、FTP 与 ed2k 多协议下载。",
       "tags": [
-        "workflow",
-        "orchestration",
+        "download-manager",
+        "golang",
+        "flutter",
+        "bittorrent",
+        "cross-platform"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-02T16:00:41.157Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "WeKnora",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40772,
+      "forks": 5892,
+      "starsToday": 278,
+      "topics": [],
+      "author": {
+        "name": "Tencent",
+        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
+        "url": "https://github.com/Tencent"
+      },
+      "summary": "腾讯开源的大模型知识平台，将原始文档转为可查询的RAG、自主推理智能体与自维护Wiki，支持多格式文档解析与检索增强问答。",
+      "tags": [
+        "rag",
+        "llm",
+        "knowledge-base",
+        "agent",
         "go",
-        "queue",
-        "ai-agents"
+        "wiki"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-02T05:19:42.942Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "Agents",
+      "fullName": "GetStream/Agents",
+      "url": "https://github.com/GetStream/Agents",
+      "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8335,
+      "forks": 722,
+      "starsToday": 24,
+      "topics": [],
+      "author": {
+        "name": "GetStream",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+        "url": "https://github.com/GetStream"
+      },
+      "summary": "Go 编写的智能体后端，快速构建文本、语音与视频 Agent，内置搜索、知识库、记忆、电话与沙箱等默认能力，并提供多语言 SDK。",
+      "tags": [
+        "agents",
+        "go",
+        "voice",
+        "sdk",
+        "ai-backend"
+      ],
+      "category": "AI",
+      "enrichedAt": "2027-01-02T05:19:42.245Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "arman-vpn-client",
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3729,
+      "forks": 211,
+      "starsToday": 166,
+      "topics": [],
+      "author": {
+        "name": "armanlife",
+        "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4",
+        "url": "https://github.com/armanlife"
+      },
+      "summary": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，可直接用 Mozilla 账号登录使用，跨平台替代官方客户端。",
+      "tags": [
+        "vpn",
+        "firefox",
+        "cross-platform",
+        "go",
+        "privacy"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-02T16:00:41.485Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "gemini-api-cli",
+      "fullName": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6518,
+      "forks": 487,
+      "starsToday": 141,
+      "topics": [],
+      "author": {
+        "name": "google-gemini",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
+        "url": "https://github.com/google-gemini"
+      },
+      "summary": "Google 官方实验性 Gemini API 命令行工具，用 Go 编写，可在终端直接调用 Gemini 模型完成生成与调试。",
+      "tags": [
+        "gemini",
+        "cli",
+        "go",
+        "llm",
+        "google"
+      ],
+      "category": "CLI",
+      "enrichedAt": "2027-01-02T05:19:42.102Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "levelrail",
+      "fullName": "glincker/levelrail",
+      "url": "https://github.com/glincker/levelrail",
+      "description": "Open source self-hosted PaaS: a Vercel, Heroku and Coolify alternative for your own servers. git push deploys, previews, rollbacks, free HTTPS, databases, backups and a built-in MCP server. About 288 MiB RAM at idle.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 688,
+      "forks": 54,
+      "starsToday": 47,
+      "topics": [],
+      "author": {
+        "name": "glincker",
+        "avatar": "https://avatars.githubusercontent.com/u/39922405?s=40&amp;v=4",
+        "url": "https://github.com/glincker"
+      },
+      "summary": "开源自托管 PaaS，Vercel/Heroku/Coolify 替代品：git push 部署、预览环境、回滚、免费 HTTPS、数据库与备份，内置 MCP 服务，空闲仅占约 288MiB 内存。",
+      "tags": [
+        "paas",
+        "self-hosted",
+        "golang",
+        "deployment",
+        "docker",
+        "mcp"
       ],
       "category": "Infra",
-      "enrichedAt": "2027-01-02T05:19:41.240Z",
+      "enrichedAt": "2027-01-02T16:00:40.946Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "bubbletea",
+      "fullName": "charmbracelet/bubbletea",
+      "url": "https://github.com/charmbracelet/bubbletea",
+      "description": "A powerful little TUI framework 🏗",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46422,
+      "forks": 1476,
+      "starsToday": 25,
+      "topics": [],
+      "author": {
+        "name": "charmbracelet",
+        "avatar": "https://avatars.githubusercontent.com/u/3187948?s=40&amp;v=4",
+        "url": "https://github.com/charmbracelet"
+      },
+      "summary": "Go 编写的轻量终端 UI 框架，基于 Elm 架构，用简洁 API 构建交互式 TUI 应用，生态成熟。",
+      "tags": [
+        "go",
+        "tui",
+        "cli",
+        "framework",
+        "terminal"
+      ],
+      "category": "Library",
+      "enrichedAt": "2027-01-02T16:00:41.121Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "silo-server",
+      "fullName": "Silo-Server/silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1717,
+      "forks": 170,
+      "starsToday": 26,
+      "topics": [],
+      "author": {
+        "name": "Silo-Server",
+        "avatar": "https://avatars.githubusercontent.com/u/31828688?s=40&amp;v=4",
+        "url": "https://github.com/Silo-Server"
+      },
+      "summary": "自托管媒体流服务器，Go后端配React界面，支持Docker部署、转码与Jellyfin兼容API。",
+      "tags": [
+        "media-server",
+        "self-hosted",
+        "golang",
+        "jellyfin",
+        "docker",
+        "streaming"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-02T16:00:41.971Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "BackPack",
+      "fullName": "AminMGMT/BackPack",
+      "url": "https://github.com/AminMGMT/BackPack",
+      "description": "BackPack is a high-performance tunnel engine for connecting Iran ⇄ abroad (kharej) servers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 651,
+      "forks": 143,
+      "starsToday": 3,
+      "topics": [],
+      "author": {
+        "name": "AminMGMT",
+        "avatar": "https://avatars.githubusercontent.com/u/212332204?s=40&amp;v=4",
+        "url": "https://github.com/AminMGMT"
+      },
+      "summary": "Go 编写的高性能隧道引擎，用于连接伊朗与海外服务器，主打低延迟抗封锁的跨境转发。",
+      "tags": [
+        "tunnel",
+        "proxy",
+        "go",
+        "networking",
+        "vpn"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-02T16:00:42.440Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "evcc",
+      "fullName": "evcc-io/evcc",
+      "url": "https://github.com/evcc-io/evcc",
+      "description": "smart charging ☀️🚘",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7817,
+      "forks": 1711,
+      "starsToday": 12,
+      "topics": [],
+      "author": {
+        "name": "evcc-io",
+        "avatar": "https://avatars.githubusercontent.com/u/184815?s=40&amp;v=4",
+        "url": "https://github.com/evcc-io"
+      },
+      "summary": "开源智能充电控制软件，用Go编写，可结合光伏发电与电价自动调度电动车充电，支持多种逆变器、充电桩和车辆。",
+      "tags": [
+        "ev",
+        "charging",
+        "solar",
+        "go",
+        "energy",
+        "home-automation"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-02T05:19:43.312Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "netdata",
+      "fullName": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 82109,
+      "forks": 6808,
+      "starsToday": 13,
+      "topics": [],
+      "author": {
+        "name": "netdata",
+        "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&amp;v=4",
+        "url": "https://github.com/netdata"
+      },
+      "summary": "开源全栈可观测性平台，实时采集指标、日志、链路与网络流量，支持2000+集成与AI SRE，秒级监控基础设施与应用性能。",
+      "tags": [
+        "observability",
+        "monitoring",
+        "metrics",
+        "opentelemetry",
+        "sre",
+        "go"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-02T16:00:42.635Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "TypeScript",
+      "fullName": "microsoft/TypeScript",
+      "url": "https://github.com/microsoft/TypeScript",
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 112348,
+      "forks": 13947,
+      "starsToday": 30,
+      "topics": [],
+      "author": {
+        "name": "microsoft",
+        "avatar": "https://avatars.githubusercontent.com/u/4226954?s=40&amp;v=4",
+        "url": "https://github.com/microsoft"
+      },
+      "summary": "微软开源的 JavaScript 超集语言，为 JS 添加静态类型系统，编译输出干净的 JavaScript，是大型前端与 Node 项目的类型安全基石。",
+      "tags": [
+        "typescript",
+        "javascript",
+        "compiler",
+        "language",
+        "static-typing"
+      ],
+      "category": "Language",
+      "enrichedAt": "2027-01-02T16:00:42.740Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "harness",
+      "fullName": "harness/harness",
+      "url": "https://github.com/harness/harness",
+      "description": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 39213,
+      "forks": 3496,
+      "starsToday": 9,
+      "topics": [],
+      "author": {
+        "name": "harness",
+        "avatar": "https://avatars.githubusercontent.com/u/1862257?s=40&amp;v=4",
+        "url": "https://github.com/harness"
+      },
+      "summary": "开源一体化开发者平台，集成源码管理、CI/CD流水线、托管开发环境与制品仓库，可自建替代商业DevOps套件。",
+      "tags": [
+        "devops",
+        "ci-cd",
+        "git",
+        "self-hosted",
+        "go",
+        "platform"
+      ],
+      "category": "DevTool",
+      "enrichedAt": "2027-01-02T16:00:43.015Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "registry",
+      "fullName": "modelcontextprotocol/registry",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7625,
+      "forks": 1097,
+      "starsToday": 0,
+      "topics": [],
+      "author": {
+        "name": "modelcontextprotocol",
+        "avatar": "https://avatars.githubusercontent.com/u/16540482?s=40&amp;v=4",
+        "url": "https://github.com/modelcontextprotocol"
+      },
+      "summary": "社区驱动的MCP服务器注册中心服务，用Go实现，提供MCP服务器的发现、发布与检索能力。",
+      "tags": [
+        "mcp",
+        "registry",
+        "go",
+        "ai",
+        "server"
+      ],
+      "category": "Infra",
+      "enrichedAt": "2027-01-02T16:00:43.603Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "TorrServer",
+      "fullName": "YouROK/TorrServer",
+      "url": "https://github.com/YouROK/TorrServer",
+      "description": "Torrent stream server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3381,
+      "forks": 424,
+      "starsToday": 10,
+      "topics": [],
+      "author": {
+        "name": "YouROK",
+        "avatar": "https://avatars.githubusercontent.com/u/1551446?s=40&amp;v=4",
+        "url": "https://github.com/YouROK"
+      },
+      "summary": "Go 编写的种子流媒体服务器，无需下载即可边下边播，支持 HTTP 流式播放与多平台部署。",
+      "tags": [
+        "torrent",
+        "streaming",
+        "go",
+        "media-server",
+        "self-hosted"
+      ],
+      "category": "App",
+      "enrichedAt": "2027-01-02T16:00:43.740Z",
+      "deepwikiAvailable": false
+    },
+    {
+      "name": "nuclei",
+      "fullName": "projectdiscovery/nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34212,
+      "forks": 4153,
+      "starsToday": 24,
+      "topics": [],
+      "author": {
+        "name": "projectdiscovery",
+        "avatar": "https://avatars.githubusercontent.com/u/13421144?s=40&amp;v=4",
+        "url": "https://github.com/projectdiscovery"
+      },
+      "summary": "基于YAML模板的快速漏洞扫描器，社区共享模板，覆盖Web、API、网络、DNS与云配置检测。",
+      "tags": [
+        "security",
+        "vulnerability-scanner",
+        "go",
+        "yaml",
+        "pentest"
+      ],
+      "category": "Security",
+      "enrichedAt": "2027-01-02T16:00:43.764Z",
       "deepwikiAvailable": false
     },
     {
@@ -148,34 +631,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "gemini-api-cli",
-      "fullName": "google-gemini/gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6460,
-      "forks": 484,
-      "starsToday": 141,
-      "topics": [],
-      "author": {
-        "name": "google-gemini",
-        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
-        "url": "https://github.com/google-gemini"
-      },
-      "summary": "Google 官方实验性 Gemini API 命令行工具，用 Go 编写，可在终端直接调用 Gemini 模型完成生成与调试。",
-      "tags": [
-        "gemini",
-        "cli",
-        "go",
-        "llm",
-        "google"
-      ],
-      "category": "CLI",
-      "enrichedAt": "2027-01-02T05:19:42.102Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "superplane",
       "fullName": "superplanehq/superplane",
       "url": "https://github.com/superplanehq/superplane",
@@ -201,34 +656,6 @@
       ],
       "category": "DevTool",
       "enrichedAt": "2027-01-02T05:19:42.171Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "Agents",
-      "fullName": "GetStream/Agents",
-      "url": "https://github.com/GetStream/Agents",
-      "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8326,
-      "forks": 722,
-      "starsToday": 24,
-      "topics": [],
-      "author": {
-        "name": "GetStream",
-        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-        "url": "https://github.com/GetStream"
-      },
-      "summary": "Go 编写的智能体后端，快速构建文本、语音与视频 Agent，内置搜索、知识库、记忆、电话与沙箱等默认能力，并提供多语言 SDK。",
-      "tags": [
-        "agents",
-        "go",
-        "voice",
-        "sdk",
-        "ai-backend"
-      ],
-      "category": "AI",
-      "enrichedAt": "2027-01-02T05:19:42.245Z",
       "deepwikiAvailable": false
     },
     {
@@ -260,35 +687,6 @@
       "deepwikiAvailable": false
     },
     {
-      "name": "WeKnora",
-      "fullName": "Tencent/WeKnora",
-      "url": "https://github.com/Tencent/WeKnora",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40743,
-      "forks": 5889,
-      "starsToday": 278,
-      "topics": [],
-      "author": {
-        "name": "Tencent",
-        "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&amp;v=4",
-        "url": "https://github.com/Tencent"
-      },
-      "summary": "腾讯开源的大模型知识平台，将原始文档转为可查询的RAG、自主推理智能体与自维护Wiki，支持多格式文档解析与检索增强问答。",
-      "tags": [
-        "rag",
-        "llm",
-        "knowledge-base",
-        "agent",
-        "go",
-        "wiki"
-      ],
-      "category": "AI",
-      "enrichedAt": "2027-01-02T05:19:42.942Z",
-      "deepwikiAvailable": false
-    },
-    {
       "name": "anubis",
       "fullName": "TecharoHQ/anubis",
       "url": "https://github.com/TecharoHQ/anubis",
@@ -315,35 +713,6 @@
       ],
       "category": "Infra",
       "enrichedAt": "2027-01-02T05:19:43.246Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "evcc",
-      "fullName": "evcc-io/evcc",
-      "url": "https://github.com/evcc-io/evcc",
-      "description": "smart charging ☀️🚘",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7812,
-      "forks": 1711,
-      "starsToday": 2,
-      "topics": [],
-      "author": {
-        "name": "evcc-io",
-        "avatar": "https://avatars.githubusercontent.com/u/184815?s=40&amp;v=4",
-        "url": "https://github.com/evcc-io"
-      },
-      "summary": "开源智能充电控制软件，用Go编写，可结合光伏发电与电价自动调度电动车充电，支持多种逆变器、充电桩和车辆。",
-      "tags": [
-        "ev",
-        "charging",
-        "solar",
-        "go",
-        "energy",
-        "home-automation"
-      ],
-      "category": "App",
-      "enrichedAt": "2027-01-02T05:19:43.312Z",
       "deepwikiAvailable": false
     },
     {
@@ -543,35 +912,6 @@
       ],
       "category": "Library",
       "enrichedAt": "2027-01-02T05:19:44.903Z",
-      "deepwikiAvailable": false
-    },
-    {
-      "name": "ntfy",
-      "fullName": "binwiederhier/ntfy",
-      "url": "https://github.com/binwiederhier/ntfy",
-      "description": "Send push notifications to your phone or desktop using PUT/POST",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 36830,
-      "forks": 1885,
-      "starsToday": 203,
-      "topics": [],
-      "author": {
-        "name": "binwiederhier",
-        "avatar": "https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4",
-        "url": "https://github.com/binwiederhier"
-      },
-      "summary": "基于HTTP PUT/POST的轻量推送通知服务，可自托管向手机或桌面实时发送消息，支持订阅、优先级与附件。",
-      "tags": [
-        "notifications",
-        "push",
-        "go",
-        "self-hosted",
-        "http",
-        "cli"
-      ],
-      "category": "Infra",
-      "enrichedAt": "2027-01-02T05:19:44.957Z",
       "deepwikiAvailable": false
     }
   ]
